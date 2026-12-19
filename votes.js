@@ -2,6 +2,7 @@ import { VOTE_API } from './config.js';
 
 const PREFIX = 'mha-portrait-vote:';
 const MINUTE = 60000;
+export const isVotable = outfit => Object.keys(outfit.gens).length >= 2;
 const validTally = tally => tally && [1, 2, 3].every(g => Number.isSafeInteger(tally[g]) && tally[g] >= 0);
 
 async function request(url, options = {}) {
@@ -16,7 +17,7 @@ async function request(url, options = {}) {
 }
 
 export function voteStore(characters, render) {
-  const outfits = characters.flatMap(c => c.outfits);
+  const outfits = characters.flatMap(c => c.outfits).filter(isVotable);
   const picks = new Map();
   const totals = new Map();
   const changed = new Map();
@@ -74,12 +75,14 @@ export function voteStore(characters, render) {
   outfits.forEach(restore);
   for (const c of characters) {
     const target = c.outfits.find(o => o.key === 'main') || c.outfits[0];
+    if (!isVotable(target)) continue;
     migrate(c.id, target);
     if (c.previousId) migrate(c.previousId, target);
   }
 
-  function choose({id, gens}, gen) {
-    if (!Object.hasOwn(gens, gen)) return;
+  function choose(outfit, gen) {
+    const {id, gens} = outfit;
+    if (!isVotable(outfit) || !Object.hasOwn(gens, gen)) return;
     if (picks.get(id)?.gen !== gen) {
       const pick = {gen, pending: true};
       save(id, pick);

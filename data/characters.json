@@ -176,6 +176,25 @@
    ]
   },
   {
+   "id": "cementoss",
+   "name": "Cementoss",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Cementoss (Ken Ishiyama), pro hero on U.A.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc5163b0-063c-430a-91a5-fdb812fe5c33.png",
+       "release": "11.02",
+       "img": "img/fc5163b0-063c-430a-91a5-fdb812fe5c33"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "centipeder",
    "name": "Centipeder",
    "faction": "",
@@ -773,6 +792,25 @@
    ]
   },
   {
+   "id": "dictator",
+   "name": "Dictator",
+   "faction": "",
+   "blurb": "Dictator is a Tartarus escapee who turns crowds into unwilling weapons through his Quirk, Despot.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d00bc51f-74ec-4f68-b121-7abb922fb01f.png",
+       "release": "11.02",
+       "img": "img/d00bc51f-74ec-4f68-b121-7abb922fb01f"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "ectoplasm",
    "name": "Ectoplasm",
    "faction": "U.A. Faculty and Students",
@@ -952,6 +990,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cba7ae17-e81a-4a18-ad94-7b4290a5f88e.png",
        "release": "12.14",
        "img": "img/cba7ae17-e81a-4a18-ad94-7b4290a5f88e"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "name": "Ending",
+   "faction": "",
+   "blurb": "Ending is a villain encountered during the winter Endeavor Agency period, fixated on forcing Endeavor to kill him.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c923c4b-f285-4062-ba74-2d1d1320b6f7.png",
+       "release": "11.02",
+       "img": "img/9c923c4b-f285-4062-ba74-2d1d1320b6f7"
       }
      }
     }
@@ -1185,6 +1242,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/99aaaf07-c9be-4da4-9763-58514f2c0b3a.png",
        "release": "12.14",
        "img": "img/99aaaf07-c9be-4da4-9763-58514f2c0b3a"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuyumi-todoroki",
+   "name": "Fuyumi Todoroki",
+   "faction": "",
+   "blurb": "Fuyumi Todoroki, an elementary school teacher and the only daughter of the pro hero Endeavor (Enji Todoroki) and Rei Todoroki.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eafd6bd6-5637-47bb-bed4-209a92d6e3ec.png",
+       "release": "11.02",
+       "img": "img/eafd6bd6-5637-47bb-bed4-209a92d6e3ec"
       }
      }
     }
@@ -1538,6 +1614,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/10157387-3dd4-41ea-a95a-dee183274fc9.png",
        "release": "12.14",
        "img": "img/10157387-3dd4-41ea-a95a-dee183274fc9"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "himiko-toga",
+   "name": "Himiko Toga",
+   "faction": "",
+   "blurb": "Himiko Toga, a fugitive wanted for a string of killings by blood loss, on the run since a bloody attack on a classmate in her school days: a giggling young woman who drinks blood to become the people she loves.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ca83171-130e-4cf6-ad27-d8cf01d70a64.png",
+       "release": "11.02",
+       "img": "img/8ca83171-130e-4cf6-ad27-d8cf01d70a64"
       }
      }
     }
@@ -2282,6 +2377,17 @@
        "img": "img/0fb21c3b-e6c0-4bb1-883f-a47c17cb2e57"
       }
      }
+    },
+    {
+     "key": "usj-costume",
+     "label": "USJ costume",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8535d58f-cb90-4541-8d5d-7462e9a83951.png",
+       "release": "12.06",
+       "img": "img/8535d58f-cb90-4541-8d5d-7462e9a83951"
+      }
+     }
     }
    ]
   },
@@ -2649,6 +2755,44 @@
    ]
   },
   {
+   "id": "kenji-tsuragamae",
+   "name": "Kenji Tsuragamae",
+   "faction": "Japanese Police",
+   "blurb": "Kenji Tsuragamae, Hosu's police chief: formal, law-minded, short of heroes for a city this size, and often at the police box on the Station Plaza.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/10ff61ce-b79e-4930-a09e-4bbc2dcef562.png",
+       "release": "11.02",
+       "img": "img/10ff61ce-b79e-4930-a09e-4bbc2dcef562"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "kido",
+   "name": "Kido",
+   "faction": "Endeavor's Agency Team",
+   "blurb": "Kido is a licensed pro hero and Endeavor Agency sidekick whose bandaged appearance conceals a highly useful support role.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e99bfd75-24e8-4eaa-b838-8372a4f9f0bc.png",
+       "release": "11.02",
+       "img": "img/e99bfd75-24e8-4eaa-b838-8372a4f9f0bc"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "kinoko-komori",
    "name": "Kinoko Komori",
    "faction": "U.A. Faculty and Students",
@@ -3006,6 +3150,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/68c2a23a-f4ae-42a7-b346-3a11924b903b.png",
        "release": "12.14",
        "img": "img/68c2a23a-f4ae-42a7-b346-3a11924b903b"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "koku-hanabata",
+   "name": "Koku Hanabata",
+   "faction": "",
+   "blurb": "Koku Hanabata, a politician with a devoted following; his civic talks on City Hall Plaza draw large, orderly crowds that answer him as one.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/44f50fbf-1858-4f18-b8b9-9ed76d328334.png",
+       "release": "11.02",
+       "img": "img/44f50fbf-1858-4f18-b8b9-9ed76d328334"
       }
      }
     }
@@ -3484,6 +3647,17 @@
    "blurb": "Manga Fukidashi, hero name Comicman, a Class 1-B first-year in U.A.",
    "outfits": [
     {
+     "key": "uniform",
+     "label": "School uniform",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/731630e8-1f23-4c83-9529-615e4af1fef1.png",
+       "release": "11.02",
+       "img": "img/731630e8-1f23-4c83-9529-615e4af1fef1"
+      }
+     }
+    },
+    {
      "key": "costume",
      "label": "Hero costume",
      "gens": {
@@ -3873,6 +4047,25 @@
    ]
   },
   {
+   "id": "midnight",
+   "name": "Midnight",
+   "faction": "",
+   "blurb": "",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe919423-45f8-417b-a5fb-2fd42f85c8f8.png",
+       "release": "11.02",
+       "img": "img/fe919423-45f8-417b-a5fb-2fd42f85c8f8"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "mimic",
    "name": "Mimic",
    "faction": "Shie Hassaikai",
@@ -4092,6 +4285,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4954f8a8-ec7b-4dc3-88fa-c9cbb2a91269.png",
        "release": "12.14",
        "img": "img/4954f8a8-ec7b-4dc3-88fa-c9cbb2a91269"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "mirio-togata",
+   "name": "Mirio Togata",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Mirio Togata, hero name Lemillion, a third-year in U.A.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/06c92c0b-869a-4ece-9208-b78bc94bd641.png",
+       "release": "11.02",
+       "img": "img/06c92c0b-869a-4ece-9208-b78bc94bd641"
       }
      }
     }
@@ -4426,6 +4638,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e56093ef-3ed1-4ef3-b40a-1bd5067a6e9c.png",
        "release": "12.14",
        "img": "img/e56093ef-3ed1-4ef3-b40a-1bd5067a6e9c"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "muscular",
+   "name": "Muscular",
+   "faction": "",
+   "blurb": "Muscular, a wanted serial killer who sells his violence to anyone offering a strong opponent.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f0d3751-9efa-4ae3-907c-a7f11e659dea.png",
+       "release": "11.02",
+       "img": "img/0f0d3751-9efa-4ae3-907c-a7f11e659dea"
       }
      }
     }
@@ -5642,6 +5873,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1203ec07-2fb6-4f5c-8f90-cc0f5e1cb279.png",
        "release": "12.14",
        "img": "img/1203ec07-2fb6-4f5c-8f90-cc0f5e1cb279"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "sansa-tamakawa",
+   "name": "Sansa Tamakawa",
+   "faction": "Japanese Police",
+   "blurb": "Sansa Tamakawa, a police officer and Detective Naomasa Tsukauchi's usual partner on Quirk cases; between cases he takes statements at the Front Desk.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd2f66e7-b53f-40ed-8521-1f4756258963.png",
+       "release": "11.02",
+       "img": "img/cd2f66e7-b53f-40ed-8521-1f4756258963"
       }
      }
     }
@@ -7477,6 +7727,44 @@
    ]
   },
   {
+   "id": "yokumiru-mera",
+   "name": "Yokumiru Mera",
+   "faction": "Hero Public Safety Commission",
+   "blurb": "Yokumiru Mera, the Hero Public Safety Commission official who runs its licensing exams from a cluttered desk in the Licensing Bureau.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bf0e3f5-01e3-4d49-ac1f-156e3338bc3e.png",
+       "release": "11.02",
+       "img": "img/2bf0e3f5-01e3-4d49-ac1f-156e3338bc3e"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "yoroi-musha",
+   "name": "Yoroi Musha",
+   "faction": "",
+   "blurb": "Yoroi Musha, one of the oldest pros still active and a high-ranked veteran of decades, who fights in full traditional armor.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7fc04213-164b-4e94-99fd-d88ad6c89f05.png",
+       "release": "11.02",
+       "img": "img/7fc04213-164b-4e94-99fd-d88ad6c89f05"
+      }
+     }
+    }
+   ]
+  },
+  {
    "id": "yosetsu-awase",
    "name": "Yosetsu Awase",
    "faction": "U.A. Faculty and Students",
@@ -7584,6 +7872,25 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dbab0290-27d2-4e6c-8992-506c00622ba7.png",
        "release": "12.18",
        "img": "img/dbab0290-27d2-4e6c-8992-506c00622ba7"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "yu-hojo",
+   "name": "Yu Hojo",
+   "faction": "Shie Hassaikai",
+   "blurb": "Yu Hojo, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers, who works with his friends Toya Setsuno and Soramitsu Tabe.",
+   "outfits": [
+    {
+     "key": "main",
+     "label": "Main portrait",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/75fa8c53-e13e-4794-b0ee-04933c83d279.png",
+       "release": "11.02",
+       "img": "img/75fa8c53-e13e-4794-b0ee-04933c83d279"
       }
      }
     }
@@ -7708,6 +8015,17 @@
    "faction": "U.A. Faculty and Students",
    "blurb": "Yui Kodai, hero name Rule, a Class 1-B first-year in U.A.",
    "outfits": [
+    {
+     "key": "uniform",
+     "label": "School uniform",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2a172cf7-aee6-4194-85a3-0fc39bcbbe2e.png",
+       "release": "11.02",
+       "img": "img/2a172cf7-aee6-4194-85a3-0fc39bcbbe2e"
+      }
+     }
+    },
     {
      "key": "costume",
      "label": "Hero costume",

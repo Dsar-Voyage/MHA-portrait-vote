@@ -58,7 +58,7 @@ function emptyCounts_() {
 }
 
 function validChoice_(catalog, id, gen) {
-  return Object.prototype.hasOwnProperty.call(catalog, id) && catalog[id].includes(gen);
+  return Object.prototype.hasOwnProperty.call(catalog, id) && catalog[id].length >= 2 && catalog[id].includes(gen);
 }
 
 function doPost(e) {

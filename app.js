@@ -1,5 +1,5 @@
 import { VOTE_API } from './config.js';
-import { voteStore } from './votes.js';
+import { isVotable, voteStore } from './votes.js';
 
 const $ = selector => document.querySelector(selector);
 const page = $('#page');
@@ -27,7 +27,7 @@ const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const factionOf = c => c.faction || 'Other';
 const generations = outfit => Object.keys(outfit.gens).map(Number);
-const complete = c => c.outfits.every(o => votes.picks.has(o.id));
+const hasUnvoted = c => c.outfits.some(o => isVotable(o) && !votes.picks.has(o.id));
 const percent = (n, total) => total ? Math.round(n * 100 / total) : 0;
 const numberOfVotes = n => n + (n === 1 ? ' vote' : ' votes');
 const featured = ['izuku-midoriya', 'katsuki-bakugo', 'ochaco-uraraka', 'shoto-todoroki', 'all-might',
@@ -41,6 +41,10 @@ let sequence = [];
 function image(outfit, gen, size, eager = false) {
   return `<img src="./${escapeText(outfit.gens[gen].img)}-${size}.webp" alt="${escapeText(outfit.name)}, ${escapeText(outfit.label)}, Gen ${gen}"
     width="480" height="640" loading="${eager ? 'eager' : 'lazy'}" decoding="async">`;
+}
+
+function thumbnail(outfit, eager = false) {
+  return image(outfit, outfit.gens[2] ? 2 : generations(outfit)[0], 's', eager);
 }
 
 function stats(outfit) {
@@ -79,18 +83,21 @@ function matches() {
   return characters.filter(c => (!term || c.name.toLowerCase().includes(term)) &&
     (filters.faction === 'All' || factionOf(c) === filters.faction) &&
     (!filters.third || c.outfits.some(o => o.gens[3])) &&
-    (!filters.outfits || c.outfits.length > 1) && (!filters.unvoted || !complete(c)));
+    (!filters.outfits || c.outfits.length > 1) && (!filters.unvoted || hasUnvoted(c)));
 }
 
 function cardBadges(c) {
   const first = c.outfits[0];
+  const outfitCount = c.outfits.length > 1 ? `<span class="outfit-count">${c.outfits.length} outfits</span>` : '';
+  const voted = c.outfits.some(isVotable) && !hasUnvoted(c) ?
+    `<span class="voted" aria-label="All portraits voted on">${icon('check')}</span>` : '';
+  if (!isVotable(first)) return outfitCount + voted;
   const {winner, total} = stats(first);
   const pick = votes.picks.get(first.id);
   return `<span class="markers" aria-label="Generations">
     ${generations(first).map(g => `<span class="${pick?.gen === g ? 'picked' : ''}">${g}</span>`).join('')}
     </span>
-    ${c.outfits.length > 1 ? `<span class="outfit-count">${c.outfits.length} outfits</span>` : ''}
-    ${complete(c) ? `<span class="voted" aria-label="All portraits voted on">${icon('check')}</span>` : ''}
+    ${outfitCount}${voted}
     ${total ? `<span class="leader">${winner ? 'Gen ' + winner + ' leads' : 'Tie'}</span>` : ''}`;
 }
 
@@ -99,7 +106,7 @@ function renderCards() {
   $('#count').textContent = sequence.length;
   $('#grid').innerHTML = sequence.map(c => `
     <a class="card" href="#/c/${c.outfits[0].id}">
-      <div class="thumb">${image(c.outfits[0], 2, 's')}<div data-badges="${c.id}">${cardBadges(c)}</div></div>
+      <div class="thumb">${thumbnail(c.outfits[0])}<div data-badges="${c.id}">${cardBadges(c)}</div></div>
       <div class="card-title"><span>${escapeText(c.name)}</span>${icon('arrow')}</div>
     </a>`).join('');
   $('#empty').hidden = sequence.length > 0;
@@ -165,6 +172,12 @@ function renderDetail(c, outfit) {
   const prev = sequence[(i + sequence.length - 1) % sequence.length];
   const next = sequence[(i + 1) % sequence.length];
   const gens = generations(outfit);
+  const votable = isVotable(outfit);
+  const shortcuts = [
+    votable && `Press ${gens.join(' / ')} to vote`,
+    c.outfits.length > 1 && 'Use [ and ] to switch outfits',
+    sequence.length > 1 && 'Use ← and → to switch characters'
+  ].filter(Boolean).join(' · ');
   page.innerHTML = `
     <div class="pager">
       <a href="#/" class="return">${icon('back')} Characters</a>
@@ -180,7 +193,7 @@ function renderDetail(c, outfit) {
     </section>
     <div class="outfits" role="group" aria-label="Outfits">
       ${c.outfits.map(o => `<a href="#/c/${o.id}" data-outfit="${o.id}" aria-current="${o === outfit ? 'true' : 'false'}">
-        ${escapeText(o.label)}<span role="img" aria-label="Voted">${icon('check')}</span>
+        ${escapeText(o.label)}${isVotable(o) ? `<span role="img" aria-label="Voted">${icon('check')}</span>` : ''}
       </a>`).join('')}
     </div>
     <div class="compare">
@@ -190,14 +203,14 @@ function renderDetail(c, outfit) {
           <a href="${escapeText(outfit.gens[g].url)}" target="_blank" rel="noopener noreferrer">
             ${image(outfit, g, 'l')}<span>View original ${icon('open')}</span>
           </a>
-          <div class="ballot">
+          ${votable ? `<div class="ballot">
             <button class="action" data-vote="${g}">Vote Gen ${g}</button>
             <div class="share"></div>
-          </div>
+          </div>` : ''}
         </section>`).join('')}
     </div>
     <p class="hint" aria-live="polite" id="selection"></p>
-    <p class="shortcuts">Press ${gens.join(' / ')} to vote${c.outfits.length > 1 ? ' · Use [ and ] to switch outfits' : ''}${sequence.length > 1 ? ' · Use ← and → to switch characters' : ''}</p>`;
+    <p class="shortcuts">${shortcuts}</p>`;
   page.onclick = event => {
     const button = event.target.closest('[data-vote]');
     if (button) votes.choose(outfit, Number(button.dataset.vote));
@@ -209,11 +222,15 @@ function renderDetail(c, outfit) {
 }
 
 function updateDetail(outfit) {
+  for (const check of page.querySelectorAll('[data-outfit] span')) {
+    check.hidden = !votes.picks.has(check.parentElement.dataset.outfit);
+  }
+  if (!isVotable(outfit)) {
+    $('#selection').textContent = 'Only one version so far, nothing to vote on yet.';
+    return;
+  }
   const {counts, total} = stats(outfit);
   const pick = votes.picks.get(outfit.id);
-  for (const tab of page.querySelectorAll('[data-outfit]')) {
-    tab.querySelector('span').hidden = !votes.picks.has(tab.dataset.outfit);
-  }
   for (const g of generations(outfit)) {
     const panel = $(`[data-gen="${g}"]`);
     const count = counts[g] || 0;
@@ -348,7 +365,7 @@ async function init() {
   for (const c of characters) {
     c.outfits = c.outfits.map(o => ({...o, id: c.id + '/' + o.key, name: c.name}));
   }
-  portraits = characters.flatMap(c => c.outfits);
+  portraits = characters.flatMap(c => c.outfits).filter(isVotable);
   factions = [...new Set(['All', 'U.A. Faculty and Students', 'League of Villains', 'Shie Hassaikai',
     'Shiketsu Academy', 'Other', ...characters.map(factionOf).sort()])];
   votes = voteStore(characters, refresh);
@@ -357,12 +374,12 @@ async function init() {
   $('#voted').textContent = votes.picks.size;
   $('#progress').value = votes.picks.size;
   $('.strip').innerHTML = ['izuku-midoriya', 'katsuki-bakugo', 'shoto-todoroki'].map(id =>
-    `<a href="#/c/${id}">${image(byId.get(id).outfits[0], 2, 's', true)}</a>`).join('');
+    `<a href="#/c/${id}">${thumbnail(byId.get(id).outfits[0], true)}</a>`).join('');
   history.scrollRestoration = 'manual';
   window.addEventListener('hashchange', navigate);
   window.addEventListener('keydown', e => {
     if (!current || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.repeat) return;
-    if (/^[123]$/.test(e.key)) votes.choose(current, Number(e.key));
+    if (/^[123]$/.test(e.key) && isVotable(current)) votes.choose(current, Number(e.key));
     if (e.key === '[' || e.key === ']') {
       const tabs = $('.outfits');
       const active = tabs.querySelector('[aria-current="true"]');
