@@ -80,7 +80,7 @@ notice.onclick = event => {
 
 function matches() {
   const term = filters.search.trim().toLowerCase();
-  return characters.filter(c => (!term || c.name.toLowerCase().includes(term)) &&
+  return characters.filter(c => (!term || [c.name, ...(c.versions || [])].some(n => n.toLowerCase().includes(term))) &&
     (filters.faction === 'All' || factionOf(c) === filters.faction) &&
     (!filters.third || c.outfits.some(o => o.gens[3])) &&
     (!filters.outfits || c.outfits.length > 1) && (!filters.unvoted || hasUnvoted(c)));
@@ -190,6 +190,7 @@ function renderDetail(c, outfit) {
       <div class="tag">${escapeText(factionOf(c))}</div>
       <h1>${escapeText(c.name)}</h1>
       <p>${escapeText(c.blurb)}</p>
+      ${c.versions ? `<p class="versions">Covers all ${c.versions.length} versions of this character in the game: ${c.versions.map(escapeText).join(' · ')}. They share these portraits, so one vote counts for all of them.</p>` : ''}
     </section>
     <div class="outfits" role="group" aria-label="Outfits">
       ${c.outfits.map(o => `<a href="#/c/${o.id}" data-outfit="${o.id}" aria-current="${o === outfit ? 'true' : 'false'}">

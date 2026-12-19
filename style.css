@@ -294,6 +294,7 @@ footer {
 .tag { display: inline-block; transform: skew(-9deg); color: var(--ink); background: var(--gold); padding: 4px 12px; font-weight: 800; font-size: .88rem }
 .bio h1 { margin: 6px auto 8px; font-size: clamp(2.6rem,4.5vw,3.5rem) }
 .bio p,.results-heading p,.shortcuts { color: var(--quiet) }
+.bio .versions { margin: 10px auto 0; max-width: 62ch; font-size: .9rem; text-wrap: balance }
 .outfits {
   position: relative;
   display: flex;
