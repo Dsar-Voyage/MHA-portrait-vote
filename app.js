@@ -1,0 +1,327 @@
+import { VOTE_API } from './config.js';
+import { voteStore } from './votes.js';
+
+const $ = selector => document.querySelector(selector);
+const page = $('#page');
+const hero = $('.hero');
+const notice = $('#notice');
+const icons = {
+  search: '<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
+  arrow: '<path d="M4 12h16m-7-7 7 7-7 7"/>',
+  back: '<path d="M20 12H4m7-7-7 7 7 7"/>',
+  down: '<path d="m6 9 6 6 6-6"/>',
+  check: '<path d="m4 12 5 5L20 6"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/>',
+  open: '<path d="M14 3h7v7m0-7L10 14M10 4H4v16h16v-6"/>',
+  sort: '<path d="M7 3v18m-4-4 4 4 4-4m6 4V3m-4 4 4-4 4 4"/>',
+  layers: '<path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>',
+  circle: '<circle cx="12" cy="12" r="9" stroke-dasharray="3.4 3.7"/>',
+  close: '<path d="M5 5l14 14M5 19 19 5"/>'
+};
+function icon(name) {
+  return `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24">${icons[name]}</svg>`;
+}
+
+const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+  .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const factionOf = c => c.faction || 'Other';
+const generations = c => Object.keys(c.gens).map(Number);
+const percent = (n, total) => total ? Math.round(n * 100 / total) : 0;
+const numberOfVotes = n => n + (n === 1 ? ' vote' : ' votes');
+const featured = ['izuku-midoriya', 'katsuki-bakugo', 'ochaco-uraraka', 'shoto-todoroki', 'all-might',
+  'tsuyu-asui', 'shota-aizawa', 'eijiro-kirishima', 'momo-yaoyorozu', 'denki-kaminari', 'tenya-iida', 'kyoka-jiro'];
+const filters = {search: '', faction: 'All', third: false, unvoted: false, more: false};
+const sort = {key: 'votes', direction: -1};
+let characters, byId, factions, votes, current, route, rosterScroll = 0, dismissed = false;
+let sequence = [];
+
+function image(c, gen, size, eager = false) {
+  return `<img src="./img/${c.id}-g${gen}-${size}.webp" alt="${escapeText(c.name)}, Gen ${gen} portrait"
+    width="480" height="640" loading="${eager ? 'eager' : 'lazy'}" decoding="async">`;
+}
+
+function stats(c) {
+  const counts = votes.counts(c.id);
+  const gens = generations(c);
+  const total = gens.reduce((n, g) => n + (counts[g] || 0), 0);
+  const high = Math.max(...gens.map(g => counts[g] || 0));
+  const leaders = gens.filter(g => counts[g] === high);
+  const winner = total && leaders.length === 1 ? leaders[0] : 0;
+  return {c, counts, total, winner, label: winner ? 'Gen ' + winner : total ? 'Tie' : '—'};
+}
+
+function renderNotice() {
+  const status = votes.status();
+  notice.className = status.warning ? 'warning' : VOTE_API && status.text ? 'sending' : '';
+  const html = !status.text || (dismissed && !status.warning) ? '' :
+    `<div class="wrap">${icon('info')}<span>${status.text}</span>
+      ${status.retry ? '<button id="retry">Retry</button>' : ''}
+      ${!VOTE_API && !status.warning ? '<button id="dismiss" aria-label="Dismiss notice">' + icon('close') + '</button>' : ''}
+    </div>`;
+  if (notice.dataset.message !== html) {
+    notice.dataset.message = html;
+    notice.innerHTML = html;
+  }
+}
+notice.onclick = event => {
+  if (event.target.closest('#retry')) votes.retry();
+  if (event.target.closest('#dismiss')) {
+    dismissed = true;
+    renderNotice();
+  }
+};
+
+function matches() {
+  const term = filters.search.trim().toLowerCase();
+  return characters.filter(c => (!term || c.name.toLowerCase().includes(term)) &&
+    (filters.faction === 'All' || factionOf(c) === filters.faction) &&
+    (!filters.third || c.gens[3]) && (!filters.unvoted || !votes.picks.has(c.id)));
+}
+
+function cardBadges(c) {
+  const {winner, total} = stats(c);
+  const pick = votes.picks.get(c.id);
+  return `<span class="markers" aria-label="Generations">
+    ${generations(c).map(g => `<span class="${pick?.gen === g ? 'picked' : ''}">${g}</span>`).join('')}
+    </span>
+    ${pick ? `<span class="voted" aria-label="Voted Gen ${pick.gen}">${icon('check')}</span>` : ''}
+    ${total ? `<span class="leader">${winner ? 'Gen ' + winner + ' leads' : 'Tie'}</span>` : ''}`;
+}
+
+function renderCards() {
+  sequence = matches();
+  $('#count').textContent = sequence.length;
+  $('#grid').innerHTML = sequence.map(c => `
+    <a class="card" href="#/c/${c.id}">
+      <div class="thumb">${image(c, 2, 's')}<div data-badges="${c.id}">${cardBadges(c)}</div></div>
+      <div class="card-title"><span>${escapeText(c.name)}</span>${icon('arrow')}</div>
+    </a>`).join('');
+  $('#empty').hidden = sequence.length > 0;
+}
+
+function renderRoster() {
+  page.innerHTML = `
+    <div class="tools">
+      <h2>Characters <span id="count" aria-live="polite"></span></h2>
+      <label class="search">${icon('search')}<input id="search" type="search" placeholder="Search by name…" aria-label="Search by name"></label>
+      <button class="toggle" data-filter="third">${icon('layers')}Has Gen 3</button>
+      <button class="toggle" data-filter="unvoted">${icon('circle')}Not voted yet</button>
+    </div>
+    <div class="factions" role="group" aria-label="Filter by faction">
+      ${factions.map((f, i) => `<button data-faction="${i}">${escapeText(f)}</button>`).join('')}
+      <button id="more">More ${icon('down')}</button>
+    </div>
+    <div id="grid"></div>
+    <div id="empty" hidden><p>No characters match these filters.</p><button class="action" id="reset">Clear filters</button></div>`;
+  const search = $('#search');
+  search.value = filters.search;
+  search.oninput = () => {
+    filters.search = search.value;
+    renderCards();
+  };
+  function updateChips() {
+    for (const button of page.querySelectorAll('[data-filter]')) {
+      button.setAttribute('aria-pressed', filters[button.dataset.filter]);
+    }
+    for (const button of page.querySelectorAll('[data-faction]')) {
+      const i = Number(button.dataset.faction);
+      const active = filters.faction === factions[i];
+      button.hidden = i >= 6 && !filters.more && !active;
+      button.setAttribute('aria-pressed', active);
+    }
+    $('#more').setAttribute('aria-expanded', filters.more);
+    $('.factions').classList.toggle('expanded', filters.more);
+    $('#more').innerHTML = (filters.more ? 'Less ' : 'More ') + icon('down');
+  }
+  page.onclick = event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const {filter, faction} = button.dataset;
+    if (filter) filters[filter] = !filters[filter];
+    if (faction !== undefined) filters.faction = factions[faction];
+    if (button.id === 'more') filters.more = !filters.more;
+    if (button.id === 'reset') {
+      Object.assign(filters, {search: '', faction: 'All', third: false, unvoted: false});
+      search.value = '';
+      search.focus();
+    }
+    updateChips();
+    if (button.id !== 'more') renderCards();
+  };
+  updateChips();
+  renderCards();
+}
+
+function renderDetail(c) {
+  if (!sequence.includes(c)) sequence = characters;
+  const i = sequence.indexOf(c);
+  const prev = sequence[(i + sequence.length - 1) % sequence.length];
+  const next = sequence[(i + 1) % sequence.length];
+  const gens = generations(c);
+  page.innerHTML = `
+    <div class="pager">
+      <a href="#/" class="return">${icon('back')} Characters</a>
+      ${sequence.length > 1 ? `
+      <a href="#/c/${prev.id}" aria-label="Previous character">${icon('back')} <span>Previous</span></a>
+      <span>${i + 1} / ${sequence.length}</span>
+      <a href="#/c/${next.id}" aria-label="Next character"><span>Next</span> ${icon('arrow')}</a>` : ''}
+    </div>
+    <section class="bio">
+      <div class="tag">${escapeText(factionOf(c))}</div>
+      <h1>${escapeText(c.name)}</h1>
+      <p>${escapeText(c.blurb)}</p>
+    </section>
+    <div class="compare">
+      ${gens.map(g => `
+        <section class="panel" data-gen="${g}">
+          <div class="panel-heading"><h2>Gen ${g}</h2><span>Release ${escapeText(c.gens[g].release)}</span></div>
+          <a href="${escapeText(c.gens[g].url)}" target="_blank" rel="noopener noreferrer">
+            ${image(c, g, 'l')}<span>View original ${icon('open')}</span>
+          </a>
+          <div class="ballot">
+            <button class="action" data-vote="${g}">Vote Gen ${g}</button>
+            <div class="share"></div>
+          </div>
+        </section>`).join('')}
+    </div>
+    <p class="hint" aria-live="polite" id="selection"></p>
+    <p class="shortcuts">Press ${gens.join(' / ')} to vote${sequence.length > 1 ? ' · Use ← and → to switch characters' : ''}</p>`;
+  page.onclick = event => {
+    const button = event.target.closest('[data-vote]');
+    if (button) votes.choose(c, Number(button.dataset.vote));
+  };
+  updateDetail(c);
+}
+
+function updateDetail(c) {
+  const {counts, total} = stats(c);
+  const pick = votes.picks.get(c.id);
+  for (const g of generations(c)) {
+    const panel = $(`[data-gen="${g}"]`);
+    const count = counts[g] || 0;
+    const pct = percent(count, total);
+    const selected = pick?.gen === g;
+    panel.classList.toggle('selected', selected);
+    const button = panel.querySelector('button');
+    button.setAttribute('aria-pressed', selected);
+    button.innerHTML = selected ? icon('check') + ' Your pick · Gen ' + g : 'Vote Gen ' + g;
+    panel.querySelector('.share').innerHTML = `
+      <div><strong>${pct}%</strong> ${numberOfVotes(count)}</div>
+      <div class="track"><div style="width:${pct}%"></div></div>`;
+  }
+  $('#selection').textContent = (pick ? 'You picked Gen ' + pick.gen + '. You can change your vote anytime.' :
+    'Choose one portrait. You can change your vote anytime.') + (!VOTE_API ? ' Counts show your local picks.' : '');
+}
+
+const columns = [['name','Character'], ['winner','Winner'], ['votes','Votes'], ['split','Vote split']];
+function renderResults() {
+  page.innerHTML = `
+    <div class="results-heading"><h1>Results</h1>
+      <p>${!VOTE_API ? 'Only your local picks are shown. ' : ''}Community totals refresh about once a minute when voting is live. Ties count as no win.</p>
+    </div>
+    <div id="summary"></div>
+    <table>
+      <thead><tr>${columns.map(([key, title]) => `<th scope="col">${key === 'split' ?
+        title : `<button data-sort="${key}">${title} ${icon('sort')}</button>`}</th>`).join('')}</tr></thead>
+      <tbody></tbody>
+    </table>`;
+  page.onclick = event => {
+    const button = event.target.closest('[data-sort]');
+    if (!button) return;
+    const key = button.dataset.sort;
+    sort.direction = sort.key === key ? -sort.direction : key === 'votes' ? -1 : 1;
+    sort.key = key;
+    updateResults();
+  };
+  updateResults();
+}
+
+function updateResults() {
+  const rows = characters.map(stats);
+  $('#summary').innerHTML = [1, 2, 3].map(g => {
+    const n = rows.reduce((sum, r) => sum + (r.counts[g] || 0), 0);
+    const wins = rows.filter(r => r.winner === g).length;
+    return `<section data-gen="${g}"><h2>Gen ${g}</h2><strong>${numberOfVotes(n)}</strong>
+      <div>Leading on ${wins}<span> character${wins === 1 ? '' : 's'}</span></div></section>`;
+  }).join('');
+  for (const button of page.querySelectorAll('[data-sort]')) {
+    const active = button.dataset.sort === sort.key;
+    button.parentElement.setAttribute('aria-sort', active ? sort.direction === 1 ? 'ascending' : 'descending' : 'none');
+    button.querySelector('svg').outerHTML = icon(active ? 'down' : 'sort');
+  }
+  rows.sort((a,b) => {
+    const byName = a.c.name.localeCompare(b.c.name);
+    const diff = sort.key === 'name' ? byName : sort.key === 'votes' ? a.total - b.total : a.label.localeCompare(b.label);
+    return diff * sort.direction || byName;
+  });
+  $('tbody').innerHTML = rows.map(({c, label, counts, total}) => `<tr>
+    <th scope="row"><a href="#/c/${c.id}">${escapeText(c.name)}</a></th>
+    <td>${label}</td><td>${total}</td>
+    <td><div class="split">${generations(c).map(g => {
+      const n = counts[g] || 0;
+      return `<span data-gen="${g}" title="Gen ${g} · ${numberOfVotes(n)}">G${g} <b>${percent(n,total)}%</b></span>`;
+    }).join('')}</div></td></tr>`).join('');
+}
+
+function refresh() {
+  renderNotice();
+  $('#voted').textContent = votes.picks.size;
+  $('#progress').value = votes.picks.size;
+  if (current) updateDetail(current);
+  else if (route === 'results') updateResults();
+  else if (filters.unvoted) renderCards();
+  else for (const badge of page.querySelectorAll('[data-badges]')) {
+    badge.innerHTML = cardBadges(byId.get(badge.dataset.badges));
+  }
+}
+
+function navigate() {
+  const previous = route;
+  if (previous === 'home') rosterScroll = window.scrollY;
+  const hash = location.hash;
+  current = hash.startsWith('#/c/') ? byId.get(hash.slice(4)) : null;
+  route = current ? 'detail' : hash === '#/results' ? 'results' : 'home';
+  document.title = (current ? current.name + ' | ' : route === 'results' ? 'Results | ' : '') + 'MHA: Your Story — Portrait Vote';
+  $('#home-link').setAttribute('aria-current', route === 'results' ? 'false' : 'page');
+  $('#results-link').setAttribute('aria-current', route === 'results' ? 'page' : 'false');
+  hero.hidden = route !== 'home';
+  if (current) renderDetail(current);
+  else if (route === 'results') {
+    sequence = characters;
+    renderResults();
+  } else renderRoster();
+  renderNotice();
+  if (previous) $('#main').focus({preventScroll: true});
+  window.scrollTo(0, route === 'home' && previous === 'detail' ? rosterScroll : 0);
+}
+
+async function init() {
+  const response = await fetch('./data/characters.json');
+  if (!response.ok) throw new Error('Catalog unavailable');
+  const data = await response.json();
+  byId = new Map(data.characters.map(c => [c.id, c]));
+  characters = [...featured.map(id => byId.get(id)).filter(Boolean), ...data.characters.filter(c => !featured.includes(c.id))];
+  factions = [...new Set(['All', 'U.A. Faculty and Students', 'League of Villains', 'Shie Hassaikai',
+    'Shiketsu Academy', 'Other', ...characters.map(factionOf).sort()])];
+  votes = voteStore(characters, refresh);
+  $('#total').textContent = characters.length;
+  $('#progress').max = characters.length;
+  $('#voted').textContent = votes.picks.size;
+  $('#progress').value = votes.picks.size;
+  $('.strip').innerHTML = ['izuku-midoriya', 'katsuki-bakugo', 'shoto-todoroki'].map(id =>
+    `<a href="#/c/${id}">${image(byId.get(id), 2, 's', true)}</a>`).join('');
+  history.scrollRestoration = 'manual';
+  window.addEventListener('hashchange', navigate);
+  window.addEventListener('keydown', e => {
+    if (!current || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.repeat) return;
+    if (/^[123]$/.test(e.key)) votes.choose(current, Number(e.key));
+    if (e.key === 'ArrowLeft') $('[aria-label="Previous character"]')?.click();
+    if (e.key === 'ArrowRight') $('[aria-label="Next character"]')?.click();
+  });
+  navigate();
+  votes.start();
+}
+
+init().catch(() => {
+  page.innerHTML = '<p>Couldn’t load the portrait archive. Please reload the page.</p>';
+});

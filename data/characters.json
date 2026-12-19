@@ -1,0 +1,3414 @@
+{
+ "generated": "2026-12-19",
+ "source": "Dsar-Voyage/Dsar-Voyage-MHA-Public-Update",
+ "characters": [
+  {
+   "id": "all-might-retired",
+   "name": "All Might (Retired)",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "All Might, the retired Symbol of Peace: Japan's Number One hero for decades, until his last fight at Kamino, watched live across the country.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c7c63e1-19b1-4a65-beb4-862fa2dc2d3b.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3d69330-a281-40e9-8c01-59851ff0350e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "all-might",
+   "name": "All Might",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "All Might, the Symbol of Peace: Japan's Number One hero for decades, famous since a debut in which he carried more than a hundred people out of a disaster, laughing.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a9a52de-5650-4f04-8d88-4dd01c7cc9e2.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c589e93-7ad8-4e86-9d7d-a14adfc6816b.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "backdraft",
+   "name": "Backdraft",
+   "faction": "",
+   "blurb": "Backdraft, a Musutafu rescue pro who specializes in fire and disaster work.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/de19a8df-c171-4fba-93b0-237f6d5f1de3.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fab80353-cb33-4ca6-ad33-04cb2e5298fc.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "best-jeanist",
+   "name": "Best Jeanist",
+   "faction": "",
+   "blurb": "Best Jeanist, the Fiber Hero, real name Tsunagu Hakamata: a top-five pro ranked just behind Hawks, a fashion icon who has won the Best Jeanist award year after year, and head of his own agency in Tokyo, known for clean c",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/20777104-440b-4dc7-a7ea-f47a62a0b39c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b0dd6ec-b3bf-4fa3-8a37-cba8127591c3.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "bubble-girl",
+   "name": "Bubble Girl",
+   "faction": "",
+   "blurb": "Bubble Girl (Kaoruko Awata), a sidekick at Sir Nighteye's agency: upbeat, loud and quick to laugh.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c126fc2-8211-4a7e-9a7d-5d325411b288.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d53cde88-d7fe-48b8-a100-8f40b8821956.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "burnin",
+   "name": "Burnin",
+   "faction": "Endeavor's Agency Team",
+   "blurb": "Burnin (Moe Kamiji), one of Endeavor's Flaming Sidekickers and among the loudest: her hair is living flame that she throws and rides through the air.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e6645f68-d50a-44b8-a0ab-0651f0e0fc35.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e2b1dd5-c424-4452-979e-3eb5851de9d1.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "camie-utsushimi",
+   "name": "Camie Utsushimi",
+   "faction": "Shiketsu Academy",
+   "blurb": "Camie Utsushimi, a hero student at Shiketsu Academy and the breeziest face at a school famous for strict manners.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/578b6dc6-b413-4090-9b08-4ff450158488.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f30e48be-6e60-47a2-bbca-c0b90d4ed567.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b59abe9-495d-4641-989c-5188177c9d09.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "centipeder",
+   "name": "Centipeder",
+   "faction": "",
+   "blurb": "Centipeder (Juzo Moashi), a sidekick at Sir Nighteye's agency: courteous and methodical, he runs its surveillance and its restraints.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4dbfc233-7551-4335-86da-f3fe23afc57c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e8b4bb8-6df4-47a3-a290-70765457f4e6.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "chitose-kizuki",
+   "name": "Chitose Kizuki",
+   "faction": "",
+   "blurb": "Chitose Kizuki, a Deika City journalist and editor with a hunter's instinct for a story; her interviews get people to say more than they meant.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdfe1a6e-d784-44bb-a1fe-21b4063111b6.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/80e763a9-66b3-4ee9-a187-dd55ae94340e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "chronostasis",
+   "name": "Chronostasis",
+   "faction": "Shie Hassaikai",
+   "blurb": "Hari Kurono, called Chronostasis, closest aide to Kai Chisaki (Overhaul), who runs the Shie Hassaikai: rarely far from him and trusted with more of his plans than anyone.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/230b2ae1-d98b-4ab4-8cad-e9024df4c365.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/630a8c85-ccb6-4a65-afd7-be328ee5386f.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "commission-president",
+   "name": "Commission President",
+   "faction": "Hero Public Safety Commission",
+   "blurb": "The President of the Hero Public Safety Commission, known to the public only by her title: head of the body that licenses every hero in Japan, writes the rules for hero work and presents the Hero Billboard Chart JP.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cc187889-2853-424c-9eb0-83c63980d86a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/037f7b86-fd8b-4ef6-8b5e-04986d775672.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "crust",
+   "name": "Crust",
+   "faction": "",
+   "blurb": "Crust, a high-ranking pro hero known for rescue-first heroics and an open heart: he throws himself in front of casualties and is not embarrassed to cry afterward.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/515c9e04-3c8b-4df2-b353-36e8e9ad6eca.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/52176c0c-af35-4b60-a39f-38c87f865139.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "dabi",
+   "name": "Dabi",
+   "faction": "",
+   "blurb": "Dabi, a burn-scarred villain whose blue flames burn hotter than ordinary fire.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/abd9b499-7bf5-4641-9114-03930831d50e.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/466828b3-baf7-44ec-9322-a9994fc6a840.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "dai",
+   "name": "Dai",
+   "faction": "",
+   "blurb": "Dai is a middle-school boy who admires heroes and wonders whether his own modest Quirk can have a place in that world.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6e558e59-b748-452d-b6bd-bbea9565206a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/da089430-ec47-4cbf-8d54-08122706ff3f.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "dark-shadow",
+   "name": "Dark Shadow",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Dark Shadow, the sentient shadow creature that is Fumikage Tokoyami's Quirk, now known to the whole country from the Sports Festival broadcast.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f9756261-bcce-4f99-a7d1-2163680eabdd.png",
+     "release": "11.13"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/db7aa185-52a1-4376-b256-0897d6d80b76.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c43a40b-1648-4293-9ff7-3cfd3285593c.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "death-arms",
+   "name": "Death Arms",
+   "faction": "",
+   "blurb": "Death Arms, an established Musutafu street pro known for raw strength and for charging in first, shouting warnings.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dddf692a-3369-461d-91c0-7ed2e39ea3ca.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b892c152-8cf4-407a-b750-023608e886d3.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "deidoro-sakaki",
+   "name": "Deidoro Sakaki",
+   "faction": "Shie Hassaikai",
+   "blurb": "Deidoro Sakaki, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers: a loud, quick-tempered drinker whose Quirk throws nearby opponents off balance.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dedd0418-84c1-45e9-a23d-8175cb963bcd.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f83ca771-b90c-4973-bc36-b98029773a3d.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "denki-kaminari",
+   "name": "Denki Kaminari",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Denki Kaminari, hero name Chargebolt, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8e2fa231-0367-4046-800f-3d75d797bc0e.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b0a4da3-9df2-48c7-a92c-f022cc835015.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c8c917b-a264-45ea-862c-4479f33edbe6.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "ectoplasm",
+   "name": "Ectoplasm",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Ectoplasm, a pro hero on U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/712fc54c-32f5-4c26-a1e5-4e59ac809f32.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6614bec6-6e1f-447a-82ea-8041eb00f4bb.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "edgeshot",
+   "name": "Edgeshot",
+   "faction": "",
+   "blurb": "Edgeshot, the Ninja Hero (real name Shinya Kamihara): one of Japan's top ten heroes and a byword for precision, who ends incidents with a few exact strikes, credits the heroes around him and does not chase the spotlight.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/72d06764-ea56-438c-9cdc-1d45cc4ab41d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a9ddd3b-4cb9-4a00-8895-51622159f4d1.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "eijiro-kirishima",
+   "name": "Eijiro Kirishima",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Eijiro Kirishima, hero name Red Riot, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d5d3fd3f-8214-455d-9a69-aec71091db8f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d22d1010-68b6-41cd-85eb-5488d3ff81b8.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d385311-f403-4177-98d2-9ead5007b405.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "endeavor",
+   "name": "Endeavor",
+   "faction": "Endeavor's Agency Team",
+   "blurb": "Endeavor, the Flame Hero, real name Enji Todoroki: Japan's highest-ranked hero after All Might, record holder for incidents resolved and head of the Endeavor Hero Agency in Tokyo.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/be451b1f-44fb-4f8b-b447-9d86a7d2c908.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cba7ae17-e81a-4a18-ad94-7b4290a5f88e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "eri",
+   "name": "Eri",
+   "faction": "",
+   "blurb": "Eri, a small child kept out of sight in the Shie Hassaikai compound's Restricted Wing; almost nobody outside the house knows she exists.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/46abfded-aa21-4966-9a4d-db8ed56a8f50.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/63b39a6b-dbb6-4887-8981-c9240bdf323b.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "ethan-drive",
+   "name": "Ethan Drive",
+   "faction": "",
+   "blurb": "Ethan Drive, the pilot identified as Bravo Leader, leads the fighter squadron working alongside Star and Stripe.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f9c746b-1d5d-428f-a660-dc5f31866cc8.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6af0af69-6a44-439c-8a3a-d46bfa75a8a3.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "fat-gum",
+   "name": "Fat Gum",
+   "faction": "",
+   "blurb": "Fat Gum, the BMI Hero (real name Taishiro Toyomitsu), an Osaka pro whose agency works drug crime and street violence, known for a huge appetite, a body criminals sink into and his popularity with shopkeepers.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/38494733-218d-4edc-83e3-f6edef00ab0b.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb6d4a16-b22b-405c-a51e-a9df9fc2bfc6.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "fourth-kind",
+   "name": "Fourth Kind",
+   "faction": "",
+   "blurb": "Fourth Kind, a stern, impatient pro hero with an agency on Hero Agency Row who fights hand to hand with four powerful arms.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/792d602d-d1cd-45f2-aa54-4bb1cf5d637d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9fc15831-c328-43ab-a0e1-613c41bfa28c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "fumikage-tokoyami",
+   "name": "Fumikage Tokoyami",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Fumikage Tokoyami, hero name Tsukuyomi, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6696028a-bf39-4bb3-b6ba-780edda19465.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/de995fe4-9ca3-46af-984f-cea6b28920d3.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/67070d6b-ced8-46c6-b8d2-acd0f4b79aca.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "futo-nagashira",
+   "name": "Futo Nagashira",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Futo Nagashira is an adult student in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c324827-1938-431e-8ab1-09c6acbb744c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/99aaaf07-c9be-4da4-9763-58514f2c0b3a.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gang-orca",
+   "name": "Gang Orca",
+   "faction": "",
+   "blurb": "Kugo Sakamata, the pro hero Gang Orca, a longtime top-ten hero: an orca heteromorph often taken for a villain, and one of the field's most rigorous professionals.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/315a52b3-6bfb-47bb-9494-7e06e0e5d944.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c24b8ae7-2e12-4ad2-bf33-4536d48c77d2.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gashly-eijiju",
+   "name": "Gashly Eijiju",
+   "faction": "",
+   "blurb": "Gashly Eijiju, generally called Gashly, is a dangerous Tartarus escapee associated with All For One's forces.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9345e7b9-efdf-4d7d-8817-c368f3df5235.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/09df5e45-c47f-4d47-8b75-0c0848ec0d91.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gentle-criminal",
+   "name": "Gentle Criminal",
+   "faction": "",
+   "blurb": "Danjuro Tobita, self-styled Gentle Criminal: a theatrical gentleman villain who stages and films small crimes for an online channel few watch, to put his name in history.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab4150b7-2b5e-497e-bb91-f20a11c4e878.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee8f8df3-bb42-4753-9433-52674665cb28.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "geten",
+   "name": "Geten",
+   "faction": "Meta Liberation Army",
+   "blurb": "Geten, a cold, white-haired young man who lives at the private villa on Gunga Mountain and drills its weekend guests; caretakers and guests defer to him, and he answers only to the villa's owner.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/83114efa-a185-41fd-be53-59d3eaeac83a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c90a6be6-eea0-4a33-8a72-96e1637d6c17.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gigantomachia",
+   "name": "Gigantomachia",
+   "faction": "",
+   "blurb": "Gigantomachia, a colossal man who serves one master and keeps to the deep ravines of the Mountain Slopes, away from trails and towns; almost nobody has heard of him.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b70003c3-10b6-4177-b826-b18e9a1cc00b.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c7120761-7476-424e-b511-dbdd7881b7ed.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "giran",
+   "name": "Giran",
+   "faction": "Villain Brokers",
+   "blurb": "Giran, the best-known broker in Japan's underworld, who sells introductions, muscle, hideouts and illegal gear to anyone and takes no side.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/907d678f-34fd-4c9c-b6cf-cc570ab78dbb.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/146a6768-d6c9-47e0-b0fa-7d06404653de.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gori",
+   "name": "Gori",
+   "faction": "Japanese Police",
+   "blurb": "Gori is a Japanese police officer with a bulky human body and the head of a mountain gorilla.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eee132c8-7b41-42aa-8289-392cc52d44a7.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d36a23f9-53a6-4378-ba54-dd7f1e44c4d9.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gran-torino",
+   "name": "Gran Torino",
+   "faction": "",
+   "blurb": "Gran Torino (real name Sorahiko Torino), a retired pro hero almost nobody remembers, who taught at U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3a71bda-9448-4b80-b9de-384e938c374a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/51834385-7ac1-4157-a57d-7db7dcedbbb2.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "gunhead",
+   "name": "Gunhead",
+   "faction": "",
+   "blurb": "Gunhead, a battle hero with a small agency who teaches the capture martial arts he fights with; his costume is all menace, his manner all gentleness.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/77f8890b-ec6c-412d-99bf-a3c34d76d2de.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b214b942-4ea6-4427-b436-95937ea44006.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "hanta-sero",
+   "name": "Hanta Sero",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Hanta Sero, hero name Cellophane, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d149417b-0ca9-4689-b2f7-a6b812f2530f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdc5a870-a672-4381-b117-0398599dc6b0.png",
+     "release": "12.15"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1cc58f83-0916-4033-9105-26ba907b68b9.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "hawks",
+   "name": "Hawks",
+   "faction": "Hawks' Agency Team",
+   "blurb": "Hawks, the Wing Hero: the youngest hero ever to reach the top ten, ranked just behind Endeavor, and head of a small agency in Fukuoka.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ecd32f0-c15f-4d99-9da0-20770ee38d7c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/10157387-3dd4-41ea-a95a-dee183274fc9.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "hiryu-rin",
+   "name": "Hiryu Rin",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Hiryu Rin, hero name Long Weizi, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5d2bc45f-b0fb-4215-8021-147e49956b69.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2972a618-6af5-4003-9694-cd3e95fa1995.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5bae4832-b0dc-4ff7-ba3a-1074d3039d52.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "hitoshi-shinso",
+   "name": "Hitoshi Shinso",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Hitoshi Shinso, a first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f13965eb-e6fc-42dd-87d4-53aa3a7535e9.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b392a72-6ced-4550-bc90-3935c4a28467.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9bb4ecad-47a7-4c27-a5ba-f65eea6bf1d4.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "hood",
+   "name": "Hood",
+   "faction": "League of Villains",
+   "blurb": "Hood, a rare Nomu who learns as he fights.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb6e62b3-c373-4095-8e78-ec912cb6457a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/93cf6665-53d0-406b-ab96-f27654d1d4eb.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0447e75d-5d0e-4920-abd2-7ac058a35037.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "hosu-winged-nomu",
+   "name": "Hosu Winged Nomu",
+   "faction": "League of Villains",
+   "blurb": "A winged Nomu: a flying snatcher that dives, seizes a person in his talons and carries them off.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/14ced654-1d73-496c-99af-e371f151401c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cee881ba-8c12-4567-a330-7f326512fca4.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/60a5c3da-9d38-44d1-b095-2e6537deaf62.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "hound-dog",
+   "name": "Hound Dog",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Hound Dog (Ryo Inui), a pro hero and U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba3302b9-16c2-41f7-b5f6-5bef21d071a0.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/648c7f9d-3a92-4ed8-9223-4fa74763e63c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "ibara-shiozaki",
+   "name": "Ibara Shiozaki",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Ibara Shiozaki, hero name Vine, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3383d061-6fc5-4faa-b783-9c42b454f5f8.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c2b37720-5a6a-46d5-9d26-915c298e18db.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/08ca55e8-e8b8-4b2e-8a52-490dc9667370.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "inasa-yoarashi",
+   "name": "Inasa Yoarashi",
+   "faction": "Shiketsu Academy",
+   "blurb": "Inasa Yoarashi, a first-year in Shiketsu Academy's hero course: huge, loud and painfully sincere, in love with heroes, passion and U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b5b01981-77dc-48c2-a955-1ea05dd7e46c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8a8ac47-13e5-4793-bafd-7003f78e3bfd.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ffbd2429-d6ee-4d02-9709-44e6e5f6dd42.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "inko-midoriya",
+   "name": "Inko Midoriya",
+   "faction": "",
+   "blurb": "Inko Midoriya, Izuku Midoriya's mother, a civilian who has raised him largely on her own in a modest apartment while her husband, Hisashi Midoriya, works overseas.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a276de4-ab45-419d-9d55-f1f74df61ae2.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f14ecdfa-713b-4c98-9390-c6fcff61e23d.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "itsuka-kendo",
+   "name": "Itsuka Kendo",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Itsuka Kendo, hero name Battle Fist, class representative of Class 1-B in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/820cd8a1-0dea-4f65-b5d8-a2761c07e25f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/aa472c09-301d-427b-8412-4ee0849e9f40.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0290a6c7-b329-4f8d-990d-fac067c917ad.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "izuku-midoriya",
+   "name": "Izuku Midoriya",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Izuku Midoriya, hero name Deku, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9a83847-d1ac-433c-89bb-3daaa688fefb.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c423389d-6229-4a45-acc4-87ced3a1d583.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b2d0ff7f-877f-4529-929f-1c82a6371902.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "jurota-shishida",
+   "name": "Jurota Shishida",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Jurota Shishida, hero name Gevaudan, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b432d36d-0faf-40e9-88d2-774dfed4dbe0.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/39a8c808-a4ea-4f88-9256-aa13630ec933.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3f146ac3-37eb-4c24-a11a-4ae97f4f2768.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "juzo-honenuki",
+   "name": "Juzo Honenuki",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Juzo Honenuki, hero name Mudman, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/60732ba0-7d1b-46cc-b8ca-9f95d332f1ed.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9fc2318c-455b-441a-9875-c11bb77c2bf3.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a122174-97b9-4e8c-a808-37cd1e63b23a.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "kamui-woods",
+   "name": "Kamui Woods",
+   "faction": "",
+   "blurb": "Kamui Woods (Shinji Nishiya), a popular, rising Musutafu pro known for fast, clean captures that bind several villains at once, and as the hero whose capture Mount Lady took at her debut the spring before the entrance ex",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e133a803-058e-4654-9f7c-619140ea0848.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a4647825-be4d-452e-98d2-8ec809d457d2.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "katsuki-bakugo",
+   "name": "Katsuki Bakugo",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Katsuki Bakugo, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/68106574-997b-4398-b888-811707bd096e.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/56454f8f-0206-4303-9ff1-871e5a4a2fcb.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d39ac4d-2cb9-45b8-8bdf-007b87c499ca.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "kinoko-komori",
+   "name": "Kinoko Komori",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Kinoko Komori, hero name Shemage, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/984ae291-de65-4430-a775-281df6ade99a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa220941-8c60-41b3-9099-a3af79a784d7.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c046084-fc9f-4442-8fca-c803506bf1a2.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "koji-koda",
+   "name": "Koji Koda",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Koji Koda, hero name Anima, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1dcdf9c8-54e6-480f-938b-c3f7665adc99.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8734bc05-ab05-47de-a637-425d575a6cbf.png",
+     "release": "12.15"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e909f320-aa9c-4a67-8963-dec214150523.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "kojiro-bondo",
+   "name": "Kojiro Bondo",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Kojiro Bondo, hero name Plamo, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/69f02b6b-a451-49af-9cf4-07b2ee5619c6.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/663bf7f3-84ce-481d-95b8-266012361289.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ae14639e-a08c-41f4-85e6-b821a0c2fbf8.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "koki-terumoto",
+   "name": "Koki Terumoto",
+   "faction": "",
+   "blurb": "Koki Terumoto is a hidden, isolated boy encountered in the aftermath of the war.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a9d66f2b-ffa3-4f60-9ae8-07bbbd4d9df0.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/68c2a23a-f4ae-42a7-b346-3a11924b903b.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "komari-ikoma",
+   "name": "Komari Ikoma",
+   "faction": "",
+   "blurb": "Komari Ikoma is a teacher at Masegaki Primary School, responsible for children whose powerful Quirks and collective defiance have made ordinary classroom authority difficult to maintain.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/619b5ec7-c2ed-48dd-86d4-2ea97f80cd99.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f8c98b5b-b220-4e83-9e09-75dfa2549d6f.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "kosei-tsuburaba",
+   "name": "Kosei Tsuburaba",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Kosei Tsuburaba, hero name Tsuburaba, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2df8cf50-16e6-49a6-88b4-be5b10699905.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5ffb663-215e-4548-af09-6256013cb6ec.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/58dc5f27-fd0f-47ec-bc04-0a793d7559c1.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "kota-izumi",
+   "name": "Kota Izumi",
+   "faction": "",
+   "blurb": "Kota Izumi, a small child who lives at the Wild Wild Pussycats' lodge in the care of Mandalay, a cousin of one of his parents.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c310c82c-3374-4161-a9cb-5ecabb3abc5d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/84b5254c-d370-4c58-a8b5-2a99787b04bd.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "kunieda",
+   "name": "Kunieda",
+   "faction": "",
+   "blurb": "Kunieda is a dangerous Tartarus escapee serving All For One, with a plant-producing Quirk that can turn an occupied battlefield into a growing trap.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e314a932-818a-4a94-b321-c07ad60e46e5.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c09b489-b02c-47ab-882f-58bf69a911f8.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "kurogiri",
+   "name": "Kurogiri",
+   "faction": "League of Villains",
+   "blurb": "Kurogiri, the League of Villains' warp-gate villain: Tomura Shigaraki's guardian and minder, and bartender of the League's hidden bar.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d49022d6-563e-4b6b-aed1-42fc56ce08d0.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7166cbd7-f46f-4dbe-9a8f-fb628cd97ccd.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "kyoka-jiro",
+   "name": "Kyoka Jiro",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Kyoka Jiro, hero name Earphone Jack, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe894d41-2b24-4909-bae7-517eada12d05.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f21929eb-1959-4738-86da-ad5ff8725484.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d948720a-0498-4752-97bb-63455b351d9d.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "kyudai-garaki",
+   "name": "Kyudai Garaki",
+   "faction": "",
+   "blurb": "Kyudai Garaki, the elderly director of Jaku General Hospital, a geriatric doctor respected across the region who still makes rounds on the Patient Wards.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/09459157-1605-4312-9992-2b98be602408.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1ff5b0bd-064d-42c0-8ad3-22bc9aae306e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "la-brava",
+   "name": "La Brava",
+   "faction": "",
+   "blurb": "La Brava, Gentle Criminal's devoted partner, who runs the camera and keyboard behind his videos.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d736faa-948e-459c-9c7b-7ee099cae7be.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d02d6fd3-52ad-470d-81da-5b41e396053f.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "lady-nagant",
+   "name": "Lady Nagant",
+   "faction": "",
+   "blurb": "Kaina Tsutsumi, formerly the pro hero Lady Nagant, is a prisoner in Tartarus when she first enters the story.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/02a5b189-6c73-43f1-808c-9424c0e27e82.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b09ead4-a68d-489c-84f6-548cb1ed3a6c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "lunch-rush",
+   "name": "Lunch Rush",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Lunch Rush, the Cook Hero: a pro hero who runs Lunch Rush's Cafeteria and feeds all of U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9f7e3ef-6445-496a-85a8-c872408663d7.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/243b1ac6-4db2-4b40-81eb-63a609b7c4e5.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "magne",
+   "name": "Magne",
+   "faction": "",
+   "blurb": "Magne, a trans woman and wanted villain who fights with her Magnetism Quirk and a huge cloth-wrapped weapon.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0c3dcfd5-b172-4ade-8012-6dd2617e3205.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9db76c3-626a-4e31-83a6-6709ecfca2af.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mandalay",
+   "name": "Mandalay",
+   "faction": "Wild Wild Pussycats",
+   "blurb": "Mandalay (Shino Sosaki), leader of the Wild Wild Pussycats, a four-hero mountain rescue team with its own forest, and a telepath who speaks into many minds at once.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/317a0546-0eea-4271-8588-215029a554cf.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/55b93c73-87e4-48f7-aa91-e06276d16c07.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "manual",
+   "name": "Manual",
+   "faction": "",
+   "blurb": "Manual, a pro hero with a small agency of his own, doing water-based rescue and support while flashier heroes take the spotlight.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ee22d7a-e8fd-4929-baca-8690ae6ef94d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/204a00ee-a716-4689-8329-85e0a9c0f0be.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "masaru-bakugo",
+   "name": "Masaru Bakugo",
+   "faction": "",
+   "blurb": "Masaru Bakugo, Katsuki Bakugo's father and Mitsuki Bakugo's husband, who works in fashion: the quiet voice in a loud household.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dcadb23f-cfe7-4ab9-8456-7416e0af395e.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a5eb50e-6081-4ad0-af5f-24c78d202a34.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mashirao-ojiro",
+   "name": "Mashirao Ojiro",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Mashirao Ojiro, hero name Tailman, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d81f8221-e4e1-4160-92a5-4a55b641a1a0.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8369e92f-3c13-44b5-95ad-b6089afc5763.png",
+     "release": "12.15"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b75397ff-a257-4cb9-969d-629ea12ab9ca.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "mei-hatsume",
+   "name": "Mei Hatsume",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Mei Hatsume, a first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d008057-3ed6-4bc7-a378-fe84eb9baf2f.png",
+     "release": "12.04"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d70fc863-8ad6-4e6c-8f91-e844221d5246.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b7c88b5d-dcef-4a80-8a55-6a726b832286.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "mezo-shoji",
+   "name": "Mezo Shoji",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Mezo Shoji, hero name Tentacole, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ca97db35-99bf-4aaf-8ee8-8b15a1a7b95d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/15cdf643-e664-458c-a2c4-66ab1490f448.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a2f000a3-2bab-4d7e-be82-0e4e27f931e4.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "mimic",
+   "name": "Mimic",
+   "faction": "Shie Hassaikai",
+   "blurb": "Joi Irinaka, called Mimic, a senior member of the Shie Hassaikai, loyal to the house and to Kai Chisaki (Overhaul): he keeps the tunnels under the compound, moving their walls and doors from inside the concrete.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8ab3b03-85c2-4f5e-8a5c-6ebbfb7de52d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/958cccd1-b408-4962-9e8b-d2585eb32ebe.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mina-ashido",
+   "name": "Mina Ashido",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Mina Ashido, hero name Pinky, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/16a1f407-18c7-4fa9-97a8-4add2241b50a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e180ee8b-cc4f-49d9-9d45-22ce02704bd1.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d0baf332-a243-4aeb-9dc1-0b4cb98c4ef5.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "minoru-mineta",
+   "name": "Minoru Mineta",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Minoru Mineta, hero name Grape Juice, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9e9f4d83-6ca7-4327-aec6-20f46acc2831.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/11f0d040-cf20-480c-bc3a-c1214db0c9ef.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mirko",
+   "name": "Mirko",
+   "faction": "",
+   "blurb": "Mirko, the Rabbit Hero (real name Rumi Usagiyama): a top-ranked solo pro who works without sidekicks and goes wherever the fight is.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1cdf0f7a-d4e1-4f32-a9f7-957eb25d9343.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a8809a5-c6b0-477b-a463-ee9b26f54eb4.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mitsuki-bakugo",
+   "name": "Mitsuki Bakugo",
+   "faction": "",
+   "blurb": "Mitsuki Bakugo, Katsuki Bakugo's mother and Masaru Bakugo's wife, a designer, as blunt and loud as her son and the one person who can out-shout him.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c8ae720-2849-4fee-b162-90f7fc496739.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c67bbb4b-6f4b-49e5-93e2-0e12815be5ae.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "moko-tamashi",
+   "name": "Moko Tamashi",
+   "faction": "",
+   "blurb": "Moko Tamashi is the civilian woman remembered as the last person All Might saved at Kamino before his retirement.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9106419-f839-4795-9aaf-8794a53011d1.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0308100e-d3df-474c-9fe0-76d81f8e3c63.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9febaa7f-c74c-4637-a3d0-40ae46c48621.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "momo-yaoyorozu",
+   "name": "Momo Yaoyorozu",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Momo Yaoyorozu, hero name Creati, 1-A's vice class representative in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eab97826-0cbc-40ce-90d2-ee1889cd5fa0.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3113fcc2-63b3-4ba0-b756-acec5eccc6b1.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/970eb71c-347a-4e04-b3e2-dbdd6474d91e.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "moonfish",
+   "name": "Moonfish",
+   "faction": "",
+   "blurb": "Moonfish, a serial killer under a death sentence, held at the start of the year in the Maximum-Security Cell Block.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/67a52920-d1e5-4a2a-9d2b-ffce6c240d1d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d10bdb83-e33c-4c0e-b4e2-4df1c01cc3b4.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mount-lady",
+   "name": "Mount Lady",
+   "faction": "",
+   "blurb": "Mount Lady (Yu Takeyama, Mt.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed547eee-0e1a-4af8-b878-855e616d9da5.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9cff71aa-72b0-404e-9a1d-f3c3e30caf8d.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mr-aoyama",
+   "name": "Mr. Aoyama",
+   "faction": "",
+   "blurb": "Mr.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0208cdcf-4127-4f6a-ab61-adb3ef0cc127.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bf1b6fa4-419e-4734-9ba1-18173d039c7c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mr-compress",
+   "name": "Mr. Compress",
+   "faction": "",
+   "blurb": "Mr.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8c9173b-a4eb-48c7-a10b-9f53b960e7e5.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/55786a9e-85e1-4528-896e-ef55e0398ad4.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mrs-aoyama",
+   "name": "Mrs. Aoyama",
+   "faction": "",
+   "blurb": "Mrs.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9d342cc6-b08a-4604-9929-9c007ddf7c21.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e485290-8784-4324-a45b-7f3b4b169c4e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "ms-joke",
+   "name": "Ms. Joke",
+   "faction": "",
+   "blurb": "Ms.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/33f6a978-cd04-4f6d-9e39-7e4d3e500541.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e56093ef-3ed1-4ef3-b40a-1bd5067a6e9c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "mustard",
+   "name": "Mustard",
+   "faction": "",
+   "blurb": "Mustard, a young villain who hides in a cloud of knockout gas and backs it with a handgun; he despises U.A.'s hero students as pampered elites.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9c7b2066-4ac3-4e42-af0a-df6cc78453ff.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/acc797c6-0339-4a41-9518-96b551c212f6.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "nagamasa-mora",
+   "name": "Nagamasa Mora",
+   "faction": "Shiketsu Academy",
+   "blurb": "Nagamasa Mora, an upperclassman in Shiketsu Academy's hero course who takes the school's public conduct seriously.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6cc157c8-74e5-4d2b-8f6a-57437a72628c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/905961b4-cef5-4cdc-998d-2c55a952779f.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/080b85ad-e65a-4b2b-a63f-10ce02890d0d.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "naomasa-tsukauchi",
+   "name": "Naomasa Tsukauchi",
+   "faction": "Japanese Police",
+   "blurb": "Naomasa Tsukauchi, a detective at Musutafu Police Headquarters who works the city's major Quirk crimes and is the force's steadiest link to the hero agencies.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a3d8c00a-dee0-4b8e-85b5-0a7b926934d6.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7e1f78d1-6246-4b4a-bb1b-d3da26044d72.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "native",
+   "name": "Native",
+   "faction": "",
+   "blurb": "Native, a working pro hero who patrols Main Street on foot: break-ins, bag snatchers, traffic accidents, lost commuters and fans wanting photos.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4155f24e-baf2-4206-bf6c-07d168e74589.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/19559f22-ad86-42f5-b625-7522f2771df0.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "natsuo-todoroki",
+   "name": "Natsuo Todoroki",
+   "faction": "",
+   "blurb": "Natsuo Todoroki, the second son of the pro hero Endeavor and Rei Todoroki, a college student in medical welfare who lives away from the family home and wants nothing to do with hero work or his father's name.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/84d11524-c6fa-4438-ad47-7b4ab1a571bf.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd5a3345-7354-4a29-a0a0-0d094bee82da.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "neito-monoma",
+   "name": "Neito Monoma",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Neito Monoma, hero name Phantom Thief, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e948677a-8782-43f0-ba3a-b9facad1ff37.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9dfffb60-155c-4df6-94f5-a3638640c0ac.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/57f584a0-759b-4c94-ae70-935809ca5654.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "nejire-hado",
+   "name": "Nejire Hado",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Nejire Hado, hero name Nejire Chan, a third-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4373d7c-0e26-4bfd-8588-c61b5a7b5d56.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f0a499bb-d6b2-4260-b664-6751319cc04d.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/aeb2adbd-f5ae-473d-8954-daea8f44f6ef.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "nemuri-kayama",
+   "name": "Nemuri Kayama",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Nemuri Kayama, the R-Rated Hero Miss Midnight (her hero name; it is never the hour): a pro hero on U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fe919423-45f8-417b-a5fb-2fd42f85c8f8.png",
+     "release": "11.11"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c60e1cee-8b5c-44cf-813b-900e8621d1aa.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "nirengeki-shoda",
+   "name": "Nirengeki Shoda",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Nirengeki Shoda, hero name Mines, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed6ea05e-5446-4f93-8a35-48c1fb0484e1.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/65a1771f-e096-4045-ab6f-8c40c49de23b.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/feab5f42-4d87-4ed8-9bf5-294c50553f7d.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "ochaco-uraraka",
+   "name": "Ochaco Uraraka",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Ochaco Uraraka, hero name Uravity, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5e5b3fa9-d734-432f-ad32-3c706c1ee58a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c23e3504-cffd-45f8-8990-b1bb6b38b5be.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6babcfa4-d807-418d-8956-78069e053a1e.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "onima",
+   "name": "Onima",
+   "faction": "Endeavor's Agency Team",
+   "blurb": "Onima is a licensed pro hero and one of Endeavor's agency sidekicks, part of the working team behind a highly visible leading hero.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/78d4c6f5-d3c5-4e75-bf49-994c4483679c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ad5921f1-20df-428a-b565-d5d167129e66.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "overhaul",
+   "name": "Overhaul",
+   "faction": "Shie Hassaikai",
+   "blurb": "Kai Chisaki, called Overhaul: second-in-command of the Shie Hassaikai, a yakuza house listed as a designated villain group, which he runs in its old boss's name while the old man lies in a coma.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/792da462-f3f9-445c-a5fd-84e30f2cd8e9.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b233e1a-695e-4ad9-ba68-e09488e949ef.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "pixie-bob",
+   "name": "Pixie-Bob",
+   "faction": "Wild Wild Pussycats",
+   "blurb": "Pixie-Bob (Ryuko Tsuchikawa), the Wild Wild Pussycats' earth specialist: her Earth Flow Quirk reshapes whole hillsides and raises moving earth beasts.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c781bbdf-1706-4ddb-8111-bcced0fccbf7.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2346e5ce-93d5-4c7a-a452-42f89522c32e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "pony-tsunotori",
+   "name": "Pony Tsunotori",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Pony Tsunotori, hero name Rocketti, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4a1ada9a-a159-47e6-af84-ce622cf53dbf.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a0d7ef94-b7cf-44c1-8c3c-40c033df96c7.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b75424f-1c4d-46e5-a1ff-c8444ea56e0f.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "power-loader",
+   "name": "Power Loader",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Power Loader (Higari Maijima), pro hero who teaches U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3cff5088-4e66-457d-9046-b682b2f334f4.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/798d6778-5f48-479b-bea6-7db220e1edae.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "present-mic",
+   "name": "Present Mic",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Present Mic (Hizashi Yamada), the Voice Hero: a pro hero who teaches English at U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3b5c9f1-5584-43cd-8572-2ea1455838cb.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea39d3ee-58b5-4870-85f7-d392e4173bbe.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "principal-nezu",
+   "name": "Principal Nezu",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Principal Nezu, head of U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/90ef760a-5a4a-4dca-a36a-6659fb4931f8.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2783de4c-5737-4308-acca-1571d190024b.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "ragdoll",
+   "name": "Ragdoll",
+   "faction": "Wild Wild Pussycats",
+   "blurb": "Ragdoll (Tomoko Shiretoko), the Wild Wild Pussycats' search specialist and their bubbliest member: her Search Quirk tracks up to a hundred people she has seen, so she finds the missing.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1cbca260-79f7-4b8f-a9e0-b276d125bc37.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/13f28235-8ceb-49ce-a71b-9ca9e2665d81.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "rappa",
+   "name": "Rappa",
+   "faction": "Shie Hassaikai",
+   "blurb": "Kendo Rappa, one of the Shie Hassaikai's Eight Bullets, the enforcers sworn to Kai Chisaki (Overhaul) himself: a battle-hungry brawler who lives for hand-to-hand fights.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e47cdff-c0dd-49b9-8f34-b515a97e7d38.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d56dda48-3760-4530-ab7c-292a40178ae3.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "recovery-girl",
+   "name": "Recovery Girl",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Recovery Girl (Chiyo Shuzenji), the Youthful Heroine: U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d18f4d1-445a-45ec-847c-93872fe09f01.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/337c6c6b-ddeb-4e4a-8f4a-3ffaf21954f6.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "rei-todoroki",
+   "name": "Rei Todoroki",
+   "faction": "",
+   "blurb": "Rei Todoroki, the wife of the pro hero Endeavor and mother of four: Touya, the eldest, whom the family mourns as dead, then Fuyumi, Natsuo and Shoto Todoroki.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1a6a313-9aee-4d97-bfdf-ebe5328835ec.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4d466c0-af18-43e9-8480-7be1882a203a.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "reiko-yanagi",
+   "name": "Reiko Yanagi",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Reiko Yanagi, hero name Emily, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3bd87b43-7297-405b-ab35-dc2e2351ed48.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eaf14299-6111-4413-83b0-2dae0b746065.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4bd1d156-6831-4a3a-b6a1-4d5faec5403a.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "rikido-sato",
+   "name": "Rikido Sato",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Rikido Sato, hero name Sugarman, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/40330b6a-9aa6-4447-96ff-904e58dc5677.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/05ea87e6-19bf-4bf7-b286-7473a1283645.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/19cde115-de0e-47b6-b006-6744eadb62f7.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "rikiya-katsukame",
+   "name": "Rikiya Katsukame",
+   "faction": "Shie Hassaikai",
+   "blurb": "Rikiya Katsukame, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers; his Quirk drains the energy of people he touches into his own strength.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2c3062c-ae28-4b1f-b079-edf75c71d133.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/94a5bf8c-7d1b-42d7-a581-489c31a91e3d.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "rikiya-yotsubashi",
+   "name": "Rikiya Yotsubashi",
+   "faction": "",
+   "blurb": "Rikiya Yotsubashi, president of Detnerat, the support-item maker behind Deika City's prosperity; courteous, patient, often beside the mayor on City Hall Plaza.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dd39df94-411c-4f51-b11d-5475079e2fa2.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/983959b2-3d13-4934-99f8-b24a215822d0.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "rock-lock",
+   "name": "Rock Lock",
+   "faction": "",
+   "blurb": "Rock Lock (Ken Takagi), a pro hero whose Quirk locks any nonliving thing he touches in place.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8b26adf-3a8c-4bd8-8cf4-98155bcea590.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/30b605a3-388b-4014-a89e-a699ecef1d6a.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "ryu-yoshida",
+   "name": "Ryu Yoshida",
+   "faction": "",
+   "blurb": "Ryu Yoshida is a doctor at Central Hospital, part of the medical staff who care for people injured in the conflicts surrounding the heroes.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/78b6fc11-d0d0-4b09-add0-b802f920fbec.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c68a6260-249f-4672-8d5f-c52a4b03107c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "ryukyu",
+   "name": "Ryukyu",
+   "faction": "",
+   "blurb": "Ryukyu, the Dragoon Hero (real name Ryuko Tatsuma): a top-ranked pro who runs her own agency and transforms into a huge winged dragon, respected as much for her modest, steady leadership as for her size in a fight.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bfd5b503-f14b-4924-881a-001a37bf3b79.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1203ec07-2fb6-4f5c-8f90-cc0f5e1cb279.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "seiji-shishikura",
+   "name": "Seiji Shishikura",
+   "faction": "Shiketsu Academy",
+   "blurb": "Seiji Shishikura, a hero student at Shiketsu Academy, proud of its traditions and contemptuous of schools that treat hero work as a show, U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d9f97b0-7e97-4004-b328-dec9984e77dd.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a630ddcd-e3c3-497a-8a00-e50422a0170a.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fdabe033-428b-4260-9a52-c4390bae77df.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "selkie",
+   "name": "Selkie",
+   "faction": "",
+   "blurb": "Selkie, a pro hero who captains his own patrol ship off the Yokohama coast: sea rescue and smuggling cases.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/35da16a5-c632-4043-846f-809772533b9a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/87d02bc5-3552-4ca3-800f-0234167a39fc.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "sen-kaibara",
+   "name": "Sen Kaibara",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Sen Kaibara, hero name Spiral, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/73ca4631-44e2-4943-a890-1d670f1eabd8.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8826fff2-d887-45f8-a7f8-b533edc078bf.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f4f78a9-a3c3-4501-8a9e-dc153a7aed51.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "setsuna-tokage",
+   "name": "Setsuna Tokage",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Setsuna Tokage, hero name Lizardy, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c7cb2f82-b3a0-4923-916c-191136247196.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2dcfb0fb-4c42-44c3-87ac-2c2528702ca6.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ae32f1c-efe8-4fe0-b51e-e00c327b3a97.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "shigaraki-s-sensei",
+   "name": "Shigaraki's Sensei",
+   "faction": "League of Villains",
+   "blurb": "The man Tomura Shigaraki calls Sensei: the patron behind the League of Villains, who pays for everything, supplies its Nomu and teaches its young leader.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c3a1cdd6-b131-4a0d-9f60-3c4e5ef7eef7.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fae438b9-9f75-429c-bd45-7d779cdacbde.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "shihai-kuroiro",
+   "name": "Shihai Kuroiro",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Shihai Kuroiro, hero name Vantablack, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fbfd1e9c-5942-4bb7-b1bd-94dc36961235.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b3eba331-7340-4fca-95db-fa639bea3ee5.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3c85b0f-0e42-44bc-8b54-e25f6c5829c1.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "shin-nemoto",
+   "name": "Shin Nemoto",
+   "faction": "Shie Hassaikai",
+   "blurb": "Shin Nemoto, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers, trusted at his side for a Quirk that makes people answer truthfully.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/441d747e-deaf-4980-b90f-ae9f956d8c12.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d5120d8d-390e-41da-bda9-4c4cccbbcb45.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "shishido",
+   "name": "Shishido",
+   "faction": "",
+   "blurb": "The Lion Hero Shishido is a muscular pro hero with a commanding physical presence and a field role suited to direct confrontation.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0377c396-4c06-4709-944f-c0ff1a30008b.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b3ff33c-c57b-4f1e-bb3a-8ab0bc527a3c.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "shota-aizawa",
+   "name": "Shota Aizawa",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Shota Aizawa, homeroom teacher of U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/41ef449e-62ae-4042-992f-e4055588136a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/20a94ee8-51cf-4898-880a-5c45691e5cb5.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "shoto-todoroki",
+   "name": "Shoto Todoroki",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Shoto Todoroki, hero name Shoto, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e921a177-7422-4693-a70e-1f651ee92cb9.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7aa6d07e-97d7-4d04-88e7-d44b0c562ea5.png",
+     "release": "12.15"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/961cd8df-8e63-4af9-9195-e66d7cb9272b.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "sir-nighteye",
+   "name": "Sir Nighteye",
+   "faction": "",
+   "blurb": "Sir Nighteye (real name Mirai Sasaki), head of his own analysis-driven agency and All Might's sidekick for years before going independent: a stern pro who solves cases through observation, surveillance and his Quirk, For",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e69a8fa-047e-4b5e-86c9-a8e17c101dca.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/48640a7c-1521-496f-8161-141fde1db480.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "sirius",
+   "name": "Sirius",
+   "faction": "",
+   "blurb": "Sirius is a licensed pro hero serving as Selkie's sidekick aboard the Oki Mariner, a working member of a crew specializing in maritime hero operations.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ab4d4247-3e3e-4b7d-99e4-07f2b597acf9.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d8a443e3-ce56-4772-a128-c53cb71de2ef.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "slidin-go",
+   "name": "Slidin' Go",
+   "faction": "",
+   "blurb": "Tatsuyuki Tokoname, publicly known as the pro hero Slidin' Go, is a licensed professional who arrives at the scene of the Cider House theft during the first academy year.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a08fa484-b19b-42d5-a110-d2980bb752a6.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0c287dd9-b094-4240-b763-1ce64d6521c7.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "snipe",
+   "name": "Snipe",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Snipe, U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/12575d54-62b3-49a7-90df-bdcdd8e3b8e3.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bb7ced72-3210-4ace-a0d7-6aa30c963de4.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "soramitsu-tabe",
+   "name": "Soramitsu Tabe",
+   "faction": "Shie Hassaikai",
+   "blurb": "Soramitsu Tabe, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers; his Quirk lets him bite through and swallow almost anything solid.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e9bc0803-2e23-4bf4-8ed6-9e18b6356383.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fea40f51-48e1-4050-a664-8a1f0deae55d.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "spinner",
+   "name": "Spinner",
+   "faction": "",
+   "blurb": "Shuichi Iguchi, who goes by Spinner: a gecko heteromorph with a homemade blade and a grudge against hero society, who spent years shut in at home with his video games, away from the stares, and wants to matter.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb04eff8-61f7-459f-adfa-ce5bc137ac6e.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/430b1504-3085-448d-ab9f-aca2a2ff5879.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "stain",
+   "name": "Stain",
+   "faction": "",
+   "blurb": "Stain, the Hero Killer: a lone serial killer who hunts pro heroes he judges fakes, heroes who work for money and fame, not to save people.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b1217775-ae07-4c9d-8705-ce75ca1840c1.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ccbaf51-a93c-4561-8a3c-3e90236928e3.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "star-and-stripe",
+   "name": "Star and Stripe",
+   "faction": "",
+   "blurb": "Cathleen Bate, the American Number One hero Star and Stripe, is an imposing professional whose devotion to All Might shapes both her appearance and her idea of heroism.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d6613b7c-3a57-48b5-96e2-8bc821aca24d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/67fee6ea-c97a-48f3-9d3c-f036941f020e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "starservant",
+   "name": "Starservant",
+   "faction": "",
+   "blurb": "Starservant is a cult-like street villain encountered during the winter Endeavor Agency period.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1cc95cb-837e-4639-896f-9891212b9d29.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dce2c166-63f4-462e-afd1-17c954f9ede8.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "takaie-kanigumo",
+   "name": "Takaie Kanigumo",
+   "faction": "",
+   "blurb": "Takaie Kanigumo is a Paranormal Liberation Front adviser from the Brown regiment, carrying the Meta Liberation movement's ideology into the merged organization.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d54f6a69-728b-429d-b87d-7895dc708d82.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a598969-a74a-4667-96d1-49173bc84035.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tamaki-amajiki",
+   "name": "Tamaki Amajiki",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Tamaki Amajiki, hero name Suneater, a third-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/321cf824-9071-4cb9-a037-f27da44af90f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b15f808f-18fc-48af-af00-7f84b02f6c36.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1db4183b-1f74-48d9-9ee9-37060b36e9a6.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "tamashiro",
+   "name": "Tamashiro",
+   "faction": "",
+   "blurb": "Tamashiro is a boy at Masegaki Primary School, one of the children whose confidence in their Quirks makes them difficult for visiting hero trainees to impress.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1d85acb-500c-44da-8236-d560a1c263df.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/493d9c27-ac5e-4f28-8464-aed0d72fa8fb.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tatami-nakagame",
+   "name": "Tatami Nakagame",
+   "faction": "",
+   "blurb": "Tatami Nakagame, whose hero name is Turtle Neck, is an adult hero student at Ketsubutsu Academy.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/48b2b341-c585-4acc-b802-3a377c15b69f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/88f3396f-616f-417a-b4b9-242ca3450a2f.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e39d9d82-cae6-4cc4-a07b-d2e5211ca727.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "tengai",
+   "name": "Tengai",
+   "faction": "Shie Hassaikai",
+   "blurb": "Hekiji Tengai, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers: a composed, monkish man who shields his partner Kendo Rappa with barriers.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/09c8104d-3628-4aec-8789-2ca03ba30f92.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c42fe5d-1a24-4217-a89e-a840f56a4760.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tensei-iida",
+   "name": "Tensei Iida",
+   "faction": "",
+   "blurb": "Tensei Iida, the Turbo Hero Ingenium: Tenya Iida's older brother, heir to a family of heroes and the popular head of Team Idaten, his agency of sixty-five sidekicks, known for rescue-first work and an easygoing manner.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/721fccf0-ef8d-473b-833d-e6450e461e3a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a55eb000-95c0-4e80-a2a3-e1ac4f6f5998.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tenya-iida",
+   "name": "Tenya Iida",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Tenya Iida, class representative of Class 1-A in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c3f20d6-ad07-4d25-b14c-93b770db15f4.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b83f2303-5d4a-45a7-87c1-893187af522b.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8098b5b9-cda4-4872-9bc8-8d2a84740640.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "tetsutetsu-tetsutetsu",
+   "name": "Tetsutetsu Tetsutetsu",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Tetsutetsu Tetsutetsu, hero name Real Steel, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/df45e801-fdb8-4d3e-a71c-f953fd6c54b3.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ddda8e71-88da-478a-8e00-8c29add7f066.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/00f6e527-17b3-47fa-bee5-8a443c1a833d.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "thirteen",
+   "name": "Thirteen",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Thirteen, the Space Hero: a rescue specialist on U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5dec1b3f-1f83-42de-8207-13cd3d176e29.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2e0335dd-4f88-4b15-a44f-987b08ca36ff.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tiger",
+   "name": "Tiger",
+   "faction": "Wild Wild Pussycats",
+   "blurb": "Tiger (Yawara Chatora), the Wild Wild Pussycats' powerhouse and drill instructor; his Pliabody Quirk bends his body at impossible angles, and his strength is pure training.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/04456e23-4d88-4d9a-b423-b863eb3c8716.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/464a0d74-a4e3-4507-bd33-1f1dd7d72982.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "togaru-kamakiri",
+   "name": "Togaru Kamakiri",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Togaru Kamakiri, hero name Jack Mantis, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/634702cf-676a-45cc-9729-4374f3f3e40d.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf6f2cd7-d2b9-4a1f-8e8c-f0b9b1eb1087.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/af990d2c-34be-499e-9dae-5fe396e2a49c.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "tomoyasu-chikazoku",
+   "name": "Tomoyasu Chikazoku",
+   "faction": "",
+   "blurb": "Tomoyasu Chikazoku, an executive at an IT company working out of Jaku City, notorious for exacting standards.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ab7caa1-997a-45c6-8149-d318e3b1434a.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1f1adede-4eb4-43ca-b549-5430555a9468.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tomura-shigaraki",
+   "name": "Tomura Shigaraki",
+   "faction": "League of Villains",
+   "blurb": "Tomura Shigaraki, the young leader of the League of Villains, a small outfit run from a hidden bar: him, his warp-gate minder Kurogiri and whoever money or a shared grudge brings in.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e417d47-ff34-4e78-92f3-dea8d0c1e29c.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d503d4ba-bffd-4f11-bb63-86b39eb73455.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "toru-hagakure",
+   "name": "Toru Hagakure",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Toru Hagakure, hero name Invisible Girl, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1781d93e-69aa-4fc2-a69a-8c48548a3ed8.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/faad324a-8962-43b2-8f74-1913bc9db4fa.png",
+     "release": "12.15"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec159e6d-f945-48b2-868e-9fe5a7516aa8.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "toshinori-yagi",
+   "name": "Toshinori Yagi",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Toshinori Yagi: a very tall, painfully thin blond man in a baggy khaki suit who has been around U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c7c63e1-19b1-4a65-beb4-862fa2dc2d3b.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3d69330-a281-40e9-8c01-59851ff0350e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "toya-setsuno",
+   "name": "Toya Setsuno",
+   "faction": "Shie Hassaikai",
+   "blurb": "Toya Setsuno, one of the Shie Hassaikai's Eight Bullets, Kai Chisaki's sworn enforcers, and the talker of his trio with Yu Hojo and Soramitsu Tabe.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bdbb3dee-b96a-4cc1-822a-55f5352e4cca.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/37cb1c53-bba1-493f-bada-a1fdec9839c4.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "tsuyu-asui",
+   "name": "Tsuyu Asui",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Tsuyu Asui, hero name Froppy, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c1c580e-1587-430c-ad71-75dd24e01710.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee90f2e0-acab-444f-a84b-bf47d5816c83.png",
+     "release": "12.16"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4b447dd0-f5b0-4f13-a259-2cd16e809ba4.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "twice",
+   "name": "Twice",
+   "faction": "",
+   "blurb": "Jin Bubaigawara, the wanted villain called Twice: a frantic, cheerful man who contradicts himself mid-sentence and can make doubles of people and things he has measured.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/09456440-8d5b-43e2-93c5-3e0589619cad.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0503a92a-79e5-4055-825e-14295701ec5b.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "u-s-j-nomu",
+   "name": "U.S.J. Nomu",
+   "faction": "League of Villains",
+   "blurb": "A Nomu built for one job: killing All Might.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ba24bae-90d8-4266-986c-8cfba1314e4f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/37598a38-9bf6-4c42-822b-15e6fef59892.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/58d6db76-b292-4471-a176-5a7da3ecf7eb.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "uwabami",
+   "name": "Uwabami",
+   "faction": "",
+   "blurb": "Uwabami, a celebrity pro hero as famous for her commercials and magazine covers as for her rescues; she runs her agency as a brand.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a52a62ab-2e6f-47be-8200-2997b2be8144.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4bb13b67-d233-42a9-87b8-0e265e38690e.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "vlad-king",
+   "name": "Vlad King",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Vlad King (Sekijiro Kan), pro hero and homeroom teacher of U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/16ff0125-279f-4cb2-8964-28fc0ac94451.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9df0f63-7dbb-410a-b2d8-97c69c53973f.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "wash",
+   "name": "Wash",
+   "faction": "",
+   "blurb": "Susugu Mitarai, the Laundry Hero Wash, holds the Number Eight position among Japan's pro heroes.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eae0d6b3-8466-417c-8bca-7cbe57dbabfb.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f3fdf9f-d9f0-40f2-8988-eea31abc9906.png",
+     "release": "12.14"
+    }
+   }
+  },
+  {
+   "id": "yo-shindo",
+   "name": "Yo Shindo",
+   "faction": "",
+   "blurb": "Yo Shindo, a first-year in Ketsubutsu Academy's hero course, quick to welcome strangers with a handshake and a compliment.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4a0986e-3f46-4fbe-88be-be976cd709dd.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/31f58317-98a2-47c1-bb39-68ab9fd51b6b.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a8ebbc7d-7ac4-4c01-9620-ab8153cf7c16.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "yosetsu-awase",
+   "name": "Yosetsu Awase",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Yosetsu Awase, hero name Welder, a Class 1-B first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/49488a64-9cb6-453d-92eb-29e8d7d1f636.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/150a5545-59d8-4866-a7ce-d44a084c6331.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4e4b1a65-d8bc-4185-b1a1-98b3b47d8022.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "yuga-aoyama",
+   "name": "Yuga Aoyama",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Yuga Aoyama, hero name Can't Stop Twinkling, a Class 1-A first-year in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/006a9adf-8cc2-44d1-a2c6-592a296e4c2f.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/25c707bf-ad0c-4ada-a66a-e662597d5df2.png",
+     "release": "12.14"
+    },
+    "3": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/de231bc3-a636-4df3-ba70-b4bb414262cb.png",
+     "release": "12.18"
+    }
+   }
+  },
+  {
+   "id": "yuyu-haya",
+   "name": "Yuyu Haya",
+   "faction": "U.A. Faculty and Students",
+   "blurb": "Yuyu Haya is an adult third-year Hero Course student in U.A.",
+   "focus": [
+    50,
+    0
+   ],
+   "gens": {
+    "1": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/94f267b3-897e-4a6f-b807-ddf40e1d3eb9.png",
+     "release": "11.02"
+    },
+    "2": {
+     "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6fee88ae-b220-4ddc-9d1d-8e85025eba0c.png",
+     "release": "12.14"
+    }
+   }
+  }
+ ]
+}

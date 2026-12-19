@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121526">
+  <title>MHA: Your Story — Portrait Vote</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800;1,900&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip" onclick="event.preventDefault();document.querySelector('main').focus()">Skip to content</a>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="#/" aria-label="MHA: Your Story — Portrait Vote">
+        <svg aria-hidden="true" width="44" height="43" viewBox="0 0 44 43" fill="currentColor">
+          <path d="M22 2h19L27 17h13L10 42l9-20H7zM2 9h13l-2 3H1zm-2 7h10l-2 3H0zm1 10h13l-1.5 3H0z"/>
+        </svg>
+        <span>MHA: <b>Your Story</b></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#/" id="home-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Characters</a>
+        <a href="#/results" id="results-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h4v10H3zM10 3h4v18h-4zM17 7h4v14h-4z"/></svg>Results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" hidden>
+      <div class="wrap">
+        <div class="intro">
+          <h1>Portrait <span>Vote</span></h1>
+          <p>Compare portraits across generations. <br>Vote for your favorite and see the results.</p>
+          <div class="progress">
+            <label for="progress">You’ve voted on <strong id="voted">0</strong> of <strong id="total"></strong></label>
+            <progress id="progress" value="0"></progress>
+          </div>
+        </div>
+      </div>
+      <div class="strip"></div>
+    </section>
+    <div id="notice" role="status"></div>
+    <div class="wrap" id="page"><p>Loading portraits…</p></div>
+    <noscript>Please enable JavaScript to browse the portraits and vote.</noscript>
+  </main>
+  <footer><div class="wrap">A fan project for the Voyage world My Hero Academia: Your Story. Not affiliated with Kohei Horikoshi, Shueisha, Bones or Latitude.</div></footer>
+</body>
+</html>
