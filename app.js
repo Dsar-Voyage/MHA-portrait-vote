@@ -15,6 +15,7 @@ const icons = {
   open: '<path d="M14 3h7v7m0-7L10 14M10 4H4v16h16v-6"/>',
   sort: '<path d="M7 3v18m-4-4 4 4 4-4m6 4V3m-4 4 4-4 4 4"/>',
   layers: '<path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>',
+  shirt: '<path d="M9 3a3 3 0 0 0 6 0l7 4-3 5-2-1v10H7V11l-2 1-3-5z"/>',
   circle: '<circle cx="12" cy="12" r="9" stroke-dasharray="3.4 3.7"/>',
   close: '<path d="M5 5l14 14M5 19 19 5"/>'
 };
@@ -25,29 +26,31 @@ function icon(name) {
 const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const factionOf = c => c.faction || 'Other';
-const generations = c => Object.keys(c.gens).map(Number);
+const generations = outfit => Object.keys(outfit.gens).map(Number);
+const complete = c => c.outfits.every(o => votes.picks.has(o.id));
 const percent = (n, total) => total ? Math.round(n * 100 / total) : 0;
 const numberOfVotes = n => n + (n === 1 ? ' vote' : ' votes');
 const featured = ['izuku-midoriya', 'katsuki-bakugo', 'ochaco-uraraka', 'shoto-todoroki', 'all-might',
   'tsuyu-asui', 'shota-aizawa', 'eijiro-kirishima', 'momo-yaoyorozu', 'denki-kaminari', 'tenya-iida', 'kyoka-jiro'];
-const filters = {search: '', faction: 'All', third: false, unvoted: false, more: false};
+const filters = {search: '', faction: 'All', third: false, outfits: false, unvoted: false, more: false};
 const sort = {key: 'votes', direction: -1};
+let portraits, outfitFilter = '';
 let characters, byId, factions, votes, current, route, rosterScroll = 0, dismissed = false;
 let sequence = [];
 
-function image(c, gen, size, eager = false) {
-  return `<img src="./img/${c.id}-g${gen}-${size}.webp" alt="${escapeText(c.name)}, Gen ${gen} portrait"
+function image(outfit, gen, size, eager = false) {
+  return `<img src="./${escapeText(outfit.gens[gen].img)}-${size}.webp" alt="${escapeText(outfit.name)}, ${escapeText(outfit.label)}, Gen ${gen}"
     width="480" height="640" loading="${eager ? 'eager' : 'lazy'}" decoding="async">`;
 }
 
-function stats(c) {
-  const counts = votes.counts(c.id);
-  const gens = generations(c);
+function stats(outfit) {
+  const counts = votes.counts(outfit.id);
+  const gens = generations(outfit);
   const total = gens.reduce((n, g) => n + (counts[g] || 0), 0);
   const high = Math.max(...gens.map(g => counts[g] || 0));
   const leaders = gens.filter(g => counts[g] === high);
   const winner = total && leaders.length === 1 ? leaders[0] : 0;
-  return {c, counts, total, winner, label: winner ? 'Gen ' + winner : total ? 'Tie' : '—'};
+  return {outfit, counts, total, winner, label: winner ? 'Gen ' + winner : total ? 'Tie' : '—'};
 }
 
 function renderNotice() {
@@ -75,16 +78,19 @@ function matches() {
   const term = filters.search.trim().toLowerCase();
   return characters.filter(c => (!term || c.name.toLowerCase().includes(term)) &&
     (filters.faction === 'All' || factionOf(c) === filters.faction) &&
-    (!filters.third || c.gens[3]) && (!filters.unvoted || !votes.picks.has(c.id)));
+    (!filters.third || c.outfits.some(o => o.gens[3])) &&
+    (!filters.outfits || c.outfits.length > 1) && (!filters.unvoted || !complete(c)));
 }
 
 function cardBadges(c) {
-  const {winner, total} = stats(c);
-  const pick = votes.picks.get(c.id);
+  const first = c.outfits[0];
+  const {winner, total} = stats(first);
+  const pick = votes.picks.get(first.id);
   return `<span class="markers" aria-label="Generations">
-    ${generations(c).map(g => `<span class="${pick?.gen === g ? 'picked' : ''}">${g}</span>`).join('')}
+    ${generations(first).map(g => `<span class="${pick?.gen === g ? 'picked' : ''}">${g}</span>`).join('')}
     </span>
-    ${pick ? `<span class="voted" aria-label="Voted Gen ${pick.gen}">${icon('check')}</span>` : ''}
+    ${c.outfits.length > 1 ? `<span class="outfit-count">${c.outfits.length} outfits</span>` : ''}
+    ${complete(c) ? `<span class="voted" aria-label="All portraits voted on">${icon('check')}</span>` : ''}
     ${total ? `<span class="leader">${winner ? 'Gen ' + winner + ' leads' : 'Tie'}</span>` : ''}`;
 }
 
@@ -92,8 +98,8 @@ function renderCards() {
   sequence = matches();
   $('#count').textContent = sequence.length;
   $('#grid').innerHTML = sequence.map(c => `
-    <a class="card" href="#/c/${c.id}">
-      <div class="thumb">${image(c, 2, 's')}<div data-badges="${c.id}">${cardBadges(c)}</div></div>
+    <a class="card" href="#/c/${c.outfits[0].id}">
+      <div class="thumb">${image(c.outfits[0], 2, 's')}<div data-badges="${c.id}">${cardBadges(c)}</div></div>
       <div class="card-title"><span>${escapeText(c.name)}</span>${icon('arrow')}</div>
     </a>`).join('');
   $('#empty').hidden = sequence.length > 0;
@@ -105,6 +111,7 @@ function renderRoster() {
       <h2>Characters <span id="count" aria-live="polite"></span></h2>
       <label class="search">${icon('search')}<input id="search" type="search" placeholder="Search by name…" aria-label="Search by name"></label>
       <button class="toggle" data-filter="third">${icon('layers')}Has Gen 3</button>
+      <button class="toggle" data-filter="outfits">${icon('shirt')}Has outfits</button>
       <button class="toggle" data-filter="unvoted">${icon('circle')}Not voted yet</button>
     </div>
     <div class="factions" role="group" aria-label="Filter by faction">
@@ -141,7 +148,7 @@ function renderRoster() {
     if (faction !== undefined) filters.faction = factions[faction];
     if (button.id === 'more') filters.more = !filters.more;
     if (button.id === 'reset') {
-      Object.assign(filters, {search: '', faction: 'All', third: false, unvoted: false});
+      Object.assign(filters, {search: '', faction: 'All', third: false, outfits: false, unvoted: false});
       search.value = '';
       search.focus();
     }
@@ -152,12 +159,12 @@ function renderRoster() {
   renderCards();
 }
 
-function renderDetail(c) {
+function renderDetail(c, outfit) {
   if (!sequence.includes(c)) sequence = characters;
   const i = sequence.indexOf(c);
   const prev = sequence[(i + sequence.length - 1) % sequence.length];
   const next = sequence[(i + 1) % sequence.length];
-  const gens = generations(c);
+  const gens = generations(outfit);
   page.innerHTML = `
     <div class="pager">
       <a href="#/" class="return">${icon('back')} Characters</a>
@@ -171,12 +178,17 @@ function renderDetail(c) {
       <h1>${escapeText(c.name)}</h1>
       <p>${escapeText(c.blurb)}</p>
     </section>
+    <div class="outfits" role="group" aria-label="Outfits">
+      ${c.outfits.map(o => `<a href="#/c/${o.id}" data-outfit="${o.id}" aria-current="${o === outfit ? 'true' : 'false'}">
+        ${escapeText(o.label)}<span role="img" aria-label="Voted">${icon('check')}</span>
+      </a>`).join('')}
+    </div>
     <div class="compare">
       ${gens.map(g => `
         <section class="panel" data-gen="${g}">
-          <div class="panel-heading"><h2>Gen ${g}</h2><span>Release ${escapeText(c.gens[g].release)}</span></div>
-          <a href="${escapeText(c.gens[g].url)}" target="_blank" rel="noopener noreferrer">
-            ${image(c, g, 'l')}<span>View original ${icon('open')}</span>
+          <div class="panel-heading"><h2>Gen ${g}</h2><span>Release ${escapeText(outfit.gens[g].release)}</span></div>
+          <a href="${escapeText(outfit.gens[g].url)}" target="_blank" rel="noopener noreferrer">
+            ${image(outfit, g, 'l')}<span>View original ${icon('open')}</span>
           </a>
           <div class="ballot">
             <button class="action" data-vote="${g}">Vote Gen ${g}</button>
@@ -185,18 +197,24 @@ function renderDetail(c) {
         </section>`).join('')}
     </div>
     <p class="hint" aria-live="polite" id="selection"></p>
-    <p class="shortcuts">Press ${gens.join(' / ')} to vote${sequence.length > 1 ? ' · Use ← and → to switch characters' : ''}</p>`;
+    <p class="shortcuts">Press ${gens.join(' / ')} to vote${c.outfits.length > 1 ? ' · Use [ and ] to switch outfits' : ''}${sequence.length > 1 ? ' · Use ← and → to switch characters' : ''}</p>`;
   page.onclick = event => {
     const button = event.target.closest('[data-vote]');
-    if (button) votes.choose(c, Number(button.dataset.vote));
+    if (button) votes.choose(outfit, Number(button.dataset.vote));
   };
-  updateDetail(c);
+  updateDetail(outfit);
+  const tabs = $('.outfits');
+  const active = tabs.querySelector('[aria-current="true"]');
+  tabs.scrollLeft = active.offsetLeft + (active.offsetWidth - tabs.clientWidth) / 2;
 }
 
-function updateDetail(c) {
-  const {counts, total} = stats(c);
-  const pick = votes.picks.get(c.id);
-  for (const g of generations(c)) {
+function updateDetail(outfit) {
+  const {counts, total} = stats(outfit);
+  const pick = votes.picks.get(outfit.id);
+  for (const tab of page.querySelectorAll('[data-outfit]')) {
+    tab.querySelector('span').hidden = !votes.picks.has(tab.dataset.outfit);
+  }
+  for (const g of generations(outfit)) {
     const panel = $(`[data-gen="${g}"]`);
     const count = counts[g] || 0;
     const pct = percent(count, total);
@@ -204,7 +222,7 @@ function updateDetail(c) {
     panel.classList.toggle('selected', selected);
     const button = panel.querySelector('button');
     button.setAttribute('aria-pressed', selected);
-    button.innerHTML = selected ? icon('check') + ' Your pick · Gen ' + g : 'Vote Gen ' + g;
+    button.innerHTML = selected ? icon('check') + '<span><span class="pick-label">Your pick · </span>Gen ' + g + '</span>' : 'Vote Gen ' + g;
     panel.querySelector('.share').innerHTML = `
       <div><strong>${pct}%</strong> ${numberOfVotes(count)}</div>
       <div class="track"><div style="width:${pct}%"></div></div>`;
@@ -215,16 +233,29 @@ function updateDetail(c) {
 
 const columns = [['name','Character'], ['winner','Winner'], ['votes','Votes'], ['split','Vote split']];
 function renderResults() {
+  const kinds = new Map(portraits.map(o => [o.key, o.label]));
   page.innerHTML = `
     <div class="results-heading"><h1>Results</h1>
       <p>${!VOTE_API ? 'Only your local picks are shown. ' : ''}Community totals refresh about once a minute when voting is live. Ties count as no win.</p>
     </div>
+    <label class="result-filter">Outfit
+      <select id="outfit-filter">
+        <option value="">All outfits</option>
+        ${[...kinds].map(([key, label]) => `<option value="${key}">${escapeText(label)}</option>`).join('')}
+      </select>
+    </label>
     <div id="summary"></div>
     <table>
       <thead><tr>${columns.map(([key, title]) => `<th scope="col">${key === 'split' ?
         title : `<button data-sort="${key}">${title} ${icon('sort')}</button>`}</th>`).join('')}</tr></thead>
       <tbody></tbody>
     </table>`;
+  const filter = $('#outfit-filter');
+  filter.value = outfitFilter;
+  filter.onchange = () => {
+    outfitFilter = filter.value;
+    updateResults();
+  };
   page.onclick = event => {
     const button = event.target.closest('[data-sort]');
     if (!button) return;
@@ -237,12 +268,12 @@ function renderResults() {
 }
 
 function updateResults() {
-  const rows = characters.map(stats);
+  const rows = portraits.filter(o => !outfitFilter || o.key === outfitFilter).map(stats);
   $('#summary').innerHTML = [1, 2, 3].map(g => {
     const n = rows.reduce((sum, r) => sum + (r.counts[g] || 0), 0);
     const wins = rows.filter(r => r.winner === g).length;
     return `<section data-gen="${g}"><h2>Gen ${g}</h2><strong>${numberOfVotes(n)}</strong>
-      <div>Leading on ${wins}<span> character${wins === 1 ? '' : 's'}</span></div></section>`;
+      <div>Leading on ${wins}<span> portrait${wins === 1 ? '' : 's'}</span></div></section>`;
   }).join('');
   for (const button of page.querySelectorAll('[data-sort]')) {
     const active = button.dataset.sort === sort.key;
@@ -250,14 +281,14 @@ function updateResults() {
     button.querySelector('svg').outerHTML = icon(active ? 'down' : 'sort');
   }
   rows.sort((a,b) => {
-    const byName = a.c.name.localeCompare(b.c.name);
+    const byName = a.outfit.name.localeCompare(b.outfit.name);
     const diff = sort.key === 'name' ? byName : sort.key === 'votes' ? a.total - b.total : a.label.localeCompare(b.label);
     return diff * sort.direction || byName;
   });
-  $('tbody').innerHTML = rows.map(({c, label, counts, total}) => `<tr>
-    <th scope="row"><a href="#/c/${c.id}">${escapeText(c.name)}</a></th>
+  $('tbody').innerHTML = rows.map(({outfit, label, counts, total}) => `<tr>
+    <th scope="row"><a href="#/c/${outfit.id}">${escapeText(outfit.name)}<small>${escapeText(outfit.label)}</small></a></th>
     <td>${label}</td><td>${total}</td>
-    <td><div class="split">${generations(c).map(g => {
+    <td><div class="split">${generations(outfit).map(g => {
       const n = counts[g] || 0;
       return `<span data-gen="${g}" title="Gen ${g} · ${numberOfVotes(n)}">G${g} <b>${percent(n,total)}%</b></span>`;
     }).join('')}</div></td></tr>`).join('');
@@ -279,18 +310,25 @@ function navigate() {
   const previous = route;
   if (previous === 'home') rosterScroll = window.scrollY;
   const hash = location.hash;
-  current = hash.startsWith('#/c/') ? byId.get(hash.slice(4)) : null;
+  const [id, key] = hash.slice(4).split('/');
+  const c = hash.startsWith('#/c/') ? byId.get(id) : null;
+  const switchingOutfits = c?.outfits.includes(current);
+  current = c ? c.outfits.find(o => o.key === key) || c.outfits[0] : null;
   route = current ? 'detail' : hash === '#/results' ? 'results' : 'home';
-  document.title = (current ? current.name + ' | ' : route === 'results' ? 'Results | ' : '') + 'MHA: Your Story — Portrait Vote';
+  document.title = (current ? current.name + ' · ' + current.label + ' | ' : route === 'results' ? 'Results | ' : '') + 'MHA: Your Story — Portrait Vote';
   $('#home-link').setAttribute('aria-current', route === 'results' ? 'false' : 'page');
   $('#results-link').setAttribute('aria-current', route === 'results' ? 'page' : 'false');
   hero.hidden = route !== 'home';
-  if (current) renderDetail(current);
+  if (current) renderDetail(c, current);
   else if (route === 'results') {
     sequence = characters;
     renderResults();
   } else renderRoster();
   renderNotice();
+  if (switchingOutfits) {
+    $('.outfits [aria-current="true"]').focus({preventScroll: true});
+    return;
+  }
   if (previous) $('#main').focus({preventScroll: true});
   window.scrollTo(0, route === 'home' && previous === 'detail' ? rosterScroll : 0);
 }
@@ -300,21 +338,37 @@ async function init() {
   if (!response.ok) throw new Error('Catalog unavailable');
   const data = await response.json();
   byId = new Map(data.characters.map(c => [c.id, c]));
+  // The original Dark Shadow bio and portraits belong to the Festival Arc entry.
+  const festival = byId.get('dark-shadow-festival-arc');
+  if (festival && !byId.has('dark-shadow')) {
+    festival.previousId = 'dark-shadow';
+    byId.set(festival.previousId, festival);
+  }
   characters = [...featured.map(id => byId.get(id)).filter(Boolean), ...data.characters.filter(c => !featured.includes(c.id))];
+  for (const c of characters) {
+    c.outfits = c.outfits.map(o => ({...o, id: c.id + '/' + o.key, name: c.name}));
+  }
+  portraits = characters.flatMap(c => c.outfits);
   factions = [...new Set(['All', 'U.A. Faculty and Students', 'League of Villains', 'Shie Hassaikai',
     'Shiketsu Academy', 'Other', ...characters.map(factionOf).sort()])];
   votes = voteStore(characters, refresh);
-  $('#total').textContent = characters.length;
-  $('#progress').max = characters.length;
+  $('#total').textContent = portraits.length;
+  $('#progress').max = portraits.length;
   $('#voted').textContent = votes.picks.size;
   $('#progress').value = votes.picks.size;
   $('.strip').innerHTML = ['izuku-midoriya', 'katsuki-bakugo', 'shoto-todoroki'].map(id =>
-    `<a href="#/c/${id}">${image(byId.get(id), 2, 's', true)}</a>`).join('');
+    `<a href="#/c/${id}">${image(byId.get(id).outfits[0], 2, 's', true)}</a>`).join('');
   history.scrollRestoration = 'manual';
   window.addEventListener('hashchange', navigate);
   window.addEventListener('keydown', e => {
     if (!current || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.repeat) return;
     if (/^[123]$/.test(e.key)) votes.choose(current, Number(e.key));
+    if (e.key === '[' || e.key === ']') {
+      const tabs = $('.outfits');
+      const active = tabs.querySelector('[aria-current="true"]');
+      if (e.key === '[') (active.previousElementSibling || tabs.lastElementChild).click();
+      else (active.nextElementSibling || tabs.firstElementChild).click();
+    }
     if (e.key === 'ArrowLeft') $('[aria-label="Previous character"]')?.click();
     if (e.key === 'ArrowRight') $('[aria-label="Next character"]')?.click();
   });

@@ -16,6 +16,7 @@ async function request(url, options = {}) {
 }
 
 export function voteStore(characters, render) {
+  const outfits = characters.flatMap(c => c.outfits);
   const picks = new Map();
   const totals = new Map();
   const changed = new Map();
@@ -40,10 +41,10 @@ export function voteStore(characters, render) {
     }
   }
 
-  function restore(c) {
-    const pick = load(c.id);
-    if (pick && Object.hasOwn(c.gens, pick.gen)) picks.set(c.id, pick);
-    else picks.delete(c.id);
+  function restore({id, gens}) {
+    const pick = load(id);
+    if (pick && Object.hasOwn(gens, pick.gen)) picks.set(id, pick);
+    else picks.delete(id);
   }
 
   voter = load('voter');
@@ -51,23 +52,47 @@ export function voteStore(characters, render) {
     voter = crypto.randomUUID();
     save('voter', voter);
   }
-  characters.forEach(restore);
 
-  function choose(c, gen) {
-    if (!Object.hasOwn(c.gens, gen)) return;
-    if (picks.get(c.id)?.gen !== gen) {
-      const pick = {gen, pending: true};
-      save(c.id, pick);
-      picks.set(c.id, pick);
+  function migrate(id, target) {
+    const old = load(id);
+    if (!old || !Object.hasOwn(target.gens, old.gen)) return;
+    // Never replace a newer outfit pick or discard the old key if saving failed.
+    if (!picks.has(target.id)) {
+      const pick = {gen: old.gen, pending: true};
+      save(target.id, pick);
+      picks.set(target.id, pick);
     }
-    failures.delete(c.id);
+    if (!storageError) {
+      try {
+        localStorage.removeItem(PREFIX + id);
+      } catch {
+        storageError = true;
+      }
+    }
+  }
+
+  outfits.forEach(restore);
+  for (const c of characters) {
+    const target = c.outfits.find(o => o.key === 'main') || c.outfits[0];
+    migrate(c.id, target);
+    if (c.previousId) migrate(c.previousId, target);
+  }
+
+  function choose({id, gens}, gen) {
+    if (!Object.hasOwn(gens, gen)) return;
+    if (picks.get(id)?.gen !== gen) {
+      const pick = {gen, pending: true};
+      save(id, pick);
+      picks.set(id, pick);
+    }
+    failures.delete(id);
     render();
     sync();
   }
 
   // Serialize writes, including rapid changes. Only acknowledge the exact pick sent.
   async function sendPending() {
-    if (!storageError) characters.forEach(restore);
+    if (!storageError) outfits.forEach(restore);
     while (true) {
       const next = [...picks].find(([id, pick]) => pick.pending && !failures.has(id));
       if (!next) return;
@@ -81,7 +106,7 @@ export function voteStore(characters, render) {
         if (result.character !== id || !validTally(result.tally)) throw new Error('Invalid tally');
         totals.set(id, result.tally);
         changed.set(id, ++revision);
-        if (!storageError) restore(characters.find(c => c.id === id));
+        if (!storageError) restore(outfits.find(o => o.id === id));
         const current = picks.get(id);
         if (current?.gen === pick.gen) {
           current.pending = false;
@@ -123,7 +148,7 @@ export function voteStore(characters, render) {
     try {
       const result = await request(VOTE_API + '?action=tally');
       if (!result.totals || !Object.values(result.totals).every(validTally)) throw new Error('Invalid totals');
-      for (const {id} of characters) {
+      for (const {id} of outfits) {
         // A POST completed during the poll may already have fresher counts.
         if ((changed.get(id) || 0) <= start) totals.set(id, result.totals[id]);
       }
@@ -146,7 +171,7 @@ export function voteStore(characters, render) {
   function start() {
     window.addEventListener('storage', event => {
       if (!event.key?.startsWith(PREFIX)) return;
-      characters.forEach(restore);
+      outfits.forEach(restore);
       render();
     });
     if (!VOTE_API) return;

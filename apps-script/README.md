@@ -4,7 +4,7 @@ Keep the voting spreadsheet private. The public web app accepts votes and return
 
 ## 1. Check the character list
 
-Publish the site from the root of the `main` branch on GitHub Pages. Open the [published character list](https://dsar-voyage.github.io/MHA-portrait-vote/data/characters.json) and check that you see the character data. The script reads this file to check which generations are available. It remembers that list for up to six hours, so new portraits may take that long to become votable.
+Publish the site from the root of the `main` branch on GitHub Pages. Open the [published character list](https://dsar-voyage.github.io/MHA-portrait-vote/data/characters.json) and check that each character has an `outfits` list. The script reads this file to check which generations are available for each outfit. It remembers that list for up to six hours, so new portraits may take that long to become votable.
 
 ## 2. Create the sheet and script
 
@@ -26,7 +26,7 @@ Publish the site from the root of the `main` branch on GitHub Pages. Open the [p
 5. Set **Who has access** to **Anyone**. This must allow signed-out visitors. If your organization hides that option, use an account that allows public web apps.
 6. Click **Deploy** and complete any authorization prompt using the same account.
 7. Under **Web app**, copy the **Web app URL** ending in `/exec`. Click **Done**.
-8. In a private browser window, paste that URL, add `?action=tally` at the end, and open it. You should see JSON with `updated` and `totals`. An empty `totals` object is correct for a new poll. If a sign-in screen appears, check **Who has access**.
+8. In a private browser window, paste that URL, add `?action=tally` at the end, and open it. You should see JSON with `updated` and `totals`. An empty `totals` object is correct for a new poll. Once votes arrive, each entry in `totals` uses an outfit ID such as `izuku-midoriya/casual`. If a sign-in screen appears, check **Who has access**.
 
 ## 4. Connect the site
 
@@ -37,7 +37,7 @@ Publish the site from the root of the `main` branch on GitHub Pages. Open the [p
    ```
 
 2. Publish the changed `config.js` to the root of `main`. Once Pages updates, reload the site. The local-only banner should disappear.
-3. Pick a portrait. Check that a row appears on **votes**. Change the pick for that same character in the same browser and check that the row changes. This is a real vote, so leave your preferred portrait selected.
+3. Pick a portrait. Check that a row appears on **votes** with the outfit ID in the `character` column. Change the pick for that same outfit in the same browser and check that the row changes. Voting on a different outfit creates a separate row. These are real votes, so leave your preferred portraits selected.
 
 Each browser keeps its random ID and picks locally. Unsynced picks are sent when the site next opens with the URL configured. The browser retries failed picks when it comes back online or reloads, and players can click **Retry**. Other visitors see updated totals within about a minute. Clearing browser data loses access to earlier picks. This lightweight fan poll cannot prevent votes from multiple browsers.
 

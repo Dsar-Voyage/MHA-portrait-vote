@@ -1,5 +1,5 @@
 const CATALOG = 'https://dsar-voyage.github.io/MHA-portrait-vote/data/characters.json';
-const TALLY_KEY = 'tally-v1';
+const TALLY_KEY = 'tally-v2';
 const HEADERS = ['voter', 'character', 'gen', 'updated'];
 
 // Run once in the bound script editor. Web app calls have no active sheet.
@@ -23,13 +23,17 @@ function votesSheet_() {
 
 function generations_() {
   const cache = CacheService.getScriptCache();
-  const key = 'generations-v1';
+  const key = 'generations-v2';
   const stored = cache.get(key);
   if (stored) return JSON.parse(stored);
   const data = JSON.parse(UrlFetchApp.fetch(CATALOG).getContentText());
   const gens = {};
-  data.characters.forEach(c => { gens[c.id] = Object.keys(c.gens).map(Number); });
-  if (!data.characters.length) throw new Error('Empty catalog');
+  for (const c of data.characters) {
+    for (const outfit of c.outfits) {
+      gens[c.id + '/' + outfit.key] = Object.keys(outfit.gens).map(Number);
+    }
+  }
+  if (!Object.keys(gens).length) throw new Error('Empty catalog');
   cache.put(key, JSON.stringify(gens), 21600);
   return gens;
 }
@@ -53,6 +57,10 @@ function emptyCounts_() {
   return {1: 0, 2: 0, 3: 0};
 }
 
+function validChoice_(catalog, id, gen) {
+  return Object.prototype.hasOwnProperty.call(catalog, id) && catalog[id].includes(gen);
+}
+
 function doPost(e) {
   let vote;
   try {
@@ -69,9 +77,8 @@ function doPost(e) {
   const voter = vote.voter.toLowerCase();
   try {
     const catalog = generations_();
-    if (!Object.prototype.hasOwnProperty.call(catalog, character) ||
-        !catalog[character].includes(gen)) {
-      return json_({error: 'Unknown character or generation'});
+    if (!validChoice_(catalog, character, gen)) {
+      return json_({error: 'Unknown outfit or generation'});
     }
     return locked_(() => {
       const sheet = votesSheet_();
@@ -82,7 +89,7 @@ function doPost(e) {
         const [who, id, choice] = rows[i];
         if (id !== character) continue;
         if (who === voter) target = i + 1;
-        else tally[choice]++;
+        else if (validChoice_(catalog, id, choice)) tally[choice]++;
       }
       tally[gen]++;
       const now = new Date();
@@ -108,11 +115,12 @@ function doGet(e) {
     return locked_(() => {
       const cached = cache.get(TALLY_KEY);
       if (cached) return json_(JSON.parse(cached));
+      const catalog = generations_();
       const rows = votesSheet_().getDataRange().getValues();
       const totals = {};
       for (let i = 1; i < rows.length; i++) {
         const [, id, choice] = rows[i];
-        if (!id || ![1, 2, 3].includes(choice)) continue;
+        if (!validChoice_(catalog, id, choice)) continue;
         if (!totals[id]) totals[id] = emptyCounts_();
         totals[id][choice]++;
       }

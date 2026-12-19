@@ -39,7 +39,7 @@ body {
   flex-direction: column;
 }
 a { color: inherit; text-decoration: none }
-button, input { font: inherit; color: inherit }
+button, input, select { font: inherit; color: inherit }
 button {
   display: inline-flex;
   align-items: center;
@@ -131,10 +131,12 @@ nav a[aria-current="page"]::after {
   text-shadow: .05em .055em var(--ink);
 }
 .intro p { margin: 13px 0 18px; font-weight: 700; font-size: 1.0625rem; line-height: 1.42 }
-.progress { gap: 14px; font-size: .94rem; font-weight: 700 }
+.progress { gap: 14px; font-size: .94rem; font-weight: 700; max-width: 43vw }
 .progress strong { font-weight: 800 }
 progress {
   width: 172px;
+  min-width: 0;
+  flex-shrink: 2;
   height: 13px;
   overflow: hidden;
   transform: skew(-10deg);
@@ -208,7 +210,7 @@ progress::-moz-progress-bar { background: #008e76 }
   border: 1px solid var(--rule);
   border-radius: 6px;
 }
-.search,.toggle {
+.search,.toggle,.result-filter select {
   background: var(--paper);
   border: 2px solid var(--edge);
   border-radius: 6px;
@@ -216,7 +218,8 @@ progress::-moz-progress-bar { background: #008e76 }
   font-size: .95rem;
   padding: 0 15px;
 }
-.search { width: clamp(250px, 29vw, 405px); gap: 10px }
+.search { width: clamp(220px, 29vw, 405px); gap: 10px; min-width: 0 }
+.toggle { white-space: nowrap }
 .search .icon { font-size: 1.15rem }
 .search input { width: 100%; min-width: 0; border: 0; background: none; padding: 0; height: 42px }
 .search input:focus { outline: none; box-shadow: none }
@@ -257,9 +260,9 @@ progress::-moz-progress-bar { background: #008e76 }
   overflow-wrap: anywhere;
 }
 .card-title .icon { width: 18px; stroke-width: 2.8 }
-.markers,.leader,.voted { display: flex; position: absolute }
+.markers,.leader,.voted,.outfit-count { display: flex; position: absolute }
 .markers { bottom: 9px; left: 10px; gap: 3px; transform: skew(-9deg) }
-.markers span,.leader,.voted {
+.markers span,.leader,.voted,.outfit-count {
   display: grid;
   place-items: center;
   color: white;
@@ -271,6 +274,7 @@ progress::-moz-progress-bar { background: #008e76 }
 .markers span { width: 22px; height: 24px }
 .markers .picked,.leader { color: var(--ink); background: var(--gold); border-color: var(--ink) }
 .leader { padding: 4px 7px; bottom: 9px; right: 7px; font-size: .95rem }
+.outfit-count { top: 8px; left: 8px; padding: 5px 7px; font: 800 .78rem/1 var(--body) }
 .voted { top: 8px; right: 8px; border-radius: 50%; background: #00745f; width: 30px; height: 30px }
 .voted svg { stroke-width: 3 }
 footer {
@@ -290,6 +294,43 @@ footer {
 .tag { display: inline-block; transform: skew(-9deg); color: var(--ink); background: var(--gold); padding: 4px 12px; font-weight: 800; font-size: .88rem }
 .bio h1 { margin: 6px auto 8px; font-size: clamp(2.6rem,4.5vw,3.5rem) }
 .bio p,.results-heading p,.shortcuts { color: var(--quiet) }
+.outfits {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 6px;
+  margin: -6px -6px 15px;
+  scrollbar-width: thin;
+}
+.outfits a {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 24px;
+  border: 2px solid var(--edge);
+  background: var(--paper);
+  font-size: .92rem;
+  font-weight: 700;
+}
+.outfits a:first-child { margin-left: auto }
+.outfits a:last-child { margin-right: auto }
+.outfits a[aria-current="true"] { background: var(--gold); color: var(--ink); border-color: var(--ink) }
+.outfits span {
+  display: grid;
+  place-items: center;
+  margin-left: 5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  color: white;
+  background: #00745f;
+  font-size: .74rem;
+}
+.outfits a:has(span:not([hidden])) { padding-inline: 8.5px }
 .compare { display: flex; justify-content: center; gap: clamp(16px,2vw,32px) }
 .panel { width: clamp(270px,33vh,385px) }
 .panel-heading { justify-content: space-between; padding: 12px 16px; background: var(--ink); color: white }
@@ -337,6 +378,8 @@ footer {
 /* Results */
 .results-heading h1 { margin: 6px 0 12px }
 .results-heading h1::before { margin-right: 20px }
+.result-filter { display: flex; align-items: center; gap: 12px; margin-top: 20px; font-weight: 700 }
+.result-filter select { cursor: pointer }
 #summary { margin: 25px 0 32px; display: grid; grid-template-columns: repeat(3,1fr); gap: 20px }
 [data-gen="1"] { --color: #ffc929 }
 [data-gen="2"] { --color: #27ceb1 }
@@ -351,13 +394,14 @@ th button,th a { min-height: 48px }
 thead th { white-space: nowrap }
 th[aria-sort="ascending"],th[aria-sort="descending"] { color: var(--gold) }
 th[aria-sort="ascending"] svg { transform: rotate(180deg) }
-th a { display: flex; align-items: center; width: fit-content }
+th a { display: flex; flex-direction: column; justify-content: center; width: fit-content; padding-block: 7px }
+th small { color: var(--quiet); font-weight: 500; font-size: .9em }
 .split { display: flex; gap: 1.2vw; padding-block: 10px }
 .split span { min-width: 88px; border-left: 5px solid var(--color); padding-left: 8px }
 @media (hover:hover) {
   .card:hover { transform: translate(-2px,-3px); box-shadow: 5px 7px var(--shadow) }
   .card:hover .card-title { background: var(--gold); color: var(--ink) }
-  .factions button:hover,.toggle:hover { border-color: var(--text); box-shadow: 0 1px var(--text) }
+  .factions button:hover,.toggle:hover,.outfits a:hover { border-color: var(--text); box-shadow: 0 1px var(--text) }
   .pager a:hover,th a:hover { color: var(--accent); text-decoration: underline }
   .action:hover { filter: brightness(1.08) }
 }
@@ -405,7 +449,7 @@ th a { display: flex; align-items: center; width: fit-content }
   .intro p { margin: 9px auto 13px; font-size: .95rem; max-width: 435px }
   .intro br { display: inline }
   .hero::before { mask-image: linear-gradient(100deg, #0008, transparent 26% 74%, #0008) }
-  .progress { width: 90%; max-width: 365px; margin: auto; gap: 12px }
+  .progress { width: 100%; max-width: 365px; margin: auto; gap: 12px }
   .strip { position: relative; left: -6%; width: 112%; height: clamp(108px,27vw,175px); border-top: 4px solid var(--ink); gap: 4px }
   .strip a { width: 34% }
   .strip img,.strip a:last-child img { width: 56vw }
@@ -415,7 +459,7 @@ th a { display: flex; align-items: center; width: fit-content }
   #grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px 14px }
   .search { min-width: 100% }
   .tools { gap: 10px }
-  .toggle { flex: 1; font-size: .91rem; padding: 0 8px }
+  .toggle { flex: 1; font-size: .91rem; padding: 0 6px; gap: 5px }
   .factions { margin: 14px 0 19px; gap: 7px }
   .factions button { padding: 0 12px; font-size: .86rem }
   .factions:not(.expanded) button:nth-child(n+3)[aria-pressed="false"] { display: none }
@@ -454,6 +498,10 @@ th a { display: flex; align-items: center; width: fit-content }
   nav svg { display: none }
   .intro h1 { font-size: 14vw }
   .intro p { font-size: .88rem; max-width: 335px }
+  .tools { gap: 7px }
+  .toggle { font-size: .82rem }
+  .toggle .icon { display: none }
+  .compare:has(.panel:nth-child(3)) .pick-label { display: none }
   #notice .wrap { font-size: .8rem; line-height: 1.35; gap: 7px }
   #grid { grid-template-columns: repeat(2,minmax(0,1fr)) }
   .card-title { font-size: 1.09rem; padding-inline: 8px; min-height: 48px }
@@ -470,7 +518,7 @@ th a { display: flex; align-items: center; width: fit-content }
 }
 @media (max-width: 365px) {
   .brand svg { display: none }
-  .toggle { font-size: .82rem }
+  .toggle { font-size: .75rem; padding-inline: 3px }
   .card-title .icon { display: none }
   th button svg { display: none }
 }

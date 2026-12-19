@@ -1,14 +1,14 @@
 # MHA: Your Story — Portrait Vote
 
-A fan poll for Dsar’s *My Hero Academia: Your Story* world on Voyage. Browse 160 characters, compare their full portraits, and choose a favorite for each. Gen 1 is the original art, Gen 2 is the 12.14 redesign, and Gen 3 is the 12.18 update that ages the cast up three years. Only 52 characters have Gen 3.
+A fan poll for Dsar’s *My Hero Academia: Your Story* world on Voyage. Browse 163 characters, compare their full portraits, and choose a favorite for each outfit. Gen 1 is the original art, Gen 2 is the 12.14 redesign, and Gen 3 is the 12.18 update that ages the cast up three years. Gen 3 is available for 224 of the 337 outfits.
 
 ## Voting
 
-Open a character and tap **Vote Gen 1**, **Vote Gen 2**, or **Vote Gen 3** where available. Each browser gets one vote per character. Choosing another generation replaces that vote. On a keyboard, use 1, 2, or 3 to vote and the arrow keys to move between characters.
+Open a character, select an outfit and tap **Vote Gen 1**, **Vote Gen 2**, or **Vote Gen 3** where available. Each browser gets one vote per outfit. Choosing another generation replaces that vote. On a keyboard, use 1, 2, or 3 to vote, [ and ] to switch outfits, and the left and right arrow keys to move between characters.
 
-This browser stores a random voter ID and your choices in local storage. Clearing site data or switching browsers loses access to that ID. The poll uses no accounts. The voting sheet stores only the random ID, character ID, generation, and update time.
+This browser stores a random voter ID and your choices in local storage. Clearing site data or switching browsers loses access to that ID. The poll uses no accounts. The voting sheet stores only the random ID, outfit ID, generation, and update time.
 
-Before launch the site shows your own picks. When you next open the site in the same browser after launch, it sends those saved votes. Failed submissions stay on the device for retry. Live results refresh about once a minute while the tab is visible. An unvoted character or a tie gives no generation a win.
+Before launch the site shows your own picks. When you next open the site in the same browser after launch, it sends those saved votes. Failed submissions stay on the device for retry. Live results refresh about once a minute while the tab is visible. An unvoted outfit or a tie gives no generation a win.
 
 ## For Dsar
 
