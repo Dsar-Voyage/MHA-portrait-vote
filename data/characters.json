@@ -376,7 +376,7 @@
   {
    "id": "dabi",
    "name": "Dabi",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Dabi, a burn-scarred villain whose blue flames burn hotter than ordinary fire.",
    "outfits": [
     {
@@ -454,8 +454,8 @@
    ]
   },
   {
-   "id": "dark-shadow-festival-arc",
-   "name": "Dark Shadow (Festival Arc)",
+   "id": "dark-shadow",
+   "name": "Dark Shadow",
    "faction": "U.A. Faculty and Students",
    "blurb": "Dark Shadow, the sentient shadow creature that is Fumikage Tokoyami's Quirk, now known to the whole country from the Sports Festival broadcast.",
    "outfits": [
@@ -584,44 +584,10 @@
        "img": "img/9ba7ac42-2425-4b3d-a004-a363eb965899"
       }
      }
-    }
-   ],
-   "versions": [
-    "Dark Shadow",
-    "Dark Shadow (Festival Arc)",
-    "Dark Shadow (Summer Arc)"
-   ]
-  },
-  {
-   "id": "dark-shadow-license-arc",
-   "name": "Dark Shadow (License Arc)",
-   "faction": "U.A. Faculty and Students",
-   "blurb": "Dark Shadow, the sentient shadow creature that is Fumikage Tokoyami's Quirk, now known to the whole country from the Sports Festival broadcast.",
-   "outfits": [
-    {
-     "key": "uniform",
-     "label": "School uniform",
-     "gens": {
-      "1": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f9756261-bcce-4f99-a7d1-2163680eabdd.png",
-       "release": "11.13",
-       "img": "img/f9756261-bcce-4f99-a7d1-2163680eabdd"
-      },
-      "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/db7aa185-52a1-4376-b256-0897d6d80b76.png",
-       "release": "12.14",
-       "img": "img/db7aa185-52a1-4376-b256-0897d6d80b76"
-      },
-      "3": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c43a40b-1648-4293-9ff7-3cfd3285593c.png",
-       "release": "12.18",
-       "img": "img/7c43a40b-1648-4293-9ff7-3cfd3285593c"
-      }
-     }
     },
     {
-     "key": "costume",
-     "label": "Hero costume",
+     "key": "costume-license-arc",
+     "label": "Hero costume (License Arc)",
      "gens": {
       "1": {
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b1fce6cd-0116-426e-8440-77faca99df80.png",
@@ -639,91 +605,13 @@
        "img": "img/88d2ef82-225d-4fcd-be00-3828f2a5b599"
       }
      }
-    },
-    {
-     "key": "casual",
-     "label": "Casual",
-     "gens": {
-      "1": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4c87124-fea4-424e-bc1b-e61738e40f0e.png",
-       "release": "11.13",
-       "img": "img/d4c87124-fea4-424e-bc1b-e61738e40f0e"
-      },
-      "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9b34bccd-7220-4ee1-ae28-55efd907b4b5.png",
-       "release": "12.14",
-       "img": "img/9b34bccd-7220-4ee1-ae28-55efd907b4b5"
-      },
-      "3": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbd48217-134b-4fa0-9a99-7db387251ca3.png",
-       "release": "12.18",
-       "img": "img/cbd48217-134b-4fa0-9a99-7db387251ca3"
-      }
-     }
-    },
-    {
-     "key": "gym",
-     "label": "Gym clothes",
-     "gens": {
-      "1": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8f9ad03b-3224-4f6b-a9ae-45ca95b57faa.png",
-       "release": "11.13",
-       "img": "img/8f9ad03b-3224-4f6b-a9ae-45ca95b57faa"
-      },
-      "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/add58447-fca0-447d-87c4-baf60a97e328.png",
-       "release": "12.14",
-       "img": "img/add58447-fca0-447d-87c4-baf60a97e328"
-      },
-      "3": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2ed6810f-78ce-4251-a4f3-9ba54afee23b.png",
-       "release": "12.18",
-       "img": "img/2ed6810f-78ce-4251-a4f3-9ba54afee23b"
-      }
-     }
-    },
-    {
-     "key": "darkness",
-     "label": "Darkness",
-     "gens": {
-      "1": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/83f582b1-5395-42e0-9ea4-64594c2d5ac6.png",
-       "release": "11.13",
-       "img": "img/83f582b1-5395-42e0-9ea4-64594c2d5ac6"
-      },
-      "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bd23a6f1-5639-4b56-84f7-561c556609f4.png",
-       "release": "12.14",
-       "img": "img/bd23a6f1-5639-4b56-84f7-561c556609f4"
-      },
-      "3": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a811c42-356d-4833-8d1b-8a5072b607b4.png",
-       "release": "12.18",
-       "img": "img/5a811c42-356d-4833-8d1b-8a5072b607b4"
-      }
-     }
-    },
-    {
-     "key": "light",
-     "label": "Light",
-     "gens": {
-      "1": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/53bdcf00-de29-4773-9378-cd3ff186f041.png",
-       "release": "11.13",
-       "img": "img/53bdcf00-de29-4773-9378-cd3ff186f041"
-      },
-      "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/67085fee-23a5-472c-a999-1915724d4780.png",
-       "release": "12.14",
-       "img": "img/67085fee-23a5-472c-a999-1915724d4780"
-      },
-      "3": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9ba7ac42-2425-4b3d-a004-a363eb965899.png",
-       "release": "12.18",
-       "img": "img/9ba7ac42-2425-4b3d-a004-a363eb965899"
-      }
-     }
     }
+   ],
+   "versions": [
+    "Dark Shadow",
+    "Dark Shadow (Festival Arc)",
+    "Dark Shadow (License Arc)",
+    "Dark Shadow (Summer Arc)"
    ]
   },
   {
@@ -1671,7 +1559,7 @@
   {
    "id": "gigantomachia",
    "name": "Gigantomachia",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Gigantomachia, a colossal man who serves one master and keeps to the deep ravines of the Mountain Slopes, away from trails and towns; almost nobody has heard of him.",
    "outfits": [
     {
@@ -1982,7 +1870,7 @@
   {
    "id": "himiko-toga",
    "name": "Himiko Toga",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Himiko Toga, a fugitive wanted for a string of killings by blood loss, on the run since a bloody attack on a classmate in her school days: a giggling young woman who drinks blood to become the people she loves.",
    "outfits": [
     {
@@ -4450,7 +4338,7 @@
   {
    "id": "magne",
    "name": "Magne",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Magne, a trans woman and wanted villain who fights with her Magnetism Quirk and a huge cloth-wrapped weapon.",
    "outfits": [
     {
@@ -5617,7 +5505,7 @@
   {
    "id": "moonfish",
    "name": "Moonfish",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Moonfish, a serial killer under a death sentence, held at the start of the year in the Maximum-Security Cell Block.",
    "outfits": [
     {
@@ -5705,7 +5593,7 @@
   {
    "id": "mr-compress",
    "name": "Mr. Compress",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Mr.",
    "outfits": [
     {
@@ -5793,7 +5681,7 @@
   {
    "id": "muscular",
    "name": "Muscular",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Muscular, a wanted serial killer who sells his violence to anyone offering a strong opponent.",
    "outfits": [
     {
@@ -5828,7 +5716,7 @@
   {
    "id": "mustard",
    "name": "Mustard",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Mustard, a young villain who hides in a cloud of knockout gas and backs it with a handgun; he despises U.A.'s hero students as pampered elites.",
    "outfits": [
     {
@@ -8074,7 +7962,7 @@
   {
    "id": "spinner",
    "name": "Spinner",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Shuichi Iguchi, who goes by Spinner: a gecko heteromorph with a homemade blade and a grudge against hero society, who spent years shut in at home with his video games, away from the stares, and wants to matter.",
    "outfits": [
     {
@@ -9239,7 +9127,7 @@
   {
    "id": "twice",
    "name": "Twice",
-   "faction": "",
+   "faction": "League of Villains",
    "blurb": "Jin Bubaigawara, the wanted villain called Twice: a frantic, cheerful man who contradicts himself mid-sentence and can make doubles of people and things he has measured.",
    "outfits": [
     {

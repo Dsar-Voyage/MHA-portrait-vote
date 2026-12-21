@@ -4,7 +4,7 @@ Keep the voting spreadsheet private. The public web app accepts votes and return
 
 ## 1. Check the character list
 
-Publish the site from the root of the `main` branch on GitHub Pages. Open the [published character list](https://dsar-voyage.github.io/MHA-portrait-vote/data/characters.json) and check that each character has an `outfits` list. The script reads this file to check which generations are available for each outfit. It remembers that list for up to six hours, so new portraits may take that long to become votable.
+Publish the site from the root of the `main` branch on GitHub Pages. Open the [published character list](https://dsar-voyage.github.io/MHA-portrait-vote/data/characters.json) and check that each character has an `outfits` list. The script reads this file to check which generations are available for each outfit. It remembers that list for up to six hours, so new portraits may take that long to become votable. To make them votable at once, run **setup** again in the script editor (step 2.6); it keeps the votes.
 
 ## 2. Create the sheet and script
 

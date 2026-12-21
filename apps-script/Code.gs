@@ -3,6 +3,7 @@ const TALLY_KEY = 'tally-v2';
 const HEADERS = ['voter', 'character', 'gen', 'updated'];
 
 // Run once in the bound script editor. Web app calls have no active sheet.
+// Running it again is safe: it also makes the script reload the portrait list now instead of within six hours.
 function setup() {
   const book = SpreadsheetApp.getActiveSpreadsheet();
   const sheet = book.getSheetByName('votes') || book.insertSheet('votes');
@@ -13,7 +14,7 @@ function setup() {
     throw new Error('The votes sheet already has different headers.');
   }
   PropertiesService.getScriptProperties().setProperty('book', book.getId());
-  CacheService.getScriptCache().remove(TALLY_KEY);
+  CacheService.getScriptCache().removeAll([TALLY_KEY, 'generations-v2']);
 }
 
 function votesSheet_() {
