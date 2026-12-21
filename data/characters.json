@@ -8002,9 +8002,10 @@
        "img": "img/057ad0b9-39e6-407e-80e2-e5f538e5be43"
       },
       "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed8c8d01-dc7d-496a-b33e-80762abd70e6.png",
+       "url": "img/ed8c8d01-dc7d-496a-b33e-80762abd70e6-fix1.png",
        "release": "12.14",
-       "img": "img/ed8c8d01-dc7d-496a-b33e-80762abd70e6"
+       "img": "img/ed8c8d01-dc7d-496a-b33e-80762abd70e6-fix1",
+       "fixed": "Fixed 12-21 after player feedback (site only)"
       },
       "3": {
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ec652317-898d-472c-b293-1c55b42d1f63.png",
@@ -8256,14 +8257,16 @@
      "label": "Main portrait",
      "gens": {
       "1": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1cc95cb-837e-4639-896f-9891212b9d29.png",
+       "url": "img/f1cc95cb-837e-4639-896f-9891212b9d29-fix1.png",
        "release": "11.02",
-       "img": "img/f1cc95cb-837e-4639-896f-9891212b9d29"
+       "img": "img/f1cc95cb-837e-4639-896f-9891212b9d29-fix1",
+       "fixed": "Fixed 12-21 after player feedback (site only)"
       },
       "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dce2c166-63f4-462e-afd1-17c954f9ede8.png",
+       "url": "img/dce2c166-63f4-462e-afd1-17c954f9ede8-fix1.png",
        "release": "12.14",
-       "img": "img/dce2c166-63f4-462e-afd1-17c954f9ede8"
+       "img": "img/dce2c166-63f4-462e-afd1-17c954f9ede8-fix1",
+       "fixed": "Fixed 12-21 after player feedback (site only)"
       }
      }
     }
