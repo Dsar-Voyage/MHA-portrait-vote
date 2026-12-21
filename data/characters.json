@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-21",
  "source": "Dsar-Voyage/Dsar-Voyage-MHA-Public-Update",
  "characters": [
   {
@@ -21,6 +21,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f3d69330-a281-40e9-8c01-59851ff0350e.png",
        "release": "12.14",
        "img": "img/f3d69330-a281-40e9-8c01-59851ff0350e"
+      }
+     }
+    },
+    {
+     "key": "story-all-might-armored",
+     "label": "Armored (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/03571ab9-dd97-43bf-9186-aadf1a24fd87.png",
+       "release": "11.02",
+       "img": "img/03571ab9-dd97-43bf-9186-aadf1a24fd87"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/11b4f8ab-5174-4df5-97ad-28037f24c693.png",
+       "release": "12.14",
+       "img": "img/11b4f8ab-5174-4df5-97ad-28037f24c693"
+      }
+     }
+    },
+    {
+     "key": "story-ep-all-might",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/aacf4a3e-90b5-4c00-afa1-fe06bd406b39.png",
+       "release": "11.02",
+       "img": "img/aacf4a3e-90b5-4c00-afa1-fe06bd406b39"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7ee8fed5-2277-4106-be11-7aed59731df3.png",
+       "release": "12.14",
+       "img": "img/7ee8fed5-2277-4106-be11-7aed59731df3"
       }
      }
     }
@@ -45,6 +77,17 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3c589e93-7ad8-4e86-9d7d-a14adfc6816b.png",
        "release": "12.14",
        "img": "img/3c589e93-7ad8-4e86-9d7d-a14adfc6816b"
+      }
+     }
+    },
+    {
+     "key": "story-all-might-usj-shirt",
+     "label": "USJ Shirt (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f374bc07-4455-4568-babd-436e0f6e8263.png",
+       "release": "11.20",
+       "img": "img/f374bc07-4455-4568-babd-436e0f6e8263"
       }
      }
     }
@@ -93,6 +136,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b0dd6ec-b3bf-4fa3-8a37-cba8127591c3.png",
        "release": "12.14",
        "img": "img/0b0dd6ec-b3bf-4fa3-8a37-cba8127591c3"
+      }
+     }
+    },
+    {
+     "key": "story-best-jeanist-return",
+     "label": "Return (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/18759bf2-f37f-4fed-b92a-1a550596371e.png",
+       "release": "11.02",
+       "img": "img/18759bf2-f37f-4fed-b92a-1a550596371e"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a08c57b3-e3ea-4b86-9c79-9d784ad9c036.png",
+       "release": "12.14",
+       "img": "img/a08c57b3-e3ea-4b86-9c79-9d784ad9c036"
       }
      }
     }
@@ -333,6 +392,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/466828b3-baf7-44ec-9322-a9994fc6a840.png",
        "release": "12.14",
        "img": "img/466828b3-baf7-44ec-9322-a9994fc6a840"
+      }
+     }
+    },
+    {
+     "key": "story-dabi-final",
+     "label": "Final (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/92814300-b2e9-4911-8322-58b38d9feef1.png",
+       "release": "11.02",
+       "img": "img/92814300-b2e9-4911-8322-58b38d9feef1"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e506c117-e7e9-4ce5-a42c-0d8e5c3a68fd.png",
+       "release": "12.14",
+       "img": "img/e506c117-e7e9-4ce5-a42c-0d8e5c3a68fd"
+      }
+     }
+    },
+    {
+     "key": "story-dabi-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/55992495-7af2-41c5-9e34-268d061ca8ed.png",
+       "release": "11.02",
+       "img": "img/55992495-7af2-41c5-9e34-268d061ca8ed"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9fd81df5-75f2-4225-87be-09f042dbf5eb.png",
+       "release": "12.14",
+       "img": "img/9fd81df5-75f2-4225-87be-09f042dbf5eb"
       }
      }
     }
@@ -793,6 +884,38 @@
        "img": "img/6c688c05-413d-4f55-8468-b988c7ecac80"
       }
      }
+    },
+    {
+     "key": "story-denki-post-war",
+     "label": "Post War (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/418a9430-497b-472d-a227-b6a21d48b089.png",
+       "release": "11.02",
+       "img": "img/418a9430-497b-472d-a227-b6a21d48b089"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6dc76d3b-cb5b-4385-9a3a-7a73e469119a.png",
+       "release": "12.14",
+       "img": "img/6dc76d3b-cb5b-4385-9a3a-7a73e469119a"
+      }
+     }
+    },
+    {
+     "key": "story-ep-denki",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1be092c-4dca-4d9f-838c-bd44ff2f3fc0.png",
+       "release": "11.02",
+       "img": "img/c1be092c-4dca-4d9f-838c-bd44ff2f3fc0"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/071e3e4f-23de-4975-a8a6-95e55b11308e.png",
+       "release": "12.14",
+       "img": "img/071e3e4f-23de-4975-a8a6-95e55b11308e"
+      }
+     }
     }
    ],
    "versions": [
@@ -864,6 +987,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a9ddd3b-4cb9-4a00-8895-51622159f4d1.png",
        "release": "12.14",
        "img": "img/5a9ddd3b-4cb9-4a00-8895-51622159f4d1"
+      }
+     }
+    },
+    {
+     "key": "story-edgeshot-after",
+     "label": "After (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/26e85618-0e64-4bf4-9bf0-e34235c82657.png",
+       "release": "11.02",
+       "img": "img/26e85618-0e64-4bf4-9bf0-e34235c82657"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/331ab55e-1dce-4b53-ade0-80c4fda0f2b0.png",
+       "release": "12.14",
+       "img": "img/331ab55e-1dce-4b53-ade0-80c4fda0f2b0"
       }
      }
     }
@@ -979,6 +1118,38 @@
        "img": "img/1fcba4e1-5422-426b-920f-49ab3c4e06f8"
       }
      }
+    },
+    {
+     "key": "story-eijiro-kirishima-raid-injury",
+     "label": "Raid Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/95f2165d-dd58-494b-b3ed-6e6843066285.png",
+       "release": "11.02",
+       "img": "img/95f2165d-dd58-494b-b3ed-6e6843066285"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/25dcbc8b-09e9-413b-b93a-eede9ae0c115.png",
+       "release": "12.14",
+       "img": "img/25dcbc8b-09e9-413b-b93a-eede9ae0c115"
+      }
+     }
+    },
+    {
+     "key": "story-ep-eijiro",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/098ee53f-03e0-436c-8160-c9f2b7aab5d5.png",
+       "release": "11.02",
+       "img": "img/098ee53f-03e0-436c-8160-c9f2b7aab5d5"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7886c660-9ab8-4898-a645-1e322fd6d594.png",
+       "release": "12.14",
+       "img": "img/7886c660-9ab8-4898-a645-1e322fd6d594"
+      }
+     }
     }
    ],
    "versions": [
@@ -1007,6 +1178,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cba7ae17-e81a-4a18-ad94-7b4290a5f88e.png",
        "release": "12.14",
        "img": "img/cba7ae17-e81a-4a18-ad94-7b4290a5f88e"
+      }
+     }
+    },
+    {
+     "key": "story-endeavor-lost-arm",
+     "label": "Lost Arm (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f927eb76-674d-4421-b69a-b68a950f661f.png",
+       "release": "11.02",
+       "img": "img/f927eb76-674d-4421-b69a-b68a950f661f"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b933078-17a0-4b3c-bc52-582e9a57df46.png",
+       "release": "12.14",
+       "img": "img/7b933078-17a0-4b3c-bc52-582e9a57df46"
+      }
+     }
+    },
+    {
+     "key": "story-endeavor-scarred",
+     "label": "Scarred (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/36f325f5-98cf-448d-8613-a57fb4e71d54.png",
+       "release": "11.20",
+       "img": "img/36f325f5-98cf-448d-8613-a57fb4e71d54"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/da84d7ef-bf34-4ea9-8070-7473e67c3796.png",
+       "release": "12.14",
+       "img": "img/da84d7ef-bf34-4ea9-8070-7473e67c3796"
       }
      }
     }
@@ -1050,6 +1253,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/63b39a6b-dbb6-4887-8981-c9240bdf323b.png",
        "release": "12.14",
        "img": "img/63b39a6b-dbb6-4887-8981-c9240bdf323b"
+      }
+     }
+    },
+    {
+     "key": "story-ep-eri",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f6797fb-0880-4e1b-b861-6d7d4bdbddc3.png",
+       "release": "11.02",
+       "img": "img/0f6797fb-0880-4e1b-b861-6d7d4bdbddc3"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/922176c8-a634-400e-aca4-ed5e295cc2e1.png",
+       "release": "12.14",
+       "img": "img/922176c8-a634-400e-aca4-ed5e295cc2e1"
+      }
+     }
+    },
+    {
+     "key": "story-eri-smiling",
+     "label": "Smiling (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1e705420-5e7a-4446-b98f-966d16b5bb2d.png",
+       "release": "11.20",
+       "img": "img/1e705420-5e7a-4446-b98f-966d16b5bb2d"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/54485e49-d8b5-48ae-b0e7-be55dc1018c2.png",
+       "release": "12.14",
+       "img": "img/54485e49-d8b5-48ae-b0e7-be55dc1018c2"
       }
      }
     }
@@ -1237,6 +1472,38 @@
        "img": "img/fabac443-adaf-4f14-8182-9e07d3fa811f"
       }
      }
+    },
+    {
+     "key": "story-ep-fumikage",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/aa600535-1a1f-40ec-aed6-e4b467d7eb47.png",
+       "release": "11.02",
+       "img": "img/aa600535-1a1f-40ec-aed6-e4b467d7eb47"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/50a515dd-2f57-4465-8e87-de0b7f9338cd.png",
+       "release": "12.14",
+       "img": "img/50a515dd-2f57-4465-8e87-de0b7f9338cd"
+      }
+     }
+    },
+    {
+     "key": "story-fumikage-tokoyami-war-injury",
+     "label": "War Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c851119b-ff24-47ba-93db-d7bb441263d7.png",
+       "release": "11.02",
+       "img": "img/c851119b-ff24-47ba-93db-d7bb441263d7"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ea7e5ea9-3288-4de0-be3c-ba30c805dd9d.png",
+       "release": "12.14",
+       "img": "img/ea7e5ea9-3288-4de0-be3c-ba30c805dd9d"
+      }
+     }
     }
    ],
    "versions": [
@@ -1284,6 +1551,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eafd6bd6-5637-47bb-bed4-209a92d6e3ec.png",
        "release": "11.02",
        "img": "img/eafd6bd6-5637-47bb-bed4-209a92d6e3ec"
+      }
+     }
+    },
+    {
+     "key": "story-fuyumi-scarred",
+     "label": "Scarred (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5df6210a-06cc-4e6e-a75e-099f14b94ea2.png",
+       "release": "11.02",
+       "img": "img/5df6210a-06cc-4e6e-a75e-099f14b94ea2"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d4fa165-45be-470f-8451-d7abb144997b.png",
+       "release": "12.14",
+       "img": "img/2d4fa165-45be-470f-8451-d7abb144997b"
       }
      }
     }
@@ -1478,6 +1761,22 @@
        "img": "img/51834385-7ac1-4157-a57d-7db7dcedbbb2"
       }
      }
+    },
+    {
+     "key": "story-gran-torino-after-kamino",
+     "label": "After Kamino (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6d5e7dc1-72c1-4a54-9d41-b6d5715ba81e.png",
+       "release": "11.20",
+       "img": "img/6d5e7dc1-72c1-4a54-9d41-b6d5715ba81e"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/56667d12-c39d-4f68-a7d5-7e0e51a070df.png",
+       "release": "12.14",
+       "img": "img/56667d12-c39d-4f68-a7d5-7e0e51a070df"
+      }
+     }
     }
    ]
   },
@@ -1615,6 +1914,22 @@
        "img": "img/65e12f36-9387-4fea-beda-8c52b386fb2b"
       }
      }
+    },
+    {
+     "key": "story-ep-hanta",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/99889403-f4f0-4173-ae99-54f13ef71636.png",
+       "release": "11.02",
+       "img": "img/99889403-f4f0-4173-ae99-54f13ef71636"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee637b3f-1d45-4419-a409-6b8651afc591.png",
+       "release": "12.14",
+       "img": "img/ee637b3f-1d45-4419-a409-6b8651afc591"
+      }
+     }
     }
    ],
    "versions": [
@@ -1645,6 +1960,22 @@
        "img": "img/10157387-3dd4-41ea-a95a-dee183274fc9"
       }
      }
+    },
+    {
+     "key": "story-hawks-burned-wings",
+     "label": "Burned Wings (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a456b7f9-5dea-4b3b-bedc-751980ec3ced.png",
+       "release": "11.02",
+       "img": "img/a456b7f9-5dea-4b3b-bedc-751980ec3ced"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8d072643-8acd-4ba6-b095-a3a0a2178a9c.png",
+       "release": "12.14",
+       "img": "img/8d072643-8acd-4ba6-b095-a3a0a2178a9c"
+      }
+     }
     }
    ]
   },
@@ -1662,6 +1993,48 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8ca83171-130e-4cf6-ad27-d8cf01d70a64.png",
        "release": "11.02",
        "img": "img/8ca83171-130e-4cf6-ad27-d8cf01d70a64"
+      }
+     }
+    },
+    {
+     "key": "story-himiko-toga-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/baaff094-65c9-4e2e-8426-137ce55c31e9.png",
+       "release": "11.02",
+       "img": "img/baaff094-65c9-4e2e-8426-137ce55c31e9"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1749bd2d-d6c2-43d9-8ba1-f58d8e1756b9.png",
+       "release": "12.14",
+       "img": "img/1749bd2d-d6c2-43d9-8ba1-f58d8e1756b9"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/44a6d9ab-65fc-42c4-87c4-eb7286242870.png",
+       "release": "12.18",
+       "img": "img/44a6d9ab-65fc-42c4-87c4-eb7286242870"
+      }
+     }
+    },
+    {
+     "key": "story-toga-final-war",
+     "label": "Final War (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3d59bc51-2b31-4453-8e0e-7946d17cfb3e.png",
+       "release": "11.02",
+       "img": "img/3d59bc51-2b31-4453-8e0e-7946d17cfb3e"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/13fa5c40-4f69-4eac-8f20-8785a44d9c39.png",
+       "release": "12.14",
+       "img": "img/13fa5c40-4f69-4eac-8f20-8785a44d9c39"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8928d7f6-727d-4701-9387-e5d20132ef61.png",
+       "release": "12.18",
+       "img": "img/8928d7f6-727d-4701-9387-e5d20132ef61"
       }
      }
     }
@@ -1915,6 +2288,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4337f024-6eed-4686-af6c-08fbf96c2bd0.png",
        "release": "12.18",
        "img": "img/4337f024-6eed-4686-af6c-08fbf96c2bd0"
+      }
+     }
+    },
+    {
+     "key": "story-ep-hitoshi",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/04ef4b76-155b-4a0b-8c18-092c52912915.png",
+       "release": "11.02",
+       "img": "img/04ef4b76-155b-4a0b-8c18-092c52912915"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc1474fd-a036-4467-a551-b9e3374e517b.png",
+       "release": "12.14",
+       "img": "img/fc1474fd-a036-4467-a551-b9e3374e517b"
+      }
+     }
+    },
+    {
+     "key": "story-hitoshi-costume",
+     "label": "Costume (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/62b0aa55-6145-4e32-a495-de7c13497578.png",
+       "release": "11.02",
+       "img": "img/62b0aa55-6145-4e32-a495-de7c13497578"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0c86baf9-95ff-4fed-96d7-c81c0d201e7b.png",
+       "release": "12.14",
+       "img": "img/0c86baf9-95ff-4fed-96d7-c81c0d201e7b"
       }
      }
     }
@@ -2435,6 +2840,195 @@
        "img": "img/8535d58f-cb90-4541-8d5d-7462e9a83951"
       }
      }
+    },
+    {
+     "key": "story-ep-izuku",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d2255e4b-770b-4d51-b3bd-df6fcd2f452c.png",
+       "release": "11.02",
+       "img": "img/d2255e4b-770b-4d51-b3bd-df6fcd2f452c"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/edc81aad-af6c-4674-b1c2-c819df88685b.png",
+       "release": "12.14",
+       "img": "img/edc81aad-af6c-4674-b1c2-c819df88685b"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/de85718f-4acf-47dc-8c6c-ba7ad948e334.png",
+       "release": "12.18",
+       "img": "img/de85718f-4acf-47dc-8c6c-ba7ad948e334"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-aftermath",
+     "label": "Aftermath (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2597bf39-3977-4c32-b670-2d0975014d24.png",
+       "release": "11.02",
+       "img": "img/2597bf39-3977-4c32-b670-2d0975014d24"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6c52b4c5-fb37-4cd9-95f2-3239e653b5f0.png",
+       "release": "12.14",
+       "img": "img/6c52b4c5-fb37-4cd9-95f2-3239e653b5f0"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bc231908-1a7a-4001-ab66-3e365397788d.png",
+       "release": "12.18",
+       "img": "img/bc231908-1a7a-4001-ab66-3e365397788d"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-dark-hero",
+     "label": "Dark Hero (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6287afa2-c649-473c-8244-5e365c5c8ee0.png",
+       "release": "11.02",
+       "img": "img/6287afa2-c649-473c-8244-5e365c5c8ee0"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b346b24e-72e4-4838-8cac-908135786648.png",
+       "release": "12.14",
+       "img": "img/b346b24e-72e4-4838-8cac-908135786648"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/883f6598-0d41-4d83-a852-6dc736aae931.png",
+       "release": "12.18",
+       "img": "img/883f6598-0d41-4d83-a852-6dc736aae931"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-midoriya-camp-injury",
+     "label": "Camp Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/452b4cfa-3f43-4ccc-98fa-f2e9cbcfaa49.png",
+       "release": "11.02",
+       "img": "img/452b4cfa-3f43-4ccc-98fa-f2e9cbcfaa49"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/63ae0685-b290-434a-a5a0-cdee368928cf.png",
+       "release": "12.14",
+       "img": "img/63ae0685-b290-434a-a5a0-cdee368928cf"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b059183d-53f4-470b-b793-77880d59ece5.png",
+       "release": "12.18",
+       "img": "img/b059183d-53f4-470b-b793-77880d59ece5"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-midoriya-festival-injury",
+     "label": "Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1d89b640-af41-4f38-8171-1d7e76616739.png",
+       "release": "11.02",
+       "img": "img/1d89b640-af41-4f38-8171-1d7e76616739"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3731e61f-d1f1-49bb-8049-2adc24a30d0c.png",
+       "release": "12.14",
+       "img": "img/3731e61f-d1f1-49bb-8049-2adc24a30d0c"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/60562f6e-2ae2-48cc-ab93-1c6cfa647cea.png",
+       "release": "12.18",
+       "img": "img/60562f6e-2ae2-48cc-ab93-1c6cfa647cea"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-midoriya-hosu-injury",
+     "label": "Hosu Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/28d3e438-cae0-40a0-a96b-e1c56294521b.png",
+       "release": "11.02",
+       "img": "img/28d3e438-cae0-40a0-a96b-e1c56294521b"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/085485d1-1368-46c0-91c8-ffc7e2bcb14b.png",
+       "release": "12.14",
+       "img": "img/085485d1-1368-46c0-91c8-ffc7e2bcb14b"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/25d4ce5d-78f7-4a6f-b96b-e7bd2b4664ec.png",
+       "release": "12.18",
+       "img": "img/25d4ce5d-78f7-4a6f-b96b-e7bd2b4664ec"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-midoriya-raid-injury",
+     "label": "Raid Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e4d2d250-22df-42b1-aff0-368d5569a588.png",
+       "release": "11.02",
+       "img": "img/e4d2d250-22df-42b1-aff0-368d5569a588"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8b179671-96a6-433c-aef0-201f763b939d.png",
+       "release": "12.14",
+       "img": "img/8b179671-96a6-433c-aef0-201f763b939d"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6394ce3d-bab3-403f-a69c-6edb53f7ab68.png",
+       "release": "12.18",
+       "img": "img/6394ce3d-bab3-403f-a69c-6edb53f7ab68"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-midoriya-war-injury",
+     "label": "War Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a363385-603e-4a08-af0a-87343aad52f7.png",
+       "release": "11.02",
+       "img": "img/0a363385-603e-4a08-af0a-87343aad52f7"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/33d92af1-1ae7-4cf3-bddb-a4a1a64384fd.png",
+       "release": "12.14",
+       "img": "img/33d92af1-1ae7-4cf3-bddb-a4a1a64384fd"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6ad86b24-10d1-4f32-83c0-33898f080e1d.png",
+       "release": "12.18",
+       "img": "img/6ad86b24-10d1-4f32-83c0-33898f080e1d"
+      }
+     }
+    },
+    {
+     "key": "story-izuku-zeta",
+     "label": "Zeta (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f10daff7-2f2e-4bbd-9a17-04414de53b8d.png",
+       "release": "11.02",
+       "img": "img/f10daff7-2f2e-4bbd-9a17-04414de53b8d"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/536ca5e4-a6d8-4101-b54d-75abf387e740.png",
+       "release": "12.14",
+       "img": "img/536ca5e4-a6d8-4101-b54d-75abf387e740"
+      },
+      "3": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa013f5e-358a-4839-a3ab-8d1e7c4141e1.png",
+       "release": "12.18",
+       "img": "img/fa013f5e-358a-4839-a3ab-8d1e7c4141e1"
+      }
+     }
     }
    ],
    "versions": [
@@ -2816,6 +3410,86 @@
        "img": "img/8a629b98-92db-42cb-bd92-7d6d1e05d928"
       }
      }
+    },
+    {
+     "key": "story-ep-katsuki",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ce184788-7c23-42cc-a4ac-10290f9f52da.png",
+       "release": "11.02",
+       "img": "img/ce184788-7c23-42cc-a4ac-10290f9f52da"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/970badcb-36f7-4777-beb1-2466d5b87fda.png",
+       "release": "12.14",
+       "img": "img/970badcb-36f7-4777-beb1-2466d5b87fda"
+      }
+     }
+    },
+    {
+     "key": "story-katsuki-aftermath",
+     "label": "Aftermath (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/17febff6-37d5-4e27-a304-df7ef5eddae7.png",
+       "release": "11.02",
+       "img": "img/17febff6-37d5-4e27-a304-df7ef5eddae7"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3f0180d-3086-40e1-8110-ec8a6f1e2ded.png",
+       "release": "12.14",
+       "img": "img/d3f0180d-3086-40e1-8110-ec8a6f1e2ded"
+      }
+     }
+    },
+    {
+     "key": "story-katsuki-bakugo-after-kamino",
+     "label": "After Kamino (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0a2f2386-d178-4c63-bfca-cce507bc416e.png",
+       "release": "11.02",
+       "img": "img/0a2f2386-d178-4c63-bfca-cce507bc416e"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/61358aad-6763-4aa2-9c83-c5c26446e2f9.png",
+       "release": "12.14",
+       "img": "img/61358aad-6763-4aa2-9c83-c5c26446e2f9"
+      }
+     }
+    },
+    {
+     "key": "story-katsuki-bakugo-war-injury",
+     "label": "War Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb970c39-bb97-4e31-8893-88254a2cf275.png",
+       "release": "11.02",
+       "img": "img/fb970c39-bb97-4e31-8893-88254a2cf275"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f98bbaf2-78dd-4c01-a699-9861422ffabe.png",
+       "release": "12.14",
+       "img": "img/f98bbaf2-78dd-4c01-a699-9861422ffabe"
+      }
+     }
+    },
+    {
+     "key": "story-katsuki-final-war",
+     "label": "Final War (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/17f99ac1-b1c3-42b2-bb7c-d99054e44b49.png",
+       "release": "11.02",
+       "img": "img/17f99ac1-b1c3-42b2-bb7c-d99054e44b49"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cc8fa17a-0ca3-4edb-95ac-7a4897027eaf.png",
+       "release": "12.14",
+       "img": "img/cc8fa17a-0ca3-4edb-95ac-7a4897027eaf"
+      }
+     }
     }
    ],
    "versions": [
@@ -3090,6 +3764,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2fde0cbd-d928-4a0f-b045-e78adde406a7.png",
        "release": "12.18",
        "img": "img/2fde0cbd-d928-4a0f-b045-e78adde406a7"
+      }
+     }
+    },
+    {
+     "key": "story-ep-koji",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2dc6318c-7c6d-4c8e-abfe-41b20177b55b.png",
+       "release": "11.02",
+       "img": "img/2dc6318c-7c6d-4c8e-abfe-41b20177b55b"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/50f4eee8-9bd3-47af-b7eb-fee1316d6f29.png",
+       "release": "12.14",
+       "img": "img/50f4eee8-9bd3-47af-b7eb-fee1316d6f29"
+      }
+     }
+    },
+    {
+     "key": "story-koji-horns",
+     "label": "Horns (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e34c8ba0-268c-4886-829a-6ad8143013cd.png",
+       "release": "11.02",
+       "img": "img/e34c8ba0-268c-4886-829a-6ad8143013cd"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/80dec996-f6de-4919-9c4d-61c8c306e4d2.png",
+       "release": "12.14",
+       "img": "img/80dec996-f6de-4919-9c4d-61c8c306e4d2"
       }
      }
     }
@@ -3427,6 +4133,22 @@
        "img": "img/84b5254c-d370-4c58-a8b5-2a99787b04bd"
       }
      }
+    },
+    {
+     "key": "story-ep-kota",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/031844dc-63c3-49a7-a012-eb1a9d69224a.png",
+       "release": "11.02",
+       "img": "img/031844dc-63c3-49a7-a012-eb1a9d69224a"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/66173850-d9bc-421d-afd1-05ad79fcfc70.png",
+       "release": "12.14",
+       "img": "img/66173850-d9bc-421d-afd1-05ad79fcfc70"
+      }
+     }
     }
    ]
   },
@@ -3588,6 +4310,38 @@
        "img": "img/280e0d9a-e959-4af5-8196-3961378fb8b1"
       }
      }
+    },
+    {
+     "key": "story-ep-kyoka",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/080b57bb-6c5e-415d-af53-0d271a6f1380.png",
+       "release": "11.02",
+       "img": "img/080b57bb-6c5e-415d-af53-0d271a6f1380"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/96521a96-0d62-429f-825d-d49a6fcd3a13.png",
+       "release": "12.14",
+       "img": "img/96521a96-0d62-429f-825d-d49a6fcd3a13"
+      }
+     }
+    },
+    {
+     "key": "story-kyoka-prosthetic-ear",
+     "label": "Prosthetic Ear (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/698ae10c-8cbd-42a1-b90f-7f700a483aae.png",
+       "release": "11.02",
+       "img": "img/698ae10c-8cbd-42a1-b90f-7f700a483aae"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/94093eaa-bfde-4fea-8f12-4924c9b392a1.png",
+       "release": "12.14",
+       "img": "img/94093eaa-bfde-4fea-8f12-4924c9b392a1"
+      }
+     }
     }
    ],
    "versions": [
@@ -3712,6 +4466,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d9db76c3-626a-4e31-83a6-6709ecfca2af.png",
        "release": "12.14",
        "img": "img/d9db76c3-626a-4e31-83a6-6709ecfca2af"
+      }
+     }
+    },
+    {
+     "key": "story-magne-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/278452d0-6907-4d51-95ed-6bbfa45c4401.png",
+       "release": "11.02",
+       "img": "img/278452d0-6907-4d51-95ed-6bbfa45c4401"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/08959620-9ff2-4768-84bb-bb9315726212.png",
+       "release": "12.14",
+       "img": "img/08959620-9ff2-4768-84bb-bb9315726212"
       }
      }
     }
@@ -4008,6 +4778,22 @@
        "img": "img/7501f167-2aa4-4e90-80fc-7a3990ca12f4"
       }
      }
+    },
+    {
+     "key": "story-ep-mashirao",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb4382ef-467f-4ddb-b2a0-29e251abf87d.png",
+       "release": "11.02",
+       "img": "img/fb4382ef-467f-4ddb-b2a0-29e251abf87d"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/64fd919d-496f-40cc-acd2-4faecbd272d2.png",
+       "release": "12.14",
+       "img": "img/64fd919d-496f-40cc-acd2-4faecbd272d2"
+      }
+     }
     }
    ],
    "versions": [
@@ -4154,6 +4940,54 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/07a0dd89-fe64-4fb8-a03e-80b4b56eadb3.png",
        "release": "12.18",
        "img": "img/07a0dd89-fe64-4fb8-a03e-80b4b56eadb3"
+      }
+     }
+    },
+    {
+     "key": "story-ep-mezo",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9f66829b-026b-453f-9c45-39f7cefc476f.png",
+       "release": "11.02",
+       "img": "img/9f66829b-026b-453f-9c45-39f7cefc476f"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fb52fd50-a995-4468-bd00-4ae10b5ed625.png",
+       "release": "12.14",
+       "img": "img/fb52fd50-a995-4468-bd00-4ae10b5ed625"
+      }
+     }
+    },
+    {
+     "key": "story-mezo-shoji-camp-injury",
+     "label": "Camp Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c8fae4e-24a7-45c1-ad27-edc2b9aef6ef.png",
+       "release": "11.02",
+       "img": "img/2c8fae4e-24a7-45c1-ad27-edc2b9aef6ef"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/219eb8a0-9e9c-4de3-8d69-0ccfc913e852.png",
+       "release": "12.14",
+       "img": "img/219eb8a0-9e9c-4de3-8d69-0ccfc913e852"
+      }
+     }
+    },
+    {
+     "key": "story-mezo-unmasked",
+     "label": "Unmasked (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/235eb63d-3c25-407d-b547-df4aac5cf1c6.png",
+       "release": "11.02",
+       "img": "img/235eb63d-3c25-407d-b547-df4aac5cf1c6"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cf902578-d6d7-4e3a-8f01-b712991bc3d9.png",
+       "release": "12.14",
+       "img": "img/cf902578-d6d7-4e3a-8f01-b712991bc3d9"
       }
      }
     }
@@ -4318,6 +5152,38 @@
        "img": "img/3a60a51c-2455-4398-8375-cd03fea57fcb"
       }
      }
+    },
+    {
+     "key": "story-ep-mina",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c646a3d-8ab6-4af7-823f-e6fc0bdf62e1.png",
+       "release": "11.02",
+       "img": "img/5c646a3d-8ab6-4af7-823f-e6fc0bdf62e1"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7122058e-0b4a-4ef5-9ebf-04064685a349.png",
+       "release": "12.14",
+       "img": "img/7122058e-0b4a-4ef5-9ebf-04064685a349"
+      }
+     }
+    },
+    {
+     "key": "story-mina-horns",
+     "label": "Horns (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c9b5f74f-ee46-40c7-bd51-fa0d24667009.png",
+       "release": "11.02",
+       "img": "img/c9b5f74f-ee46-40c7-bd51-fa0d24667009"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/18c14b3e-dfaa-4d46-a708-7695b51e3bbb.png",
+       "release": "12.14",
+       "img": "img/18c14b3e-dfaa-4d46-a708-7695b51e3bbb"
+      }
+     }
     }
    ],
    "versions": [
@@ -4412,6 +5278,22 @@
        "img": "img/4954f8a8-ec7b-4dc3-88fa-c9cbb2a91269"
       }
      }
+    },
+    {
+     "key": "story-ep-minoru",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b9f5b8e7-48cb-46bc-b750-72405b27ab19.png",
+       "release": "11.02",
+       "img": "img/b9f5b8e7-48cb-46bc-b750-72405b27ab19"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e3581fd8-a0c7-41da-92ea-6123dbdf7f87.png",
+       "release": "12.14",
+       "img": "img/e3581fd8-a0c7-41da-92ea-6123dbdf7f87"
+      }
+     }
     }
    ],
    "versions": [
@@ -4437,6 +5319,54 @@
        "img": "img/06c92c0b-869a-4ece-9208-b78bc94bd641"
       }
      }
+    },
+    {
+     "key": "story-ep-mirio",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/748ae30f-11ff-44f7-960d-9be06976ef05.png",
+       "release": "11.02",
+       "img": "img/748ae30f-11ff-44f7-960d-9be06976ef05"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d721e365-cfac-4d2f-a436-c3d97fed95ef.png",
+       "release": "12.14",
+       "img": "img/d721e365-cfac-4d2f-a436-c3d97fed95ef"
+      }
+     }
+    },
+    {
+     "key": "story-mirio-final-war",
+     "label": "Final War (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2a6831f6-b010-46bd-b36d-f138c2ac2819.png",
+       "release": "11.02",
+       "img": "img/2a6831f6-b010-46bd-b36d-f138c2ac2819"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f2388a0e-a238-4745-80ab-b494f09e7e71.png",
+       "release": "12.14",
+       "img": "img/f2388a0e-a238-4745-80ab-b494f09e7e71"
+      }
+     }
+    },
+    {
+     "key": "story-mirio-togata-after-raid",
+     "label": "After Raid (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ef872855-6c18-4080-9581-dec435f47820.png",
+       "release": "11.02",
+       "img": "img/ef872855-6c18-4080-9581-dec435f47820"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d9aed49-eb94-4b80-b6a8-4cf71181afd5.png",
+       "release": "12.14",
+       "img": "img/4d9aed49-eb94-4b80-b6a8-4cf71181afd5"
+      }
+     }
     }
    ]
   },
@@ -4459,6 +5389,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a8809a5-c6b0-477b-a463-ee9b26f54eb4.png",
        "release": "12.14",
        "img": "img/8a8809a5-c6b0-477b-a463-ee9b26f54eb4"
+      }
+     }
+    },
+    {
+     "key": "story-mirko-prosthetics",
+     "label": "Prosthetics (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0b88dac7-781f-49f0-b0b7-4efbcfdc5354.png",
+       "release": "11.02",
+       "img": "img/0b88dac7-781f-49f0-b0b7-4efbcfdc5354"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a08ba81e-ca3d-4e59-8f84-dee0b00b1805.png",
+       "release": "12.14",
+       "img": "img/a08ba81e-ca3d-4e59-8f84-dee0b00b1805"
       }
      }
     }
@@ -4627,6 +5573,38 @@
        "img": "img/0e9b5135-e212-4a75-b5a5-6a4655bfd97c"
       }
      }
+    },
+    {
+     "key": "story-ep-momo",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b1591bd-e4bf-48b8-9d10-4b5825748b6a.png",
+       "release": "11.02",
+       "img": "img/7b1591bd-e4bf-48b8-9d10-4b5825748b6a"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/07ad00a0-61ce-4860-bfe1-7b0d534a5fc8.png",
+       "release": "12.14",
+       "img": "img/07ad00a0-61ce-4860-bfe1-7b0d534a5fc8"
+      }
+     }
+    },
+    {
+     "key": "story-momo-yaoyorozu-camp-injury",
+     "label": "Camp Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0957163e-9c90-4872-97f7-37a046e1eb01.png",
+       "release": "11.02",
+       "img": "img/0957163e-9c90-4872-97f7-37a046e1eb01"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dd41983d-60d9-4897-9576-b5d69a9ab8c9.png",
+       "release": "12.14",
+       "img": "img/dd41983d-60d9-4897-9576-b5d69a9ab8c9"
+      }
+     }
     }
    ],
    "versions": [
@@ -4681,6 +5659,22 @@
        "img": "img/9cff71aa-72b0-404e-9a1d-f3c3e30caf8d"
       }
      }
+    },
+    {
+     "key": "story-mount-lady-scar",
+     "label": "Scar (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e11fb505-10dc-4393-9906-b4c1bf07e863.png",
+       "release": "11.02",
+       "img": "img/e11fb505-10dc-4393-9906-b4c1bf07e863"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/14849be6-26fc-427e-9eaf-dfad97be39d3.png",
+       "release": "12.14",
+       "img": "img/14849be6-26fc-427e-9eaf-dfad97be39d3"
+      }
+     }
     }
    ]
   },
@@ -4727,6 +5721,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/55786a9e-85e1-4528-896e-ef55e0398ad4.png",
        "release": "12.14",
        "img": "img/55786a9e-85e1-4528-896e-ef55e0398ad4"
+      }
+     }
+    },
+    {
+     "key": "story-mr-compress-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e462c600-fe3d-442d-8d6a-863558bbcb72.png",
+       "release": "11.02",
+       "img": "img/e462c600-fe3d-442d-8d6a-863558bbcb72"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/16f5aa69-3e09-4438-8dcb-01aa25d2b8a2.png",
+       "release": "12.14",
+       "img": "img/16f5aa69-3e09-4438-8dcb-01aa25d2b8a2"
       }
      }
     }
@@ -4794,6 +5804,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0f0d3751-9efa-4ae3-907c-a7f11e659dea.png",
        "release": "11.02",
        "img": "img/0f0d3751-9efa-4ae3-907c-a7f11e659dea"
+      }
+     }
+    },
+    {
+     "key": "story-muscular-tartarus",
+     "label": "Tartarus (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/143feea4-314e-412e-9714-8f2564dfb151.png",
+       "release": "11.02",
+       "img": "img/143feea4-314e-412e-9714-8f2564dfb151"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5295fe25-b3da-4752-b157-2ce1055ac811.png",
+       "release": "12.14",
+       "img": "img/5295fe25-b3da-4752-b157-2ce1055ac811"
       }
      }
     }
@@ -4919,6 +5945,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cd5a3345-7354-4a29-a0a0-0d094bee82da.png",
        "release": "12.14",
        "img": "img/cd5a3345-7354-4a29-a0a0-0d094bee82da"
+      }
+     }
+    },
+    {
+     "key": "story-natsuo-scarred",
+     "label": "Scarred (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d68f66b9-16d0-4743-bbd9-08f059ffdb02.png",
+       "release": "11.02",
+       "img": "img/d68f66b9-16d0-4743-bbd9-08f059ffdb02"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/092e1076-1c74-43df-9acd-3cf63e985417.png",
+       "release": "12.14",
+       "img": "img/092e1076-1c74-43df-9acd-3cf63e985417"
       }
      }
     }
@@ -5067,6 +6109,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/aeb2adbd-f5ae-473d-8954-daea8f44f6ef.png",
        "release": "12.18",
        "img": "img/aeb2adbd-f5ae-473d-8954-daea8f44f6ef"
+      }
+     }
+    },
+    {
+     "key": "story-nejire-short-hair",
+     "label": "Short Hair (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e918829a-e8d1-4dee-b71f-900d4ace2d78.png",
+       "release": "11.02",
+       "img": "img/e918829a-e8d1-4dee-b71f-900d4ace2d78"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a7d11ab-fa4e-4a24-afc6-6040b82fd426.png",
+       "release": "12.14",
+       "img": "img/8a7d11ab-fa4e-4a24-afc6-6040b82fd426"
       }
      }
     }
@@ -5325,6 +6383,38 @@
        "img": "img/07e96ead-9dc9-4e84-9a79-ab3cf7160f9f"
       }
      }
+    },
+    {
+     "key": "story-ep-ochaco",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/89bda628-9dc7-4600-8498-7014adc6ccd4.png",
+       "release": "11.02",
+       "img": "img/89bda628-9dc7-4600-8498-7014adc6ccd4"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ccea7e16-10fa-44d6-9e09-1c056478031b.png",
+       "release": "12.14",
+       "img": "img/ccea7e16-10fa-44d6-9e09-1c056478031b"
+      }
+     }
+    },
+    {
+     "key": "story-ochaco-uraraka-festival-injury",
+     "label": "Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/bbd0a71d-af69-4c4e-8bb1-cab1060221be.png",
+       "release": "11.02",
+       "img": "img/bbd0a71d-af69-4c4e-8bb1-cab1060221be"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/02dc5b52-8041-4f93-be20-e6f9394998d7.png",
+       "release": "12.14",
+       "img": "img/02dc5b52-8041-4f93-be20-e6f9394998d7"
+      }
+     }
     }
    ],
    "versions": [
@@ -5377,6 +6467,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7b233e1a-695e-4ad9-ba68-e09488e949ef.png",
        "release": "12.14",
        "img": "img/7b233e1a-695e-4ad9-ba68-e09488e949ef"
+      }
+     }
+    },
+    {
+     "key": "story-overhaul-armless",
+     "label": "Armless (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a879d8d9-daa1-4351-99cf-aab3ef99ddd9.png",
+       "release": "11.02",
+       "img": "img/a879d8d9-daa1-4351-99cf-aab3ef99ddd9"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/94b34ead-768e-4916-acae-89d4611412f7.png",
+       "release": "12.14",
+       "img": "img/94b34ead-768e-4916-acae-89d4611412f7"
       }
      }
     }
@@ -5570,6 +6676,22 @@
        "img": "img/ea39d3ee-58b5-4870-85f7-d392e4173bbe"
       }
      }
+    },
+    {
+     "key": "story-ep-present-mic",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f353aec3-eef7-4c38-984c-3a5c101ceb92.png",
+       "release": "11.02",
+       "img": "img/f353aec3-eef7-4c38-984c-3a5c101ceb92"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c6a4929-2db8-4e0e-8acf-41822cc84945.png",
+       "release": "12.14",
+       "img": "img/7c6a4929-2db8-4e0e-8acf-41822cc84945"
+      }
+     }
     }
    ]
   },
@@ -5688,6 +6810,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d4d466c0-af18-43e9-8480-7be1882a203a.png",
        "release": "12.14",
        "img": "img/d4d466c0-af18-43e9-8480-7be1882a203a"
+      }
+     }
+    },
+    {
+     "key": "story-rei-scarred",
+     "label": "Scarred (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e835bd5d-ed62-49e2-af92-7b801af6e7b9.png",
+       "release": "11.02",
+       "img": "img/e835bd5d-ed62-49e2-af92-7b801af6e7b9"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e2630cf7-65ca-447a-af8a-19d02bd710d6.png",
+       "release": "12.14",
+       "img": "img/e2630cf7-65ca-447a-af8a-19d02bd710d6"
       }
      }
     }
@@ -5920,6 +7058,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7bec1df1-4b24-4532-b582-b88d0f2cdee2.png",
        "release": "12.18",
        "img": "img/7bec1df1-4b24-4532-b582-b88d0f2cdee2"
+      }
+     }
+    },
+    {
+     "key": "story-ep-rikido",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7243ba02-11a8-41a9-a682-619cfb008257.png",
+       "release": "11.02",
+       "img": "img/7243ba02-11a8-41a9-a682-619cfb008257"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d050f83a-6e54-45ab-9cab-2a2ec71fef11.png",
+       "release": "12.14",
+       "img": "img/d050f83a-6e54-45ab-9cab-2a2ec71fef11"
       }
      }
     }
@@ -6573,6 +7727,65 @@
        "img": "img/20a94ee8-51cf-4898-880a-5c45691e5cb5"
       }
      }
+    },
+    {
+     "key": "story-aizawa-eyepatch",
+     "label": "Eyepatch (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/160b9f6f-3645-4e15-b84b-ac61dbeb4f90.png",
+       "release": "11.02",
+       "img": "img/160b9f6f-3645-4e15-b84b-ac61dbeb4f90"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/06b7c279-349f-4db2-a993-279d3c2d26a9.png",
+       "release": "12.14",
+       "img": "img/06b7c279-349f-4db2-a993-279d3c2d26a9"
+      }
+     }
+    },
+    {
+     "key": "story-ep-aizawa",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/d3f7fa85-5339-4600-87fe-7000a2b16a54.png",
+       "release": "11.02",
+       "img": "img/d3f7fa85-5339-4600-87fe-7000a2b16a54"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1b24b838-68d9-4bfe-a1f6-80c5db1d7649.png",
+       "release": "12.14",
+       "img": "img/1b24b838-68d9-4bfe-a1f6-80c5db1d7649"
+      }
+     }
+    },
+    {
+     "key": "story-shota-aizawa-after-war",
+     "label": "After War (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b28c2515-6c99-45bc-9811-13b102816dde.png",
+       "release": "11.20",
+       "img": "img/b28c2515-6c99-45bc-9811-13b102816dde"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4c10ca90-4348-4b81-a413-5e7519249b2e.png",
+       "release": "12.14",
+       "img": "img/4c10ca90-4348-4b81-a413-5e7519249b2e"
+      }
+     }
+    },
+    {
+     "key": "story-shota-aizawa-bandaged-after-usj",
+     "label": "Bandaged After USJ (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/2d5fb1d7-4331-41bc-954b-2a433a6f247f.png",
+       "release": "11.20",
+       "img": "img/2d5fb1d7-4331-41bc-954b-2a433a6f247f"
+      }
+     }
     }
    ]
   },
@@ -6679,6 +7892,54 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/e57931bd-e3f5-4b65-8068-2b91f254241d.png",
        "release": "12.18",
        "img": "img/e57931bd-e3f5-4b65-8068-2b91f254241d"
+      }
+     }
+    },
+    {
+     "key": "story-ep-shoto",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c2da83be-7a63-471c-989c-d654050e378d.png",
+       "release": "11.02",
+       "img": "img/c2da83be-7a63-471c-989c-d654050e378d"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d384cab-b2bc-4983-96d3-274b75a80e09.png",
+       "release": "12.14",
+       "img": "img/4d384cab-b2bc-4983-96d3-274b75a80e09"
+      }
+     }
+    },
+    {
+     "key": "story-shoto-gamma",
+     "label": "Gamma (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/b8b28d3a-38d0-4adc-a1f7-dd200c613b5f.png",
+       "release": "11.02",
+       "img": "img/b8b28d3a-38d0-4adc-a1f7-dd200c613b5f"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/63515cc2-0fc3-401c-9932-f3044f1f9556.png",
+       "release": "12.14",
+       "img": "img/63515cc2-0fc3-401c-9932-f3044f1f9556"
+      }
+     }
+    },
+    {
+     "key": "story-shoto-todoroki-hosu-injury",
+     "label": "Hosu Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/057ad0b9-39e6-407e-80e2-e5f538e5be43.png",
+       "release": "11.02",
+       "img": "img/057ad0b9-39e6-407e-80e2-e5f538e5be43"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed8c8d01-dc7d-496a-b33e-80762abd70e6.png",
+       "release": "12.14",
+       "img": "img/ed8c8d01-dc7d-496a-b33e-80762abd70e6"
       }
      }
     }
@@ -6831,6 +8092,38 @@
        "img": "img/430b1504-3085-448d-ab9f-aca2a2ff5879"
       }
      }
+    },
+    {
+     "key": "story-spinner-giant",
+     "label": "Giant (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/7c55f63a-1ba9-4371-81a0-e4d76ba75a3f.png",
+       "release": "11.02",
+       "img": "img/7c55f63a-1ba9-4371-81a0-e4d76ba75a3f"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/1bd5a30b-3c2f-469a-91e2-d07ccd169a96.png",
+       "release": "12.14",
+       "img": "img/1bd5a30b-3c2f-469a-91e2-d07ccd169a96"
+      }
+     }
+    },
+    {
+     "key": "story-spinner-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9005d079-d4d6-48d4-83b2-af81c2616afb.png",
+       "release": "11.02",
+       "img": "img/9005d079-d4d6-48d4-83b2-af81c2616afb"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a79cffc-1bd1-437d-89a6-e3e0d1355e47.png",
+       "release": "12.14",
+       "img": "img/5a79cffc-1bd1-437d-89a6-e3e0d1355e47"
+      }
+     }
     }
    ]
   },
@@ -6956,6 +8249,22 @@
        "img": "img/1db4183b-1f74-48d9-9ee9-37060b36e9a6"
       }
      }
+    },
+    {
+     "key": "story-tamaki-amajiki-raid-injury",
+     "label": "Raid Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/6bf631a2-e68b-4292-81e6-1b634b6372b3.png",
+       "release": "11.02",
+       "img": "img/6bf631a2-e68b-4292-81e6-1b634b6372b3"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/5323b907-377d-4b19-b7c1-6955c79b4bdb.png",
+       "release": "12.14",
+       "img": "img/5323b907-377d-4b19-b7c1-6955c79b4bdb"
+      }
+     }
     }
    ]
   },
@@ -7055,6 +8364,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a55eb000-95c0-4e80-a2a3-e1ac4f6f5998.png",
        "release": "12.14",
        "img": "img/a55eb000-95c0-4e80-a2a3-e1ac4f6f5998"
+      }
+     }
+    },
+    {
+     "key": "story-tensei-iida-after-stain",
+     "label": "After Stain (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/adc66517-0cd5-4f6d-a76e-669dd748f9cb.png",
+       "release": "11.20",
+       "img": "img/adc66517-0cd5-4f6d-a76e-669dd748f9cb"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c63b4d0b-2a3f-4f25-bff7-f114159e903f.png",
+       "release": "12.14",
+       "img": "img/c63b4d0b-2a3f-4f25-bff7-f114159e903f"
       }
      }
     }
@@ -7168,6 +8493,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/784b71cf-c2b8-4d2b-9221-9a5c1f71c8c5.png",
        "release": "12.18",
        "img": "img/784b71cf-c2b8-4d2b-9221-9a5c1f71c8c5"
+      }
+     }
+    },
+    {
+     "key": "story-ep-tenya",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/19680822-ac3c-4030-ac2a-c85ee4da26ea.png",
+       "release": "11.02",
+       "img": "img/19680822-ac3c-4030-ac2a-c85ee4da26ea"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/31e9a70c-1314-4ed4-a294-e1e5184b494a.png",
+       "release": "12.14",
+       "img": "img/31e9a70c-1314-4ed4-a294-e1e5184b494a"
+      }
+     }
+    },
+    {
+     "key": "story-tenya-iida-hosu-injury",
+     "label": "Hosu Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c720bb7b-9159-4dc0-a40a-7d02c6f46693.png",
+       "release": "11.20",
+       "img": "img/c720bb7b-9159-4dc0-a40a-7d02c6f46693"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/89121c8f-91ed-4607-b038-5ce706d092f7.png",
+       "release": "12.14",
+       "img": "img/89121c8f-91ed-4607-b038-5ce706d092f7"
       }
      }
     }
@@ -7510,6 +8867,54 @@
        "img": "img/d503d4ba-bffd-4f11-bb63-86b39eb73455"
       }
      }
+    },
+    {
+     "key": "story-tomura-afo",
+     "label": "AFO (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0249f41b-7f93-4d08-a6c0-8757c87d71ff.png",
+       "release": "11.02",
+       "img": "img/0249f41b-7f93-4d08-a6c0-8757c87d71ff"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/46e33cee-6fd5-4a2c-88a9-c6996d68964e.png",
+       "release": "12.14",
+       "img": "img/46e33cee-6fd5-4a2c-88a9-c6996d68964e"
+      }
+     }
+    },
+    {
+     "key": "story-tomura-awakened",
+     "label": "Awakened (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8de682b3-7f7b-49ac-8dad-29811389ee30.png",
+       "release": "11.02",
+       "img": "img/8de682b3-7f7b-49ac-8dad-29811389ee30"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/cee17d66-4bd7-4c48-af68-9aa46c8652b0.png",
+       "release": "12.14",
+       "img": "img/cee17d66-4bd7-4c48-af68-9aa46c8652b0"
+      }
+     }
+    },
+    {
+     "key": "story-tomura-shigaraki-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/14ba6ea1-0195-4e5b-84d5-3a1967cb9b04.png",
+       "release": "11.02",
+       "img": "img/14ba6ea1-0195-4e5b-84d5-3a1967cb9b04"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/a4e4116a-85f8-4fbe-b433-1ebd43dcda24.png",
+       "release": "12.14",
+       "img": "img/a4e4116a-85f8-4fbe-b433-1ebd43dcda24"
+      }
+     }
     }
    ]
   },
@@ -7621,6 +9026,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/9a5a9987-6c07-4386-8583-08e6aed5a3b6.png",
        "release": "12.18",
        "img": "img/9a5a9987-6c07-4386-8583-08e6aed5a3b6"
+      }
+     }
+    },
+    {
+     "key": "story-ep-toru",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/4f334978-e442-4e39-8fb9-cebd2b2facf9.png",
+       "release": "11.02",
+       "img": "img/4f334978-e442-4e39-8fb9-cebd2b2facf9"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/f48d7ee7-c86d-4a38-809c-55a935496ce0.png",
+       "release": "12.14",
+       "img": "img/f48d7ee7-c86d-4a38-809c-55a935496ce0"
       }
      }
     }
@@ -7790,6 +9211,22 @@
        "img": "img/c11ef7c3-9ccf-45fc-8f8a-5d6db5a35d6f"
       }
      }
+    },
+    {
+     "key": "story-ep-tsuyu",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/fa23c110-2a82-4f0c-b1a6-458d29f4ff61.png",
+       "release": "11.02",
+       "img": "img/fa23c110-2a82-4f0c-b1a6-458d29f4ff61"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/deaef273-d916-4a85-92a3-c127865e60a0.png",
+       "release": "12.14",
+       "img": "img/deaef273-d916-4a85-92a3-c127865e60a0"
+      }
+     }
     }
    ],
    "versions": [
@@ -7818,6 +9255,22 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/0503a92a-79e5-4055-825e-14295701ec5b.png",
        "release": "12.14",
        "img": "img/0503a92a-79e5-4055-825e-14295701ec5b"
+      }
+     }
+    },
+    {
+     "key": "story-twice-plf",
+     "label": "PLF (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/91cf3feb-d665-40ce-8b6a-31eabe5f3e30.png",
+       "release": "11.02",
+       "img": "img/91cf3feb-d665-40ce-8b6a-31eabe5f3e30"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/eb8d238c-5046-4e6e-9c81-90595c636694.png",
+       "release": "12.14",
+       "img": "img/eb8d238c-5046-4e6e-9c81-90595c636694"
       }
      }
     }
@@ -8101,6 +9554,22 @@
        "img": "img/dbab0290-27d2-4e6c-8992-506c00622ba7"
       }
      }
+    },
+    {
+     "key": "story-yosetsu-awase-camp-injury",
+     "label": "Camp Injury (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/52780e04-668b-4f20-ab2c-df07b29c77d1.png",
+       "release": "11.02",
+       "img": "img/52780e04-668b-4f20-ab2c-df07b29c77d1"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8056b0f2-73b3-410f-861e-d55f36f3c903.png",
+       "release": "12.14",
+       "img": "img/8056b0f2-73b3-410f-861e-d55f36f3c903"
+      }
+     }
     }
    ],
    "versions": [
@@ -8237,6 +9706,38 @@
        "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8a815d6d-ee78-41a4-b4b2-454859763bc2.png",
        "release": "12.18",
        "img": "img/8a815d6d-ee78-41a4-b4b2-454859763bc2"
+      }
+     }
+    },
+    {
+     "key": "story-ep-yuga",
+     "label": "Epilogue (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/c32e0750-ed76-4e02-a6f4-c9addbebf343.png",
+       "release": "11.02",
+       "img": "img/c32e0750-ed76-4e02-a6f4-c9addbebf343"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/045900ad-e504-415b-a5e2-6c0b898f00cf.png",
+       "release": "12.14",
+       "img": "img/045900ad-e504-415b-a5e2-6c0b898f00cf"
+      }
+     }
+    },
+    {
+     "key": "story-yuga-black-jacket",
+     "label": "Black Jacket (story)",
+     "gens": {
+      "1": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/dca3b710-0278-4ff3-89ea-51f5f5dfb530.png",
+       "release": "11.02",
+       "img": "img/dca3b710-0278-4ff3-89ea-51f5f5dfb530"
+      },
+      "2": {
+       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/8241e839-ebb2-4cdb-b11a-3d764f3bd7cc.png",
+       "release": "12.14",
+       "img": "img/8241e839-ebb2-4cdb-b11a-3d764f3bd7cc"
       }
      }
     }
