@@ -2868,9 +2868,10 @@
        "img": "img/1d89b640-af41-4f38-8171-1d7e76616739"
       },
       "2": {
-       "url": "https://images.aidungeon.com/user_content/65802571/images/uploads/3731e61f-d1f1-49bb-8049-2adc24a30d0c.png",
+       "url": "img/3731e61f-d1f1-49bb-8049-2adc24a30d0c-handfix2.png",
        "release": "12.14",
-       "img": "img/3731e61f-d1f1-49bb-8049-2adc24a30d0c"
+       "img": "img/3731e61f-d1f1-49bb-8049-2adc24a30d0c-handfix2",
+       "fixed": "Hand fixed 12-21 (site only)"
       },
       "3": {
        "url": "img/60562f6e-2ae2-48cc-ab93-1c6cfa647cea-handfix.png",
