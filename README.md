@@ -4,6 +4,8 @@ A fan poll for Dsar’s *My Hero Academia: Your Story* world on Voyage. Browse 1
 
 ## Voting
 
+Voting ends at midnight Mountain time (UTC-7) as December 29, 2026 ends. The site locks itself at that moment (`CLOSES` in `config.js`) and then shows the results saved in `data/final-results.json`.
+
 Open a character, select an outfit and tap **Vote Gen 1**, **Vote Gen 2**, or **Vote Gen 3** where available. Each browser gets one vote per outfit. Choosing another generation replaces that vote. On a keyboard, use 1, 2, or 3 to vote, [ and ] to switch outfits, and the left and right arrow keys to move between characters.
 
 This browser stores a random voter ID and your choices in local storage. Clearing site data or switching browsers loses access to that ID. The poll uses no accounts. The voting sheet stores only the random ID, outfit ID, generation, and update time.

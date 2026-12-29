@@ -1,5 +1,5 @@
 import { VOTE_API } from './config.js';
-import { isVotable, voteStore } from './votes.js';
+import { isClosed, isVotable, voteStore } from './votes.js';
 
 const $ = selector => document.querySelector(selector);
 const page = $('#page');
@@ -58,8 +58,9 @@ function stats(outfit) {
 }
 
 function renderNotice() {
+  if (isClosed()) $('#lead').textContent = 'Compare portraits across generations and see which ones won.';
   const status = votes.status();
-  notice.className = status.warning ? 'warning' : VOTE_API && status.text ? 'sending' : '';
+  notice.className = status.warning ? 'warning' : VOTE_API && status.text && !status.calm && !isClosed() ? 'sending' : '';
   const html = !status.text || (dismissed && !status.warning) ? '' :
     `<div class="wrap">${icon('info')}<span>${status.text}</span>
       ${status.retry ? '<button id="retry">Retry</button>' : ''}
@@ -98,7 +99,7 @@ function cardBadges(c) {
     ${generations(first).map(g => `<span class="${pick?.gen === g ? 'picked' : ''}">${g}</span>`).join('')}
     </span>
     ${outfitCount}${voted}
-    ${total ? `<span class="leader">${winner ? 'Gen ' + winner + ' leads' : 'Tie'}</span>` : ''}`;
+    ${total ? `<span class="leader">${winner ? 'Gen ' + winner + (isClosed() ? ' won' : ' leads') : 'Tie'}</span>` : ''}`;
 }
 
 function renderCards() {
@@ -174,7 +175,7 @@ function renderDetail(c, outfit) {
   const gens = generations(outfit);
   const votable = isVotable(outfit);
   const shortcuts = [
-    votable && `Press ${gens.join(' / ')} to vote`,
+    votable && !isClosed() && `Press ${gens.join(' / ')} to vote`,
     c.outfits.length > 1 && 'Use [ and ] to switch outfits',
     sequence.length > 1 && 'Use ← and → to switch characters'
   ].filter(Boolean).join(' · ');
@@ -230,7 +231,8 @@ function updateDetail(outfit) {
     $('#selection').textContent = 'Only one version so far, nothing to vote on yet.';
     return;
   }
-  const {counts, total} = stats(outfit);
+  const {counts, total, winner} = stats(outfit);
+  const closed = isClosed();
   const pick = votes.picks.get(outfit.id);
   for (const g of generations(outfit)) {
     const panel = $(`[data-gen="${g}"]`);
@@ -240,10 +242,16 @@ function updateDetail(outfit) {
     panel.classList.toggle('selected', selected);
     const button = panel.querySelector('button');
     button.setAttribute('aria-pressed', selected);
+    button.hidden = closed;
     button.innerHTML = selected ? icon('check') + '<span><span class="pick-label">Your pick · </span>Gen ' + g + '</span>' : 'Vote Gen ' + g;
     panel.querySelector('.share').innerHTML = `
       <div><strong>${pct}%</strong> ${numberOfVotes(count)}</div>
       <div class="track"><div style="width:${pct}%"></div></div>`;
+  }
+  if (closed) {
+    $('#selection').textContent = 'Voting has closed. ' + (winner ? 'Gen ' + winner + ' won.' : total ? 'It’s a tie.' : 'Nobody voted on this one.') +
+      (pick ? ' You picked Gen ' + pick.gen + '.' : '');
+    return;
   }
   $('#selection').textContent = (pick ? 'You picked Gen ' + pick.gen + '. You can change your vote anytime.' :
     'Choose one portrait. You can change your vote anytime.') + (!VOTE_API ? ' Counts show your local picks.' : '');
@@ -254,7 +262,7 @@ function renderResults() {
   const kinds = new Map(portraits.map(o => [o.key, o.label]));
   page.innerHTML = `
     <div class="results-heading"><h1>Results</h1>
-      <p>${!VOTE_API ? 'Only your local picks are shown. ' : ''}Community totals refresh about once a minute when voting is live. Ties count as no win.</p>
+      <p>${!VOTE_API ? 'Only your local picks are shown. ' : ''}<span id="results-note"></span> Ties count as no win.</p>
     </div>
     <label class="result-filter">Outfit
       <select id="outfit-filter">
@@ -286,12 +294,13 @@ function renderResults() {
 }
 
 function updateResults() {
+  $('#results-note').textContent = isClosed() ? 'Voting has closed.' : 'Community totals refresh about once a minute.';
   const rows = portraits.filter(o => !outfitFilter || o.key === outfitFilter).map(stats);
   $('#summary').innerHTML = [1, 2, 3].map(g => {
     const n = rows.reduce((sum, r) => sum + (r.counts[g] || 0), 0);
     const wins = rows.filter(r => r.winner === g).length;
     return `<section data-gen="${g}"><h2>Gen ${g}</h2><strong>${numberOfVotes(n)}</strong>
-      <div>Leading on ${wins}<span> portrait${wins === 1 ? '' : 's'}</span></div></section>`;
+      <div>${isClosed() ? 'Won' : 'Leading on'} ${wins}<span> portrait${wins === 1 ? '' : 's'}</span></div></section>`;
   }).join('');
   for (const button of page.querySelectorAll('[data-sort]')) {
     const active = button.dataset.sort === sort.key;

@@ -1,8 +1,9 @@
-import { VOTE_API } from './config.js';
+import { CLOSES, VOTE_API } from './config.js';
 
 const PREFIX = 'mha-portrait-vote:';
 const MINUTE = 60000;
 export const isVotable = outfit => Object.keys(outfit.gens).length >= 2;
+export const isClosed = () => Date.now() >= CLOSES;
 const validTally = tally => tally && [1, 2, 3].every(g => Number.isSafeInteger(tally[g]) && tally[g] >= 0);
 
 async function request(url, options = {}) {
@@ -16,6 +17,10 @@ async function request(url, options = {}) {
   return data;
 }
 
+// The last minute to vote: "December 29, 11:59 PM" is clearer than "December 30, 12:00 AM".
+const closing = new Date(CLOSES - MINUTE).toLocaleString('en-US',
+  {weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'});
+
 export function voteStore(characters, render) {
   const outfits = characters.flatMap(c => c.outfits).filter(isVotable);
   const picks = new Map();
@@ -23,7 +28,7 @@ export function voteStore(characters, render) {
   const changed = new Map();
   const failures = new Set();
   let voter, sending = false, readError = false, storageError = false;
-  let lastRead = -Infinity, reading = false, timer, revision = 0;
+  let lastRead = -Infinity, reading = false, timer, revision = 0, final = false;
 
   function save(key, data) {
     try {
@@ -82,7 +87,7 @@ export function voteStore(characters, render) {
 
   function choose(outfit, gen) {
     const {id, gens} = outfit;
-    if (!isVotable(outfit) || !Object.hasOwn(gens, gen)) return;
+    if (isClosed() || !isVotable(outfit) || !Object.hasOwn(gens, gen)) return;
     if (picks.get(id)?.gen !== gen) {
       const pick = {gen, pending: true};
       save(id, pick);
@@ -96,7 +101,7 @@ export function voteStore(characters, render) {
   // Serialize writes, including rapid changes. Only acknowledge the exact pick sent.
   async function sendPending() {
     if (!storageError) outfits.forEach(restore);
-    while (true) {
+    while (!isClosed()) {
       const next = [...picks].find(([id, pick]) => pick.pending && !failures.has(id));
       if (!next) return;
       const [id, pick] = next;
@@ -126,7 +131,7 @@ export function voteStore(characters, render) {
   }
 
   async function sync() {
-    if (!VOTE_API || sending || ![...picks.values()].some(p => p.pending)) return;
+    if (!VOTE_API || isClosed() || sending || ![...picks.values()].some(p => p.pending)) return;
     sending = true;
     try {
       if (navigator.locks) await navigator.locks.request(PREFIX + 'sync', sendPending);
@@ -139,7 +144,7 @@ export function voteStore(characters, render) {
 
   async function poll() {
     clearTimeout(timer);
-    if (document.hidden || reading) return;
+    if (document.hidden || reading || final) return;
     const wait = lastRead + MINUTE - performance.now();
     if (wait > 0) {
       timer = setTimeout(poll, wait);
@@ -149,13 +154,16 @@ export function voteStore(characters, render) {
     reading = true;
     const start = revision;
     try {
-      const result = await request(VOTE_API + '?action=tally');
+      // Saved once voting ends, so a late request can't change the results.
+      const saved = isClosed() && await request('./data/final-results.json').catch(() => null);
+      const result = saved || await request(VOTE_API + '?action=tally');
       if (!result.totals || !Object.values(result.totals).every(validTally)) throw new Error('Invalid totals');
       for (const {id} of outfits) {
         // A POST completed during the poll may already have fresher counts.
         if ((changed.get(id) || 0) <= start) totals.set(id, result.totals[id]);
       }
       readError = false;
+      final = !!saved;
     } catch {
       readError = true;
     } finally {
@@ -182,6 +190,13 @@ export function voteStore(characters, render) {
     window.addEventListener('online', retry);
     poll();
     sync();
+    const left = CLOSES - Date.now();
+    // Timers over 24.8 days fire at once.
+    if (left > 0 && left < 2 ** 31) setTimeout(() => {
+      lastRead = -Infinity;
+      render();
+      poll();
+    }, left);
   }
 
   function status() {
@@ -189,10 +204,16 @@ export function voteStore(characters, render) {
     if (storageError) messages.push('Browser storage is unavailable. Picks may be lost when you leave.');
     if (!VOTE_API) {
       if (!storageError) messages.push('Voting goes live soon! We’ll send your saved picks when you return after launch.');
+    } else if (isClosed()) {
+      messages.push('Voting has closed. Thank you for voting! These are the results.');
+      if ([...picks.values()].some(p => p.pending)) messages.push('Some of your picks didn’t reach us in time.');
+      if (readError) messages.push('Totals may be out of date. We’ll retry in a minute.');
+      return {text: messages.join(' '), retry: false, warning: storageError || readError};
     } else {
       if (failures.size) messages.push('Couldn’t send all picks. Your selections are still here.');
       else if ([...picks.values()].some(p => p.pending)) messages.push('Sending your picks…');
       if (readError) messages.push('Totals may be out of date. We’ll retry in a minute.');
+      if (!messages.length) return {text: 'Voting closes ' + closing + '.', retry: false, warning: false, calm: true};
     }
     return {text: messages.join(' '), retry: failures.size > 0, warning: storageError || readError || failures.size > 0};
   }
