@@ -4,6 +4,22 @@ const PREFIX = 'mha-portrait-vote:';
 const MINUTE = 60000;
 export const isVotable = outfit => Object.keys(outfit.gens).length >= 2;
 export const isClosed = () => Date.now() >= CLOSES;
+
+// Ties are settled by a draw. Seeding it with the outfit ID gives every visitor the same result.
+function draw(id, options) {
+  let h = 2166136261;
+  for (const char of 'mha-vote-2026-12-29:' + id) h = Math.imul(h ^ char.charCodeAt(0), 16777619);
+  h = Math.imul(h ^ h >>> 16, 2246822507);
+  h = Math.imul(h ^ h >>> 13, 3266489909);
+  return options[((h ^ h >>> 16) >>> 0) % options.length];
+}
+
+export function finalWinner(id, gens, counts) {
+  const high = Math.max(...gens.map(g => counts[g] || 0));
+  const leaders = gens.filter(g => (counts[g] || 0) === high);
+  return {winner: leaders.length === 1 ? leaders[0] : draw(id, leaders), leaders, high};
+}
+
 const validTally = tally => tally && [1, 2, 3].every(g => Number.isSafeInteger(tally[g]) && tally[g] >= 0);
 
 async function request(url, options = {}) {
@@ -28,7 +44,7 @@ export function voteStore(characters, render) {
   const changed = new Map();
   const failures = new Set();
   let voter, sending = false, readError = false, storageError = false;
-  let lastRead = -Infinity, reading = false, timer, revision = 0, final = false;
+  let lastRead = -Infinity, reading = false, timer, revision = 0, final = false, settled = false;
 
   function save(key, data) {
     try {
@@ -152,10 +168,10 @@ export function voteStore(characters, render) {
     }
     lastRead = performance.now();
     reading = true;
-    const start = revision;
+    const start = revision, closed = isClosed();
     try {
       // Saved once voting ends, so a late request can't change the results.
-      const saved = isClosed() && await request('./data/final-results.json').catch(() => null);
+      const saved = closed && await request('./data/final-results.json').catch(() => null);
       const result = saved || await request(VOTE_API + '?action=tally');
       if (!result.totals || !Object.values(result.totals).every(validTally)) throw new Error('Invalid totals');
       for (const {id} of outfits) {
@@ -164,12 +180,14 @@ export function voteStore(characters, render) {
       }
       readError = false;
       final = !!saved;
+      settled = closed;
     } catch {
       readError = true;
     } finally {
       reading = false;
       render();
-      if (!document.hidden) timer = setTimeout(poll, MINUTE);
+      // Voting may have closed while this request was running.
+      if (!document.hidden) timer = setTimeout(poll, lastRead === -Infinity ? 0 : MINUTE);
     }
   }
 
@@ -205,8 +223,7 @@ export function voteStore(characters, render) {
     if (!VOTE_API) {
       if (!storageError) messages.push('Voting goes live soon! We’ll send your saved picks when you return after launch.');
     } else if (isClosed()) {
-      messages.push('Voting has closed. Thank you for voting! These are the results.');
-      if ([...picks.values()].some(p => p.pending)) messages.push('Some of your picks didn’t reach us in time.');
+      messages.push(settled ? 'Voting is closed. Here are the winners! Check the world’s page for the latest update.' : 'Voting is closed. Counting the winners…');
       if (readError) messages.push('Totals may be out of date. We’ll retry in a minute.');
       return {text: messages.join(' '), retry: false, warning: storageError || readError};
     } else {
@@ -224,5 +241,5 @@ export function voteStore(characters, render) {
     return local ? {[local.gen]: 1} : {};
   }
 
-  return {picks, choose, counts, start, status, retry};
+  return {picks, choose, counts, start, status, retry, settled: () => settled};
 }

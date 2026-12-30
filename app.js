@@ -1,5 +1,5 @@
 import { VOTE_API } from './config.js';
-import { isClosed, isVotable, voteStore } from './votes.js';
+import { finalWinner, isClosed, isVotable, voteStore } from './votes.js';
 
 const $ = selector => document.querySelector(selector);
 const page = $('#page');
@@ -36,7 +36,7 @@ const filters = {search: '', faction: 'All', third: false, outfits: false, unvot
 const sort = {key: 'votes', direction: -1};
 let portraits, outfitFilter = '';
 let characters, byId, factions, votes, current, route, rosterScroll = 0, dismissed = false;
-let sequence = [];
+let sequence = [], shownWinners;
 
 function image(outfit, gen, size, eager = false) {
   return `<img src="./${escapeText(outfit.gens[gen].img)}-${size}.webp" alt="${escapeText(outfit.name)}, ${escapeText(outfit.label)}, Gen ${gen}"
@@ -44,8 +44,14 @@ function image(outfit, gen, size, eager = false) {
 }
 
 function thumbnail(outfit, eager = false) {
-  return image(outfit, outfit.gens[2] ? 2 : generations(outfit)[0], 's', eager);
+  return image(outfit, isClosed() ? winnerOf(outfit) : outfit.gens[2] ? 2 : generations(outfit)[0], 's', eager);
 }
+
+function winnerOf(outfit) {
+  return finalWinner(outfit.id, generations(outfit), votes.counts(outfit.id)).winner;
+}
+// Changes when the final count changes any winner.
+const winnersKey = () => votes.settled() ? portraits.map(winnerOf).join('') : 'counting';
 
 function stats(outfit) {
   const counts = votes.counts(outfit.id);
@@ -53,12 +59,15 @@ function stats(outfit) {
   const total = gens.reduce((n, g) => n + (counts[g] || 0), 0);
   const high = Math.max(...gens.map(g => counts[g] || 0));
   const leaders = gens.filter(g => counts[g] === high);
-  const winner = total && leaders.length === 1 ? leaders[0] : 0;
+  const winner = isClosed() ? winnerOf(outfit) : total && leaders.length === 1 ? leaders[0] : 0;
   return {outfit, counts, total, winner, label: winner ? 'Gen ' + winner : total ? 'Tie' : '—'};
 }
 
 function renderNotice() {
-  if (isClosed()) $('#lead').textContent = 'Compare portraits across generations and see which ones won.';
+  if (isClosed()) {
+    $('#lead').textContent = 'Voting is closed. See which portrait won for every outfit.';
+    $('.progress').hidden = true;
+  }
   const status = votes.status();
   notice.className = status.warning ? 'warning' : VOTE_API && status.text && !status.calm && !isClosed() ? 'sending' : '';
   const html = !status.text || (dismissed && !status.warning) ? '' :
@@ -90,6 +99,9 @@ function matches() {
 function cardBadges(c) {
   const first = c.outfits[0];
   const outfitCount = c.outfits.length > 1 ? `<span class="outfit-count">${c.outfits.length} outfits</span>` : '';
+  if (isClosed()) {
+    return outfitCount + (isVotable(first) ? `<span class="leader">Gen ${winnerOf(first)} won</span>` : '');
+  }
   const voted = c.outfits.some(isVotable) && !hasUnvoted(c) ?
     `<span class="voted" aria-label="All portraits voted on">${icon('check')}</span>` : '';
   if (!isVotable(first)) return outfitCount + voted;
@@ -99,7 +111,7 @@ function cardBadges(c) {
     ${generations(first).map(g => `<span class="${pick?.gen === g ? 'picked' : ''}">${g}</span>`).join('')}
     </span>
     ${outfitCount}${voted}
-    ${total ? `<span class="leader">${winner ? 'Gen ' + winner + (isClosed() ? ' won' : ' leads') : 'Tie'}</span>` : ''}`;
+    ${total ? `<span class="leader">${winner ? 'Gen ' + winner + ' leads' : 'Tie'}</span>` : ''}`;
 }
 
 function renderCards() {
@@ -128,6 +140,10 @@ function renderRoster() {
     </div>
     <div id="grid"></div>
     <div id="empty" hidden><p>No characters match these filters.</p><button class="action" id="reset">Clear filters</button></div>`;
+  if (isClosed()) for (const name of ['third', 'unvoted']) {
+    filters[name] = false;
+    $(`[data-filter="${name}"]`).hidden = true;
+  }
   const search = $('#search');
   search.value = filters.search;
   search.oninput = () => {
@@ -172,7 +188,7 @@ function renderDetail(c, outfit) {
   const i = sequence.indexOf(c);
   const prev = sequence[(i + sequence.length - 1) % sequence.length];
   const next = sequence[(i + 1) % sequence.length];
-  const gens = generations(outfit);
+  const gens = isClosed() ? [winnerOf(outfit)] : generations(outfit);
   const votable = isVotable(outfit);
   const shortcuts = [
     votable && !isClosed() && `Press ${gens.join(' / ')} to vote`,
@@ -191,7 +207,7 @@ function renderDetail(c, outfit) {
       <div class="tag">${escapeText(factionOf(c))}</div>
       <h1>${escapeText(c.name)}</h1>
       <p>${escapeText(c.blurb)}</p>
-      ${c.versions ? `<p class="versions">Covers all ${c.versions.length} versions of this character in the game: ${c.versions.map(escapeText).join(' · ')}. They share these portraits, so one vote counts for all of them.</p>` : ''}
+      ${c.versions ? `<p class="versions">Covers all ${c.versions.length} versions of this character in the game: ${c.versions.map(escapeText).join(' · ')}. They share these portraits${isClosed() ? '' : ', so one vote counts for all of them'}.</p>` : ''}
     </section>
     <div class="outfits" role="group" aria-label="Outfits">
       ${c.outfits.map(o => `<a href="#/c/${o.id}" data-outfit="${o.id}" aria-current="${o === outfit ? 'true' : 'false'}">
@@ -201,7 +217,7 @@ function renderDetail(c, outfit) {
     <div class="compare">
       ${gens.map(g => `
         <section class="panel" data-gen="${g}">
-          <div class="panel-heading"><h2>Gen ${g}</h2><span>Release ${escapeText(outfit.gens[g].release)}</span></div>
+          <div class="panel-heading"><h2>Gen ${g}${isClosed() && votable ? ' won' : ''}</h2><span>Release ${escapeText(outfit.gens[g].release)}</span></div>
           <a href="${escapeText(outfit.gens[g].url)}" target="_blank" rel="noopener noreferrer">
             ${image(outfit, g, 'l')}<span>View original ${icon('open')}</span>
           </a>
@@ -225,21 +241,21 @@ function renderDetail(c, outfit) {
 
 function updateDetail(outfit) {
   for (const check of page.querySelectorAll('[data-outfit] span')) {
-    check.hidden = !votes.picks.has(check.parentElement.dataset.outfit);
+    check.hidden = isClosed() || !votes.picks.has(check.parentElement.dataset.outfit);
   }
   if (!isVotable(outfit)) {
-    $('#selection').textContent = 'Only one version so far, nothing to vote on yet.';
+    $('#selection').textContent = isClosed() ? 'This outfit has only one version.' : 'Only one version so far, nothing to vote on yet.';
     return;
   }
   const {counts, total, winner} = stats(outfit);
   const closed = isClosed();
   const pick = votes.picks.get(outfit.id);
-  for (const g of generations(outfit)) {
+  for (const g of closed ? [winner] : generations(outfit)) {
     const panel = $(`[data-gen="${g}"]`);
     const count = counts[g] || 0;
     const pct = percent(count, total);
     const selected = pick?.gen === g;
-    panel.classList.toggle('selected', selected);
+    panel.classList.toggle('selected', selected && !closed);
     const button = panel.querySelector('button');
     button.setAttribute('aria-pressed', selected);
     button.hidden = closed;
@@ -249,8 +265,10 @@ function updateDetail(outfit) {
       <div class="track"><div style="width:${pct}%"></div></div>`;
   }
   if (closed) {
-    $('#selection').textContent = 'Voting has closed. ' + (winner ? 'Gen ' + winner + ' won.' : total ? 'It’s a tie.' : 'Nobody voted on this one.') +
-      (pick ? ' You picked Gen ' + pick.gen + '.' : '');
+    const {leaders, high} = finalWinner(outfit.id, generations(outfit), counts);
+    $('#selection').textContent = leaders.length > 1 ?
+      `${leaders.map(g => 'Gen ' + g).join(' and ')} tied with ${numberOfVotes(high)} each. Gen ${winner} was picked at random.` :
+      `Gen ${winner} won with ${high} of ${numberOfVotes(total)}.`;
     return;
   }
   $('#selection').textContent = (pick ? 'You picked Gen ' + pick.gen + '. You can change your vote anytime.' :
@@ -260,9 +278,11 @@ function updateDetail(outfit) {
 const columns = [['name','Character'], ['winner','Winner'], ['votes','Votes'], ['split','Vote split']];
 function renderResults() {
   const kinds = new Map(portraits.map(o => [o.key, o.label]));
+  const closed = isClosed();
+  const shown = closed ? columns.filter(([key]) => key !== 'split') : columns;
   page.innerHTML = `
-    <div class="results-heading"><h1>Results</h1>
-      <p>${!VOTE_API ? 'Only your local picks are shown. ' : ''}<span id="results-note"></span> Ties count as no win.</p>
+    <div class="results-heading"><h1>${closed ? 'Winners' : 'Results'}</h1>
+      <p>${!VOTE_API ? 'Only your local picks are shown. ' : ''}${closed ? 'Voting is closed. Ties were settled by a random draw.' : 'Community totals refresh about once a minute. Ties count as no win.'}</p>
     </div>
     <label class="result-filter">Outfit
       <select id="outfit-filter">
@@ -272,7 +292,7 @@ function renderResults() {
     </label>
     <div id="summary"></div>
     <table>
-      <thead><tr>${columns.map(([key, title]) => `<th scope="col">${key === 'split' ?
+      <thead><tr>${shown.map(([key, title]) => `<th scope="col">${key === 'split' ?
         title : `<button data-sort="${key}">${title} ${icon('sort')}</button>`}</th>`).join('')}</tr></thead>
       <tbody></tbody>
     </table>`;
@@ -294,13 +314,14 @@ function renderResults() {
 }
 
 function updateResults() {
-  $('#results-note').textContent = isClosed() ? 'Voting has closed.' : 'Community totals refresh about once a minute.';
+  const closed = isClosed();
   const rows = portraits.filter(o => !outfitFilter || o.key === outfitFilter).map(stats);
   $('#summary').innerHTML = [1, 2, 3].map(g => {
     const n = rows.reduce((sum, r) => sum + (r.counts[g] || 0), 0);
     const wins = rows.filter(r => r.winner === g).length;
-    return `<section data-gen="${g}"><h2>Gen ${g}</h2><strong>${numberOfVotes(n)}</strong>
-      <div>${isClosed() ? 'Won' : 'Leading on'} ${wins}<span> portrait${wins === 1 ? '' : 's'}</span></div></section>`;
+    return `<section data-gen="${g}"><h2>Gen ${g}</h2>${closed ? `<strong>Won ${wins}</strong><div>portrait${wins === 1 ? '' : 's'}</div>` :
+      `<strong>${numberOfVotes(n)}</strong>
+      <div>Leading on ${wins}<span> portrait${wins === 1 ? '' : 's'}</span></div>`}</section>`;
   }).join('');
   for (const button of page.querySelectorAll('[data-sort]')) {
     const active = button.dataset.sort === sort.key;
@@ -315,14 +336,18 @@ function updateResults() {
   $('tbody').innerHTML = rows.map(({outfit, label, counts, total}) => `<tr>
     <th scope="row"><a href="#/c/${outfit.id}">${escapeText(outfit.name)}<small>${escapeText(outfit.label)}</small></a></th>
     <td>${label}</td><td>${total}</td>
-    <td><div class="split">${generations(outfit).map(g => {
+    ${closed ? '' : `<td><div class="split">${generations(outfit).map(g => {
       const n = counts[g] || 0;
       return `<span data-gen="${g}" title="Gen ${g} · ${numberOfVotes(n)}">G${g} <b>${percent(n,total)}%</b></span>`;
-    }).join('')}</div></td></tr>`).join('');
+    }).join('')}</div></td>`}</tr>`).join('');
 }
 
 function refresh() {
   renderNotice();
+  if (isClosed()) {
+    if (winnersKey() !== shownWinners) navigate();
+    return;
+  }
   $('#voted').textContent = votes.picks.size;
   $('#progress').value = votes.picks.size;
   if (current) updateDetail(current);
@@ -331,6 +356,15 @@ function refresh() {
   else for (const badge of page.querySelectorAll('[data-badges]')) {
     badge.innerHTML = cardBadges(byId.get(badge.dataset.badges));
   }
+}
+
+function renderStrip() {
+  const html = ['izuku-midoriya', 'katsuki-bakugo', 'shoto-todoroki'].map(id =>
+    `<a href="#/c/${id}">${thumbnail(byId.get(id).outfits[0], true)}</a>`).join('');
+  const strip = $('.strip');
+  if (strip.dataset.html === html) return;
+  strip.dataset.html = html;
+  strip.innerHTML = html;
 }
 
 function navigate() {
@@ -346,6 +380,14 @@ function navigate() {
   $('#home-link').setAttribute('aria-current', route === 'results' ? 'false' : 'page');
   $('#results-link').setAttribute('aria-current', route === 'results' ? 'page' : 'false');
   hero.hidden = route !== 'home';
+  shownWinners = isClosed() ? winnersKey() : undefined;
+  if (shownWinners === 'counting') {
+    page.onclick = null;
+    page.innerHTML = '<p>Counting the winners…</p>';
+    renderNotice();
+    return;
+  }
+  renderStrip();
   if (current) renderDetail(c, current);
   else if (route === 'results') {
     sequence = characters;
@@ -383,12 +425,10 @@ async function init() {
   $('#progress').max = portraits.length;
   $('#voted').textContent = votes.picks.size;
   $('#progress').value = votes.picks.size;
-  $('.strip').innerHTML = ['izuku-midoriya', 'katsuki-bakugo', 'shoto-todoroki'].map(id =>
-    `<a href="#/c/${id}">${thumbnail(byId.get(id).outfits[0], true)}</a>`).join('');
   history.scrollRestoration = 'manual';
   window.addEventListener('hashchange', navigate);
   window.addEventListener('keydown', e => {
-    if (!current || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.repeat) return;
+    if (!current || shownWinners === 'counting' || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.repeat) return;
     if (/^[123]$/.test(e.key) && isVotable(current)) votes.choose(current, Number(e.key));
     if (e.key === '[' || e.key === ']') {
       const tabs = $('.outfits');
